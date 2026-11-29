@@ -18,22 +18,22 @@
     "release_year": 2026
   },
   {
-    "id": 248830,
-    "rank": 3,
-    "adult": 0,
-    "title": "Stick",
-    "mediatype": "show",
-    "imdb_id": "tt31710249",
-    "release_year": 2025
-  },
-  {
     "id": 95480,
-    "rank": 4,
+    "rank": 3,
     "adult": 0,
     "title": "Slow Horses",
     "mediatype": "show",
     "imdb_id": "tt5875444",
     "release_year": 2022
+  },
+  {
+    "id": 248830,
+    "rank": 4,
+    "adult": 0,
+    "title": "Stick",
+    "mediatype": "show",
+    "imdb_id": "tt31710249",
+    "release_year": 2025
   },
   {
     "id": 270476,
@@ -54,22 +54,22 @@
     "release_year": 2020
   },
   {
-    "id": 312693,
-    "rank": 7,
-    "adult": 0,
-    "title": "Small Prophets",
-    "mediatype": "show",
-    "imdb_id": "tt38504111",
-    "release_year": 2026
-  },
-  {
     "id": 125988,
-    "rank": 8,
+    "rank": 7,
     "adult": 0,
     "title": "Silo",
     "mediatype": "show",
     "imdb_id": "tt14688458",
     "release_year": 2023
+  },
+  {
+    "id": 312693,
+    "rank": 8,
+    "adult": 0,
+    "title": "Small Prophets",
+    "mediatype": "show",
+    "imdb_id": "tt38504111",
+    "release_year": 2026
   },
   {
     "id": 196322,
@@ -99,44 +99,17 @@
     "release_year": 2019
   },
   {
-    "id": 277439,
+    "id": 136311,
     "rank": 12,
     "adult": 0,
-    "title": "Cape Fear",
+    "title": "Shrinking",
     "mediatype": "show",
-    "imdb_id": "tt34675596",
-    "release_year": 2026
-  },
-  {
-    "id": 258230,
-    "rank": 13,
-    "adult": 0,
-    "title": "Last Seen",
-    "mediatype": "show",
-    "imdb_id": "tt6037988",
-    "release_year": 2026
-  },
-  {
-    "id": 130853,
-    "rank": 14,
-    "adult": 0,
-    "title": "Bad Monkey",
-    "mediatype": "show",
-    "imdb_id": "tt15203646",
-    "release_year": 2024
-  },
-  {
-    "id": 93740,
-    "rank": 15,
-    "adult": 0,
-    "title": "Foundation",
-    "mediatype": "show",
-    "imdb_id": "tt0804484",
-    "release_year": 2021
+    "imdb_id": "tt15677150",
+    "release_year": 2023
   },
   {
     "id": 95396,
-    "rank": 16,
+    "rank": 13,
     "adult": 0,
     "title": "Severance",
     "mediatype": "show",
@@ -144,26 +117,8 @@
     "release_year": 2022
   },
   {
-    "id": 252107,
-    "rank": 17,
-    "adult": 0,
-    "title": "Star City",
-    "mediatype": "show",
-    "imdb_id": "tt32140872",
-    "release_year": 2026
-  },
-  {
-    "id": 98892,
-    "rank": 18,
-    "adult": 0,
-    "title": "Schmigadoon!",
-    "mediatype": "show",
-    "imdb_id": "tt11808942",
-    "release_year": 2021
-  },
-  {
     "id": 250203,
-    "rank": 19,
+    "rank": 14,
     "adult": 0,
     "title": "Brothers",
     "mediatype": "show",
@@ -171,12 +126,57 @@
     "release_year": 2026
   },
   {
-    "id": 285404,
+    "id": 252107,
+    "rank": 15,
+    "adult": 0,
+    "title": "Star City",
+    "mediatype": "show",
+    "imdb_id": "tt32140872",
+    "release_year": 2026
+  },
+  {
+    "id": 278624,
+    "rank": 16,
+    "adult": 0,
+    "title": "Lucky",
+    "mediatype": "show",
+    "imdb_id": "tt34866681",
+    "release_year": 2026
+  },
+  {
+    "id": 277439,
+    "rank": 17,
+    "adult": 0,
+    "title": "Cape Fear",
+    "mediatype": "show",
+    "imdb_id": "tt34675596",
+    "release_year": 2026
+  },
+  {
+    "id": 247767,
+    "rank": 18,
+    "adult": 0,
+    "title": "The Studio",
+    "mediatype": "show",
+    "imdb_id": "tt23649128",
+    "release_year": 2025
+  },
+  {
+    "id": 241609,
+    "rank": 19,
+    "adult": 0,
+    "title": "Your Friends & Neighbors",
+    "mediatype": "show",
+    "imdb_id": "tt30459041",
+    "release_year": 2025
+  },
+  {
+    "id": 130853,
     "rank": 20,
     "adult": 0,
-    "title": "Maximum Pleasure Guaranteed",
+    "title": "Bad Monkey",
     "mediatype": "show",
-    "imdb_id": "tt35946742",
-    "release_year": 2026
+    "imdb_id": "tt15203646",
+    "release_year": 2024
   }
 ]

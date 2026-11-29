@@ -9,22 +9,22 @@
     "release_year": 2022
   },
   {
-    "id": 58957,
+    "id": 298852,
     "rank": 2,
+    "adult": 0,
+    "title": "WAR",
+    "mediatype": "show",
+    "imdb_id": "tt37972251",
+    "release_year": 2026
+  },
+  {
+    "id": 58957,
+    "rank": 3,
     "adult": 0,
     "title": "Nathan for You",
     "mediatype": "show",
     "imdb_id": "tt2297757",
     "release_year": 2013
-  },
-  {
-    "id": 1668,
-    "rank": 3,
-    "adult": 0,
-    "title": "Friends",
-    "mediatype": "show",
-    "imdb_id": "tt0108778",
-    "release_year": 1994
   },
   {
     "id": 125935,
@@ -36,26 +36,8 @@
     "release_year": 2021
   },
   {
-    "id": 298852,
-    "rank": 5,
-    "adult": 0,
-    "title": "WAR",
-    "mediatype": "show",
-    "imdb_id": "tt37972251",
-    "release_year": 2026
-  },
-  {
-    "id": 1104,
-    "rank": 6,
-    "adult": 0,
-    "title": "Mad Men",
-    "mediatype": "show",
-    "imdb_id": "tt0804503",
-    "release_year": 2007
-  },
-  {
     "id": 250307,
-    "rank": 7,
+    "rank": 5,
     "adult": 0,
     "title": "The Pitt",
     "mediatype": "show",
@@ -63,13 +45,30 @@
     "release_year": 2025
   },
   {
-    "id": 218344,
+    "id": 1668,
+    "rank": 6,
+    "adult": 0,
+    "title": "Friends",
+    "mediatype": "show",
+    "imdb_id": "tt0108778",
+    "release_year": 1994
+  },
+  {
+    "id": 342122,
+    "rank": 7,
+    "adult": 0,
+    "title": "Lanterns",
+    "mediatype": "show",
+    "imdb_id": "tt2654599"
+  },
+  {
+    "id": 1104,
     "rank": 8,
     "adult": 0,
-    "title": "Blue Lights",
+    "title": "Mad Men",
     "mediatype": "show",
-    "imdb_id": "tt14466018",
-    "release_year": 2023
+    "imdb_id": "tt0804503",
+    "release_year": 2007
   },
   {
     "id": 204284,
@@ -81,35 +80,17 @@
     "release_year": 2022
   },
   {
-    "id": 688,
+    "id": 218344,
     "rank": 10,
     "adult": 0,
-    "title": "The West Wing",
+    "title": "Blue Lights",
     "mediatype": "show",
-    "imdb_id": "tt0200276",
-    "release_year": 1999
-  },
-  {
-    "id": 305245,
-    "rank": 11,
-    "adult": 0,
-    "title": "Silent Night",
-    "mediatype": "show",
-    "imdb_id": "tt38961437",
-    "release_year": 2026
-  },
-  {
-    "id": 62852,
-    "rank": 12,
-    "adult": 0,
-    "title": "Billions",
-    "mediatype": "show",
-    "imdb_id": "tt4270492",
-    "release_year": 2016
+    "imdb_id": "tt14466018",
+    "release_year": 2023
   },
   {
     "id": 34634,
-    "rank": 13,
+    "rank": 11,
     "adult": 0,
     "title": "Gold Rush",
     "mediatype": "show",
@@ -117,25 +98,8 @@
     "release_year": 2010
   },
   {
-    "id": 342122,
-    "rank": 14,
-    "adult": 0,
-    "title": "Lanterns",
-    "mediatype": "show",
-    "imdb_id": "tt2654599"
-  },
-  {
-    "id": 61662,
-    "rank": 15,
-    "adult": 0,
-    "title": "Schitt's Creek",
-    "mediatype": "show",
-    "imdb_id": "tt3526078",
-    "release_year": 2015
-  },
-  {
     "id": 41727,
-    "rank": 16,
+    "rank": 12,
     "adult": 0,
     "title": "Banshee",
     "mediatype": "show",
@@ -143,39 +107,75 @@
     "release_year": 2013
   },
   {
-    "id": 243875,
+    "id": 4613,
+    "rank": 13,
+    "adult": 0,
+    "title": "Band of Brothers",
+    "mediatype": "show",
+    "imdb_id": "tt0185906",
+    "release_year": 2001
+  },
+  {
+    "id": 62852,
+    "rank": 14,
+    "adult": 0,
+    "title": "Billions",
+    "mediatype": "show",
+    "imdb_id": "tt4270492",
+    "release_year": 2016
+  },
+  {
+    "id": 113987,
+    "rank": 15,
+    "adult": 0,
+    "title": "Landscapers",
+    "mediatype": "show",
+    "imdb_id": "tt11471892",
+    "release_year": 2021
+  },
+  {
+    "id": 1399,
+    "rank": 16,
+    "adult": 0,
+    "title": "Game of Thrones",
+    "mediatype": "show",
+    "imdb_id": "tt0944947",
+    "release_year": 2011
+  },
+  {
+    "id": 688,
     "rank": 17,
     "adult": 0,
-    "title": "Georgie & Mandy's First Marriage",
+    "title": "The West Wing",
     "mediatype": "show",
-    "imdb_id": "tt31589662",
-    "release_year": 2024
+    "imdb_id": "tt0200276",
+    "release_year": 1999
+  },
+  {
+    "id": 61662,
+    "rank": 18,
+    "adult": 0,
+    "title": "Schitt's Creek",
+    "mediatype": "show",
+    "imdb_id": "tt3526078",
+    "release_year": 2015
+  },
+  {
+    "id": 301507,
+    "rank": 19,
+    "adult": 0,
+    "title": "Heated Rivalry",
+    "mediatype": "show",
+    "imdb_id": "tt35495073",
+    "release_year": 2025
   },
   {
     "id": 80748,
-    "rank": 18,
+    "rank": 20,
     "adult": 0,
     "title": "FBI",
     "mediatype": "show",
     "imdb_id": "tt7491982",
     "release_year": 2018
-  },
-  {
-    "id": 46648,
-    "rank": 19,
-    "adult": 0,
-    "title": "True Detective",
-    "mediatype": "show",
-    "imdb_id": "tt2356777",
-    "release_year": 2014
-  },
-  {
-    "id": 1418,
-    "rank": 20,
-    "adult": 0,
-    "title": "The Big Bang Theory",
-    "mediatype": "show",
-    "imdb_id": "tt0898266",
-    "release_year": 2007
   }
 ]
