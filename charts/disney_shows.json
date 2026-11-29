@@ -9,8 +9,17 @@
     "release_year": 2026
   },
   {
-    "id": 1416,
+    "id": 107113,
     "rank": 2,
+    "adult": 0,
+    "title": "Only Murders in the Building",
+    "mediatype": "show",
+    "imdb_id": "tt11691774",
+    "release_year": 2021
+  },
+  {
+    "id": 1416,
+    "rank": 3,
     "adult": 0,
     "title": "Grey's Anatomy",
     "mediatype": "show",
@@ -18,8 +27,17 @@
     "release_year": 2005
   },
   {
+    "id": 208569,
+    "rank": 4,
+    "adult": 0,
+    "title": "Will Trent",
+    "mediatype": "show",
+    "imdb_id": "tt17543592",
+    "release_year": 2023
+  },
+  {
     "id": 1100,
-    "rank": 3,
+    "rank": 5,
     "adult": 0,
     "title": "How I Met Your Mother",
     "mediatype": "show",
@@ -27,8 +45,26 @@
     "release_year": 2005
   },
   {
+    "id": 60572,
+    "rank": 6,
+    "adult": 0,
+    "title": "Pokémon",
+    "mediatype": "show",
+    "imdb_id": "tt0168366",
+    "release_year": 1997
+  },
+  {
+    "id": 136315,
+    "rank": 7,
+    "adult": 0,
+    "title": "The Bear",
+    "mediatype": "show",
+    "imdb_id": "tt14452776",
+    "release_year": 2022
+  },
+  {
     "id": 61617,
-    "rank": 4,
+    "rank": 8,
     "adult": 0,
     "title": "Over the Garden Wall",
     "mediatype": "show",
@@ -37,7 +73,7 @@
   },
   {
     "id": 456,
-    "rank": 5,
+    "rank": 9,
     "adult": 0,
     "title": "The Simpsons",
     "mediatype": "show",
@@ -45,35 +81,17 @@
     "release_year": 1989
   },
   {
-    "id": 136315,
-    "rank": 6,
+    "id": 138501,
+    "rank": 10,
     "adult": 0,
-    "title": "The Bear",
+    "title": "Agatha All Along",
     "mediatype": "show",
-    "imdb_id": "tt14452776",
-    "release_year": 2022
-  },
-  {
-    "id": 1508,
-    "rank": 7,
-    "adult": 0,
-    "title": "Dancing with the Stars",
-    "mediatype": "show",
-    "imdb_id": "tt0463398",
-    "release_year": 2005
-  },
-  {
-    "id": 107113,
-    "rank": 8,
-    "adult": 0,
-    "title": "Only Murders in the Building",
-    "mediatype": "show",
-    "imdb_id": "tt11691774",
-    "release_year": 2021
+    "imdb_id": "tt15571732",
+    "release_year": 2024
   },
   {
     "id": 84958,
-    "rank": 9,
+    "rank": 11,
     "adult": 0,
     "title": "Loki",
     "mediatype": "show",
@@ -81,17 +99,8 @@
     "release_year": 2021
   },
   {
-    "id": 60572,
-    "rank": 10,
-    "adult": 0,
-    "title": "Pokémon",
-    "mediatype": "show",
-    "imdb_id": "tt0168366",
-    "release_year": 1997
-  },
-  {
     "id": 75219,
-    "rank": 11,
+    "rank": 12,
     "adult": 0,
     "title": "9-1-1",
     "mediatype": "show",
@@ -99,22 +108,13 @@
     "release_year": 2018
   },
   {
-    "id": 208569,
-    "rank": 12,
-    "adult": 0,
-    "title": "Will Trent",
-    "mediatype": "show",
-    "imdb_id": "tt17543592",
-    "release_year": 2023
-  },
-  {
-    "id": 138501,
+    "id": 1508,
     "rank": 13,
     "adult": 0,
-    "title": "Agatha All Along",
+    "title": "Dancing with the Stars",
     "mediatype": "show",
-    "imdb_id": "tt15571732",
-    "release_year": 2024
+    "imdb_id": "tt0463398",
+    "release_year": 2005
   },
   {
     "id": 82728,
@@ -126,22 +126,22 @@
     "release_year": 2018
   },
   {
-    "id": 1417,
+    "id": 198178,
     "rank": 15,
     "adult": 0,
-    "title": "Glee",
+    "title": "Wonder Man",
     "mediatype": "show",
-    "imdb_id": "tt1327801",
-    "release_year": 2009
+    "imdb_id": "tt21066182",
+    "release_year": 2026
   },
   {
-    "id": 311883,
+    "id": 4556,
     "rank": 16,
     "adult": 0,
-    "title": "SABAN",
+    "title": "Scrubs",
     "mediatype": "show",
-    "imdb_id": "tt39380586",
-    "release_year": 2026
+    "imdb_id": "tt0285403",
+    "release_year": 2001
   },
   {
     "id": 67178,
@@ -153,13 +153,13 @@
     "release_year": 2017
   },
   {
-    "id": 4556,
+    "id": 83867,
     "rank": 18,
     "adult": 0,
-    "title": "Scrubs",
+    "title": "Andor",
     "mediatype": "show",
-    "imdb_id": "tt0285403",
-    "release_year": 2001
+    "imdb_id": "tt9253284",
+    "release_year": 2022
   },
   {
     "id": 1685,
