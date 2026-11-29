@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-11-28T16:06:57.382832+00:00",
+  "generated_at_utc": "2026-11-29T04:21:44.634798+00:00",
   "purpose": "Diagnostic audit only; no verified Kodi widget",
   "source": "Powered by Galaxy Movies - https://www.galaxymovies.app",
   "metadata_source": "MDBList",
@@ -124,7 +124,7 @@
         "type": "movie",
         "title": "Marcos: Another World Is Possible",
         "year": 2026,
-        "released": "2026-10-18",
+        "released": "2026-11-27",
         "released_digital": "2026-12-02",
         "runtime": null
       },
