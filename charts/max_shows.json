@@ -27,22 +27,21 @@
     "release_year": 2013
   },
   {
-    "id": 125935,
-    "rank": 4,
-    "adult": 0,
-    "title": "Abbott Elementary",
-    "mediatype": "show",
-    "imdb_id": "tt14218830",
-    "release_year": 2021
-  },
-  {
     "id": 250307,
-    "rank": 5,
+    "rank": 4,
     "adult": 0,
     "title": "The Pitt",
     "mediatype": "show",
     "imdb_id": "tt31938062",
     "release_year": 2025
+  },
+  {
+    "id": 342122,
+    "rank": 5,
+    "adult": 0,
+    "title": "Lanterns",
+    "mediatype": "show",
+    "imdb_id": "tt2654599"
   },
   {
     "id": 1668,
@@ -54,12 +53,13 @@
     "release_year": 1994
   },
   {
-    "id": 342122,
+    "id": 125935,
     "rank": 7,
     "adult": 0,
-    "title": "Lanterns",
+    "title": "Abbott Elementary",
     "mediatype": "show",
-    "imdb_id": "tt2654599"
+    "imdb_id": "tt14218830",
+    "release_year": 2021
   },
   {
     "id": 1104,
@@ -89,53 +89,8 @@
     "release_year": 2023
   },
   {
-    "id": 34634,
-    "rank": 11,
-    "adult": 0,
-    "title": "Gold Rush",
-    "mediatype": "show",
-    "imdb_id": "tt1800864",
-    "release_year": 2010
-  },
-  {
-    "id": 41727,
-    "rank": 12,
-    "adult": 0,
-    "title": "Banshee",
-    "mediatype": "show",
-    "imdb_id": "tt2017109",
-    "release_year": 2013
-  },
-  {
-    "id": 4613,
-    "rank": 13,
-    "adult": 0,
-    "title": "Band of Brothers",
-    "mediatype": "show",
-    "imdb_id": "tt0185906",
-    "release_year": 2001
-  },
-  {
-    "id": 62852,
-    "rank": 14,
-    "adult": 0,
-    "title": "Billions",
-    "mediatype": "show",
-    "imdb_id": "tt4270492",
-    "release_year": 2016
-  },
-  {
-    "id": 113987,
-    "rank": 15,
-    "adult": 0,
-    "title": "Landscapers",
-    "mediatype": "show",
-    "imdb_id": "tt11471892",
-    "release_year": 2021
-  },
-  {
     "id": 1399,
-    "rank": 16,
+    "rank": 11,
     "adult": 0,
     "title": "Game of Thrones",
     "mediatype": "show",
@@ -143,26 +98,17 @@
     "release_year": 2011
   },
   {
-    "id": 688,
-    "rank": 17,
+    "id": 4613,
+    "rank": 12,
     "adult": 0,
-    "title": "The West Wing",
+    "title": "Band of Brothers",
     "mediatype": "show",
-    "imdb_id": "tt0200276",
-    "release_year": 1999
-  },
-  {
-    "id": 61662,
-    "rank": 18,
-    "adult": 0,
-    "title": "Schitt's Creek",
-    "mediatype": "show",
-    "imdb_id": "tt3526078",
-    "release_year": 2015
+    "imdb_id": "tt0185906",
+    "release_year": 2001
   },
   {
     "id": 301507,
-    "rank": 19,
+    "rank": 13,
     "adult": 0,
     "title": "Heated Rivalry",
     "mediatype": "show",
@@ -170,12 +116,66 @@
     "release_year": 2025
   },
   {
+    "id": 41727,
+    "rank": 14,
+    "adult": 0,
+    "title": "Banshee",
+    "mediatype": "show",
+    "imdb_id": "tt2017109",
+    "release_year": 2013
+  },
+  {
+    "id": 61662,
+    "rank": 15,
+    "adult": 0,
+    "title": "Schitt's Creek",
+    "mediatype": "show",
+    "imdb_id": "tt3526078",
+    "release_year": 2015
+  },
+  {
+    "id": 1418,
+    "rank": 16,
+    "adult": 0,
+    "title": "The Big Bang Theory",
+    "mediatype": "show",
+    "imdb_id": "tt0898266",
+    "release_year": 2007
+  },
+  {
     "id": 80748,
-    "rank": 20,
+    "rank": 17,
     "adult": 0,
     "title": "FBI",
     "mediatype": "show",
     "imdb_id": "tt7491982",
     "release_year": 2018
+  },
+  {
+    "id": 113987,
+    "rank": 18,
+    "adult": 0,
+    "title": "Landscapers",
+    "mediatype": "show",
+    "imdb_id": "tt11471892",
+    "release_year": 2021
+  },
+  {
+    "id": 224372,
+    "rank": 19,
+    "adult": 0,
+    "title": "A Knight of the Seven Kingdoms",
+    "mediatype": "show",
+    "imdb_id": "tt27497448",
+    "release_year": 2026
+  },
+  {
+    "id": 94997,
+    "rank": 20,
+    "adult": 0,
+    "title": "House of the Dragon",
+    "mediatype": "show",
+    "imdb_id": "tt11198330",
+    "release_year": 2022
   }
 ]
