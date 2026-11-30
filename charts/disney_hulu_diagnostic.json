@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-11-30T04:40:34.383349+00:00",
+  "generated_at_utc": "2026-11-30T16:24:30.924992+00:00",
   "purpose": "Diagnostic only; no Kodi widget generated",
   "window": {
     "start": "2026-11-30",
@@ -2404,7 +2404,7 @@
   ],
   "movie_review": {
     "audit_status": "available",
-    "audit_generated_at_utc": "2026-11-29T16:05:49.392245+00:00",
+    "audit_generated_at_utc": "2026-11-30T04:40:50.710501+00:00",
     "candidates": [
       {
         "title": "Diary of a Wimpy Kid Christmas: The Getaway",

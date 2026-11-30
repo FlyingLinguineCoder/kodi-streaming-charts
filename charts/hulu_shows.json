@@ -27,17 +27,8 @@
     "release_year": 2026
   },
   {
-    "id": 815,
-    "rank": 4,
-    "adult": 0,
-    "title": "Peep Show",
-    "mediatype": "show",
-    "imdb_id": "tt0387764",
-    "release_year": 2003
-  },
-  {
     "id": 122066,
-    "rank": 5,
+    "rank": 4,
     "adult": 0,
     "title": "The Dropout",
     "mediatype": "show",
@@ -45,22 +36,31 @@
     "release_year": 2022
   },
   {
-    "id": 46533,
-    "rank": 6,
+    "id": 815,
+    "rank": 5,
     "adult": 0,
-    "title": "The Americans",
+    "title": "Peep Show",
     "mediatype": "show",
-    "imdb_id": "tt2149175",
-    "release_year": 2013
+    "imdb_id": "tt0387764",
+    "release_year": 2003
   },
   {
-    "id": 125935,
+    "id": 211288,
+    "rank": 6,
+    "adult": 0,
+    "title": "Tracker",
+    "mediatype": "show",
+    "imdb_id": "tt13875494",
+    "release_year": 2024
+  },
+  {
+    "id": 5920,
     "rank": 7,
     "adult": 0,
-    "title": "Abbott Elementary",
+    "title": "The Mentalist",
     "mediatype": "show",
-    "imdb_id": "tt14218830",
-    "release_year": 2021
+    "imdb_id": "tt1196946",
+    "release_year": 2008
   },
   {
     "id": 107113,
@@ -72,44 +72,8 @@
     "release_year": 2021
   },
   {
-    "id": 14658,
-    "rank": 9,
-    "adult": 0,
-    "title": "Survivor",
-    "mediatype": "show",
-    "imdb_id": "tt0239195",
-    "release_year": 2000
-  },
-  {
-    "id": 136315,
-    "rank": 10,
-    "adult": 0,
-    "title": "The Bear",
-    "mediatype": "show",
-    "imdb_id": "tt14452776",
-    "release_year": 2022
-  },
-  {
-    "id": 211288,
-    "rank": 11,
-    "adult": 0,
-    "title": "Tracker",
-    "mediatype": "show",
-    "imdb_id": "tt13875494",
-    "release_year": 2024
-  },
-  {
-    "id": 4087,
-    "rank": 12,
-    "adult": 0,
-    "title": "The X-Files",
-    "mediatype": "show",
-    "imdb_id": "tt0106179",
-    "release_year": 1993
-  },
-  {
     "id": 291084,
-    "rank": 13,
+    "rank": 9,
     "adult": 0,
     "title": "Best Medicine",
     "mediatype": "show",
@@ -117,17 +81,8 @@
     "release_year": 2026
   },
   {
-    "id": 5920,
-    "rank": 14,
-    "adult": 0,
-    "title": "The Mentalist",
-    "mediatype": "show",
-    "imdb_id": "tt1196946",
-    "release_year": 2008
-  },
-  {
     "id": 279246,
-    "rank": 15,
+    "rank": 10,
     "adult": 0,
     "title": "The Remarried Empress",
     "mediatype": "show",
@@ -135,17 +90,26 @@
     "release_year": 2026
   },
   {
-    "id": 208921,
-    "rank": 16,
+    "id": 46533,
+    "rank": 11,
     "adult": 0,
-    "title": "Rivals",
+    "title": "The Americans",
     "mediatype": "show",
-    "imdb_id": "tt21906238",
-    "release_year": 2024
+    "imdb_id": "tt2149175",
+    "release_year": 2013
+  },
+  {
+    "id": 125935,
+    "rank": 12,
+    "adult": 0,
+    "title": "Abbott Elementary",
+    "mediatype": "show",
+    "imdb_id": "tt14218830",
+    "release_year": 2021
   },
   {
     "id": 1416,
-    "rank": 17,
+    "rank": 13,
     "adult": 0,
     "title": "Grey's Anatomy",
     "mediatype": "show",
@@ -153,17 +117,44 @@
     "release_year": 2005
   },
   {
-    "id": 287238,
-    "rank": 18,
+    "id": 4087,
+    "rank": 14,
     "adult": 0,
-    "title": "Furious",
+    "title": "The X-Files",
     "mediatype": "show",
-    "imdb_id": "tt36303968",
-    "release_year": 2026
+    "imdb_id": "tt0106179",
+    "release_year": 1993
+  },
+  {
+    "id": 66573,
+    "rank": 15,
+    "adult": 0,
+    "title": "The Good Place",
+    "mediatype": "show",
+    "imdb_id": "tt4955642",
+    "release_year": 2016
+  },
+  {
+    "id": 14658,
+    "rank": 16,
+    "adult": 0,
+    "title": "Survivor",
+    "mediatype": "show",
+    "imdb_id": "tt0239195",
+    "release_year": 2000
+  },
+  {
+    "id": 1413,
+    "rank": 17,
+    "adult": 0,
+    "title": "American Horror Story",
+    "mediatype": "show",
+    "imdb_id": "tt1844624",
+    "release_year": 2011
   },
   {
     "id": 2710,
-    "rank": 19,
+    "rank": 18,
     "adult": 0,
     "title": "It's Always Sunny in Philadelphia",
     "mediatype": "show",
@@ -171,12 +162,21 @@
     "release_year": 2005
   },
   {
-    "id": 79744,
+    "id": 60622,
+    "rank": 19,
+    "adult": 0,
+    "title": "Fargo",
+    "mediatype": "show",
+    "imdb_id": "tt2802850",
+    "release_year": 2014
+  },
+  {
+    "id": 61662,
     "rank": 20,
     "adult": 0,
-    "title": "The Rookie",
+    "title": "Schitt's Creek",
     "mediatype": "show",
-    "imdb_id": "tt7587890",
-    "release_year": 2018
+    "imdb_id": "tt3526078",
+    "release_year": 2015
   }
 ]
