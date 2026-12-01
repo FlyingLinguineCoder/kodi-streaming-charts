@@ -36,31 +36,31 @@
     "release_year": 2005
   },
   {
-    "id": 61617,
+    "id": 208569,
     "rank": 5,
     "adult": 0,
-    "title": "Over the Garden Wall",
+    "title": "Will Trent",
     "mediatype": "show",
-    "imdb_id": "tt3718778",
-    "release_year": 2014
-  },
-  {
-    "id": 1100,
-    "rank": 6,
-    "adult": 0,
-    "title": "How I Met Your Mother",
-    "mediatype": "show",
-    "imdb_id": "tt0460649",
-    "release_year": 2005
+    "imdb_id": "tt17543592",
+    "release_year": 2023
   },
   {
     "id": 136315,
-    "rank": 7,
+    "rank": 6,
     "adult": 0,
     "title": "The Bear",
     "mediatype": "show",
     "imdb_id": "tt14452776",
     "release_year": 2022
+  },
+  {
+    "id": 60572,
+    "rank": 7,
+    "adult": 0,
+    "title": "Pokémon",
+    "mediatype": "show",
+    "imdb_id": "tt0168366",
+    "release_year": 1997
   },
   {
     "id": 1508,
@@ -72,31 +72,31 @@
     "release_year": 2005
   },
   {
-    "id": 60572,
+    "id": 1100,
     "rank": 9,
     "adult": 0,
-    "title": "Pokémon",
+    "title": "How I Met Your Mother",
     "mediatype": "show",
-    "imdb_id": "tt0168366",
-    "release_year": 1997
+    "imdb_id": "tt0460649",
+    "release_year": 2005
+  },
+  {
+    "id": 61617,
+    "rank": 10,
+    "adult": 0,
+    "title": "Over the Garden Wall",
+    "mediatype": "show",
+    "imdb_id": "tt3718778",
+    "release_year": 2014
   },
   {
     "id": 84958,
-    "rank": 10,
+    "rank": 11,
     "adult": 0,
     "title": "Loki",
     "mediatype": "show",
     "imdb_id": "tt9140554",
     "release_year": 2021
-  },
-  {
-    "id": 208569,
-    "rank": 11,
-    "adult": 0,
-    "title": "Will Trent",
-    "mediatype": "show",
-    "imdb_id": "tt17543592",
-    "release_year": 2023
   },
   {
     "id": 83867,
@@ -108,44 +108,8 @@
     "release_year": 2022
   },
   {
-    "id": 61889,
-    "rank": 13,
-    "adult": 0,
-    "title": "Marvel's Daredevil",
-    "mediatype": "show",
-    "imdb_id": "tt3322312",
-    "release_year": 2015
-  },
-  {
-    "id": 202555,
-    "rank": 14,
-    "adult": 0,
-    "title": "Daredevil: Born Again",
-    "mediatype": "show",
-    "imdb_id": "tt18923754",
-    "release_year": 2025
-  },
-  {
-    "id": 2046,
-    "rank": 15,
-    "adult": 0,
-    "title": "Alias",
-    "mediatype": "show",
-    "imdb_id": "tt0285333",
-    "release_year": 2001
-  },
-  {
-    "id": 67178,
-    "rank": 16,
-    "adult": 0,
-    "title": "Marvel's The Punisher",
-    "mediatype": "show",
-    "imdb_id": "tt5675620",
-    "release_year": 2017
-  },
-  {
     "id": 75219,
-    "rank": 17,
+    "rank": 13,
     "adult": 0,
     "title": "9-1-1",
     "mediatype": "show",
@@ -153,8 +117,17 @@
     "release_year": 2018
   },
   {
+    "id": 220286,
+    "rank": 14,
+    "adult": 0,
+    "title": "Ishura",
+    "mediatype": "show",
+    "imdb_id": "tt26713948",
+    "release_year": 2024
+  },
+  {
     "id": 2004,
-    "rank": 18,
+    "rank": 15,
     "adult": 0,
     "title": "Malcolm in the Middle",
     "mediatype": "show",
@@ -162,21 +135,48 @@
     "release_year": 2000
   },
   {
-    "id": 82856,
-    "rank": 19,
+    "id": 202555,
+    "rank": 16,
     "adult": 0,
-    "title": "The Mandalorian",
+    "title": "Daredevil: Born Again",
     "mediatype": "show",
-    "imdb_id": "tt8111088",
-    "release_year": 2019
+    "imdb_id": "tt18923754",
+    "release_year": 2025
   },
   {
-    "id": 138501,
+    "id": 67178,
+    "rank": 17,
+    "adult": 0,
+    "title": "Marvel's The Punisher",
+    "mediatype": "show",
+    "imdb_id": "tt5675620",
+    "release_year": 2017
+  },
+  {
+    "id": 61889,
+    "rank": 18,
+    "adult": 0,
+    "title": "Marvel's Daredevil",
+    "mediatype": "show",
+    "imdb_id": "tt3322312",
+    "release_year": 2015
+  },
+  {
+    "id": 1678,
+    "rank": 19,
+    "adult": 0,
+    "title": "The Golden Girls",
+    "mediatype": "show",
+    "imdb_id": "tt0088526",
+    "release_year": 1985
+  },
+  {
+    "id": 40290,
     "rank": 20,
     "adult": 0,
-    "title": "Agatha All Along",
+    "title": "MasterChef",
     "mediatype": "show",
-    "imdb_id": "tt15571732",
-    "release_year": 2024
+    "imdb_id": "tt1694423",
+    "release_year": 2010
   }
 ]

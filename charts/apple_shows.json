@@ -9,22 +9,22 @@
     "release_year": 2026
   },
   {
-    "id": 254630,
-    "rank": 2,
-    "adult": 0,
-    "title": "12 12 12",
-    "mediatype": "show",
-    "imdb_id": "tt32375763",
-    "release_year": 2026
-  },
-  {
     "id": 95480,
-    "rank": 3,
+    "rank": 2,
     "adult": 0,
     "title": "Slow Horses",
     "mediatype": "show",
     "imdb_id": "tt5875444",
     "release_year": 2022
+  },
+  {
+    "id": 254630,
+    "rank": 3,
+    "adult": 0,
+    "title": "12 12 12",
+    "mediatype": "show",
+    "imdb_id": "tt32375763",
+    "release_year": 2026
   },
   {
     "id": 248830,
@@ -36,22 +36,22 @@
     "release_year": 2025
   },
   {
-    "id": 270476,
+    "id": 130853,
     "rank": 5,
+    "adult": 0,
+    "title": "Bad Monkey",
+    "mediatype": "show",
+    "imdb_id": "tt15203646",
+    "release_year": 2024
+  },
+  {
+    "id": 270476,
+    "rank": 6,
     "adult": 0,
     "title": "Widow's Bay",
     "mediatype": "show",
     "imdb_id": "tt33332385",
     "release_year": 2026
-  },
-  {
-    "id": 97546,
-    "rank": 6,
-    "adult": 0,
-    "title": "Ted Lasso",
-    "mediatype": "show",
-    "imdb_id": "tt10986410",
-    "release_year": 2020
   },
   {
     "id": 125988,
@@ -63,8 +63,17 @@
     "release_year": 2023
   },
   {
-    "id": 312693,
+    "id": 97546,
     "rank": 8,
+    "adult": 0,
+    "title": "Ted Lasso",
+    "mediatype": "show",
+    "imdb_id": "tt10986410",
+    "release_year": 2020
+  },
+  {
+    "id": 312693,
+    "rank": 9,
     "adult": 0,
     "title": "Small Prophets",
     "mediatype": "show",
@@ -73,7 +82,7 @@
   },
   {
     "id": 196322,
-    "rank": 9,
+    "rank": 10,
     "adult": 0,
     "title": "Dark Matter",
     "mediatype": "show",
@@ -81,17 +90,17 @@
     "release_year": 2024
   },
   {
-    "id": 130853,
-    "rank": 10,
+    "id": 136311,
+    "rank": 11,
     "adult": 0,
-    "title": "Bad Monkey",
+    "title": "Shrinking",
     "mediatype": "show",
-    "imdb_id": "tt15203646",
-    "release_year": 2024
+    "imdb_id": "tt15677150",
+    "release_year": 2023
   },
   {
     "id": 95396,
-    "rank": 11,
+    "rank": 12,
     "adult": 0,
     "title": "Severance",
     "mediatype": "show",
@@ -100,7 +109,7 @@
   },
   {
     "id": 225171,
-    "rank": 12,
+    "rank": 13,
     "adult": 0,
     "title": "Pluribus",
     "mediatype": "show",
@@ -108,31 +117,22 @@
     "release_year": 2025
   },
   {
-    "id": 278624,
-    "rank": 13,
+    "id": 241609,
+    "rank": 14,
     "adult": 0,
-    "title": "Lucky",
+    "title": "Your Friends & Neighbors",
     "mediatype": "show",
-    "imdb_id": "tt34866681",
-    "release_year": 2026
+    "imdb_id": "tt30459041",
+    "release_year": 2025
   },
   {
     "id": 250203,
-    "rank": 14,
+    "rank": 15,
     "adult": 0,
     "title": "Brothers",
     "mediatype": "show",
     "imdb_id": "tt6773088",
     "release_year": 2026
-  },
-  {
-    "id": 136311,
-    "rank": 15,
-    "adult": 0,
-    "title": "Shrinking",
-    "mediatype": "show",
-    "imdb_id": "tt15677150",
-    "release_year": 2023
   },
   {
     "id": 87917,
@@ -144,17 +144,8 @@
     "release_year": 2019
   },
   {
-    "id": 258230,
-    "rank": 17,
-    "adult": 0,
-    "title": "Last Seen",
-    "mediatype": "show",
-    "imdb_id": "tt6037988",
-    "release_year": 2026
-  },
-  {
     "id": 90282,
-    "rank": 18,
+    "rank": 17,
     "adult": 0,
     "title": "The Morning Show",
     "mediatype": "show",
@@ -162,21 +153,30 @@
     "release_year": 2019
   },
   {
-    "id": 252000,
-    "rank": 19,
+    "id": 93740,
+    "rank": 18,
     "adult": 0,
-    "title": "Down Cemetery Road",
+    "title": "Foundation",
     "mediatype": "show",
-    "imdb_id": "tt32132630",
-    "release_year": 2025
+    "imdb_id": "tt0804484",
+    "release_year": 2021
   },
   {
-    "id": 241609,
+    "id": 278624,
+    "rank": 19,
+    "adult": 0,
+    "title": "Lucky",
+    "mediatype": "show",
+    "imdb_id": "tt34866681",
+    "release_year": 2026
+  },
+  {
+    "id": 203744,
     "rank": 20,
     "adult": 0,
-    "title": "Your Friends & Neighbors",
+    "title": "Sugar",
     "mediatype": "show",
-    "imdb_id": "tt30459041",
-    "release_year": 2025
+    "imdb_id": "tt16418808",
+    "release_year": 2024
   }
 ]
