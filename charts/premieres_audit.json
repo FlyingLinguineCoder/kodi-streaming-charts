@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-01T05:26:32.319984+00:00",
+  "generated_at_utc": "2026-12-01T17:09:21.675854+00:00",
   "purpose": "Diagnostic audit only; no verified Kodi widget",
   "source": "Powered by Galaxy Movies - https://www.galaxymovies.app",
   "metadata_source": "MDBList",
@@ -12,31 +12,6 @@
     "needs_metadata": 1
   },
   "candidates": [
-    {
-      "tmdb_id": 1596266,
-      "media_type": "movie",
-      "title": "Seized",
-      "streaming_dates": {
-        "max": "2026-12-01"
-      },
-      "earliest_streaming_date": "2026-12-01",
-      "observed_previous_services": [],
-      "earlier_announced_arrivals": {},
-      "metadata": {
-        "type": "movie",
-        "title": "Seized",
-        "year": 2026,
-        "released": "2026-01-25",
-        "released_digital": "2026-12-01",
-        "runtime": 94
-      },
-      "mdblist_watch_providers": [],
-      "other_watch_providers": [],
-      "status": "potential_premiere_unverified",
-      "reasons": [
-        "No transfer evidence found in incomplete sources; not verified"
-      ]
-    },
     {
       "tmdb_id": 1588626,
       "media_type": "movie",
@@ -645,6 +620,31 @@
         "released": "2026-12-02",
         "released_digital": "2026-12-18",
         "runtime": 120
+      },
+      "mdblist_watch_providers": [],
+      "other_watch_providers": [],
+      "status": "potential_premiere_unverified",
+      "reasons": [
+        "No transfer evidence found in incomplete sources; not verified"
+      ]
+    },
+    {
+      "tmdb_id": 1487852,
+      "media_type": "movie",
+      "title": "March of the Jaguars",
+      "streaming_dates": {
+        "netflix": "2026-12-22"
+      },
+      "earliest_streaming_date": "2026-12-22",
+      "observed_previous_services": [],
+      "earlier_announced_arrivals": {},
+      "metadata": {
+        "type": "movie",
+        "title": "March of the Jaguars",
+        "year": 2026,
+        "released": "2026-10-16",
+        "released_digital": "2026-12-22",
+        "runtime": 75
       },
       "mdblist_watch_providers": [],
       "other_watch_providers": [],
