@@ -1,21 +1,12 @@
 {
-  "generated_at_utc": "2026-11-30T16:24:30.924992+00:00",
+  "generated_at_utc": "2026-12-01T05:26:18.830089+00:00",
   "purpose": "Diagnostic only; no Kodi widget generated",
   "window": {
-    "start": "2026-11-30",
-    "end": "2027-02-28"
+    "start": "2026-12-01",
+    "end": "2027-03-01"
   },
   "limitations": "Calendar labels nominate candidates, not confirmed premieres. Release years do not prove first-ever subscription availability. An untyped premiere, season bundle, or season arrival without a premiere label requires review. Month-only listings are omitted. Movie review records identify films to check for a first U.S. subscription release. Audit-only dates lack a matching calendar entry.",
   "sources": [
-    {
-      "url": "https://press.disneyplus.com/news/next-on-disney-plus-november-2026",
-      "status": "parsed",
-      "text_blocks": 291,
-      "upcoming_dated_entries": 5,
-      "movie_candidates": 0,
-      "series_premiere_candidates": 0,
-      "new_season_candidates": 0
-    },
     {
       "url": "https://press.disneyplus.com/news/next-on-disney-plus-december-2026",
       "status": "parsed",
@@ -34,66 +25,14 @@
       "url": "https://press.disneyplus.com/news/next-on-disney-plus-february-2027",
       "status": "error",
       "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://press.disneyplus.com/news/next-on-disney-plus-march-2027",
+      "status": "error",
+      "error": "HTTP Error 404: Not Found"
     }
   ],
   "results": [
-    {
-      "date": "2026-11-30",
-      "services": [
-        "hulu"
-      ],
-      "title": "Desperately Devoted – New Podcast Episode",
-      "release_year": null,
-      "classification": "excluded_podcast",
-      "confidence": "low",
-      "source": "https://press.disneyplus.com/news/next-on-disney-plus-november-2026"
-    },
-    {
-      "date": "2026-11-30",
-      "services": [
-        "disney-plus",
-        "hulu"
-      ],
-      "title": "Handsome – New Podcast Episode",
-      "release_year": null,
-      "classification": "excluded_podcast",
-      "confidence": "low",
-      "source": "https://press.disneyplus.com/news/next-on-disney-plus-november-2026"
-    },
-    {
-      "date": "2026-11-30",
-      "services": [
-        "disney-plus",
-        "hulu"
-      ],
-      "title": "Mother Knows Murder – New Podcast Episode",
-      "release_year": null,
-      "classification": "excluded_podcast",
-      "confidence": "low",
-      "source": "https://press.disneyplus.com/news/next-on-disney-plus-november-2026"
-    },
-    {
-      "date": "2026-11-30",
-      "services": [
-        "disney-plus"
-      ],
-      "title": "Pod Meets World – New Podcast Episodes",
-      "release_year": null,
-      "classification": "excluded_podcast",
-      "confidence": "low",
-      "source": "https://press.disneyplus.com/news/next-on-disney-plus-november-2026"
-    },
-    {
-      "date": "2026-11-30",
-      "services": [
-        "hulu"
-      ],
-      "title": "That Was Us – New Podcast Episode",
-      "release_year": null,
-      "classification": "excluded_podcast",
-      "confidence": "low",
-      "source": "https://press.disneyplus.com/news/next-on-disney-plus-november-2026"
-    },
     {
       "date": "2026-12-01",
       "services": [
@@ -843,7 +782,7 @@
       "services": [
         "hulu"
       ],
-      "title": "The Mess Around – New Podcast Episode",
+      "title": "The Mess Around with Hannah and Lamorne – New Podcast Episode",
       "release_year": null,
       "classification": "excluded_podcast",
       "confidence": "low",
@@ -1355,7 +1294,7 @@
       "services": [
         "hulu"
       ],
-      "title": "The Mess Around – New Podcast Episode",
+      "title": "The Mess Around with Hannah and Lamorne – New Podcast Episode",
       "release_year": null,
       "classification": "excluded_podcast",
       "confidence": "low",
@@ -1719,7 +1658,7 @@
       "services": [
         "hulu"
       ],
-      "title": "The Mess Around – New Podcast Episode",
+      "title": "The Mess Around with Hannah and Lamorne – New Podcast Episode",
       "release_year": null,
       "classification": "excluded_podcast",
       "confidence": "low",
@@ -2130,7 +2069,7 @@
       "services": [
         "hulu"
       ],
-      "title": "The Mess Around – New Podcast Episode",
+      "title": "The Mess Around with Hannah and Lamorne – New Podcast Episode",
       "release_year": null,
       "classification": "excluded_podcast",
       "confidence": "low",
@@ -2404,7 +2343,7 @@
   ],
   "movie_review": {
     "audit_status": "available",
-    "audit_generated_at_utc": "2026-11-30T04:40:50.710501+00:00",
+    "audit_generated_at_utc": "2026-11-30T16:24:52.363894+00:00",
     "candidates": [
       {
         "title": "Diary of a Wimpy Kid Christmas: The Getaway",
