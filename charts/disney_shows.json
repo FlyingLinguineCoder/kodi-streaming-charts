@@ -45,22 +45,22 @@
     "release_year": 2023
   },
   {
-    "id": 136315,
+    "id": 1100,
     "rank": 6,
+    "adult": 0,
+    "title": "How I Met Your Mother",
+    "mediatype": "show",
+    "imdb_id": "tt0460649",
+    "release_year": 2005
+  },
+  {
+    "id": 136315,
+    "rank": 7,
     "adult": 0,
     "title": "The Bear",
     "mediatype": "show",
     "imdb_id": "tt14452776",
     "release_year": 2022
-  },
-  {
-    "id": 60572,
-    "rank": 7,
-    "adult": 0,
-    "title": "Pokémon",
-    "mediatype": "show",
-    "imdb_id": "tt0168366",
-    "release_year": 1997
   },
   {
     "id": 1508,
@@ -72,13 +72,13 @@
     "release_year": 2005
   },
   {
-    "id": 1100,
+    "id": 84958,
     "rank": 9,
     "adult": 0,
-    "title": "How I Met Your Mother",
+    "title": "Loki",
     "mediatype": "show",
-    "imdb_id": "tt0460649",
-    "release_year": 2005
+    "imdb_id": "tt9140554",
+    "release_year": 2021
   },
   {
     "id": 61617,
@@ -90,26 +90,8 @@
     "release_year": 2014
   },
   {
-    "id": 84958,
-    "rank": 11,
-    "adult": 0,
-    "title": "Loki",
-    "mediatype": "show",
-    "imdb_id": "tt9140554",
-    "release_year": 2021
-  },
-  {
-    "id": 83867,
-    "rank": 12,
-    "adult": 0,
-    "title": "Andor",
-    "mediatype": "show",
-    "imdb_id": "tt9253284",
-    "release_year": 2022
-  },
-  {
     "id": 75219,
-    "rank": 13,
+    "rank": 11,
     "adult": 0,
     "title": "9-1-1",
     "mediatype": "show",
@@ -117,17 +99,62 @@
     "release_year": 2018
   },
   {
-    "id": 220286,
+    "id": 60572,
+    "rank": 12,
+    "adult": 0,
+    "title": "Pokémon",
+    "mediatype": "show",
+    "imdb_id": "tt0168366",
+    "release_year": 1997
+  },
+  {
+    "id": 67178,
+    "rank": 13,
+    "adult": 0,
+    "title": "Marvel's The Punisher",
+    "mediatype": "show",
+    "imdb_id": "tt5675620",
+    "release_year": 2017
+  },
+  {
+    "id": 1678,
     "rank": 14,
     "adult": 0,
-    "title": "Ishura",
+    "title": "The Golden Girls",
     "mediatype": "show",
-    "imdb_id": "tt26713948",
-    "release_year": 2024
+    "imdb_id": "tt0088526",
+    "release_year": 1985
+  },
+  {
+    "id": 83867,
+    "rank": 15,
+    "adult": 0,
+    "title": "Andor",
+    "mediatype": "show",
+    "imdb_id": "tt9253284",
+    "release_year": 2022
+  },
+  {
+    "id": 693,
+    "rank": 16,
+    "adult": 0,
+    "title": "Desperate Housewives",
+    "mediatype": "show",
+    "imdb_id": "tt0410975",
+    "release_year": 2004
+  },
+  {
+    "id": 1685,
+    "rank": 17,
+    "adult": 0,
+    "title": "Project Runway",
+    "mediatype": "show",
+    "imdb_id": "tt0437741",
+    "release_year": 2004
   },
   {
     "id": 2004,
-    "rank": 15,
+    "rank": 18,
     "adult": 0,
     "title": "Malcolm in the Middle",
     "mediatype": "show",
@@ -136,7 +163,7 @@
   },
   {
     "id": 202555,
-    "rank": 16,
+    "rank": 19,
     "adult": 0,
     "title": "Daredevil: Born Again",
     "mediatype": "show",
@@ -144,39 +171,12 @@
     "release_year": 2025
   },
   {
-    "id": 67178,
-    "rank": 17,
-    "adult": 0,
-    "title": "Marvel's The Punisher",
-    "mediatype": "show",
-    "imdb_id": "tt5675620",
-    "release_year": 2017
-  },
-  {
-    "id": 61889,
-    "rank": 18,
-    "adult": 0,
-    "title": "Marvel's Daredevil",
-    "mediatype": "show",
-    "imdb_id": "tt3322312",
-    "release_year": 2015
-  },
-  {
-    "id": 1678,
-    "rank": 19,
-    "adult": 0,
-    "title": "The Golden Girls",
-    "mediatype": "show",
-    "imdb_id": "tt0088526",
-    "release_year": 1985
-  },
-  {
-    "id": 40290,
+    "id": 138501,
     "rank": 20,
     "adult": 0,
-    "title": "MasterChef",
+    "title": "Agatha All Along",
     "mediatype": "show",
-    "imdb_id": "tt1694423",
-    "release_year": 2010
+    "imdb_id": "tt15571732",
+    "release_year": 2024
   }
 ]
