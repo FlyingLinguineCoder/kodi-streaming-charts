@@ -1,141 +1,15 @@
 {
-  "generated_at_utc": "2026-12-03T05:39:36.615151+00:00",
+  "generated_at_utc": "2026-12-03T17:24:51.362233+00:00",
   "purpose": "Diagnostic audit only; no verified Kodi widget",
   "source": "Powered by Galaxy Movies - https://www.galaxymovies.app",
   "metadata_source": "MDBList",
   "metadata_configured": true,
   "limitations": "MDBList watch_providers are not proof of past availability; announced dates may change; change-feed history begins when this workflow was installed. No complete historical subscription catalog is available, so no candidate is confirmed as a premiere.",
   "counts": {
-    "exclude_nonfeature_special": 1,
-    "potential_premiere_unverified": 21,
-    "release_date_conflict": 1,
+    "potential_premiere_unverified": 19,
     "needs_metadata": 1
   },
   "candidates": [
-    {
-      "tmdb_id": 1818957,
-      "media_type": "movie",
-      "title": "Gianmarco Soresi: God Forbid",
-      "streaming_dates": {
-        "netflix": "2026-12-03"
-      },
-      "earliest_streaming_date": "2026-12-03",
-      "observed_previous_services": [],
-      "earlier_announced_arrivals": {},
-      "metadata": {
-        "type": "movie",
-        "title": "Gianmarco Soresi: God Forbid",
-        "year": 2026,
-        "released": "2026-12-03",
-        "released_digital": "2026-12-03",
-        "runtime": null
-      },
-      "status": "exclude_nonfeature_special",
-      "reasons": [
-        "Stand-up comedy special"
-      ]
-    },
-    {
-      "tmdb_id": 1780359,
-      "media_type": "movie",
-      "title": "Jão: Tales from the Void",
-      "streaming_dates": {
-        "netflix": "2026-12-03"
-      },
-      "earliest_streaming_date": "2026-12-03",
-      "observed_previous_services": [],
-      "earlier_announced_arrivals": {},
-      "metadata": {
-        "type": "movie",
-        "title": "Jão: Tales from the Void",
-        "year": 2026,
-        "released": "2026-12-03",
-        "released_digital": "2026-12-03",
-        "runtime": null
-      },
-      "mdblist_watch_providers": [],
-      "other_watch_providers": [],
-      "status": "potential_premiere_unverified",
-      "reasons": [
-        "No transfer evidence found in incomplete sources; not verified"
-      ]
-    },
-    {
-      "tmdb_id": 1620040,
-      "media_type": "movie",
-      "title": "My Brother's Killer",
-      "streaming_dates": {
-        "max": "2026-12-03"
-      },
-      "earliest_streaming_date": "2026-12-03",
-      "observed_previous_services": [],
-      "earlier_announced_arrivals": {},
-      "metadata": {
-        "type": "movie",
-        "title": "My Brother's Killer",
-        "year": 2026,
-        "released": "2026-03-12",
-        "released_digital": null,
-        "runtime": 95
-      },
-      "mdblist_watch_providers": [],
-      "other_watch_providers": [],
-      "status": "potential_premiere_unverified",
-      "reasons": [
-        "No transfer evidence found in incomplete sources; not verified"
-      ]
-    },
-    {
-      "tmdb_id": 1591961,
-      "media_type": "movie",
-      "title": "My Crazy Feminist Girlfriend",
-      "streaming_dates": {
-        "netflix": "2026-12-03"
-      },
-      "earliest_streaming_date": "2026-12-03",
-      "observed_previous_services": [],
-      "earlier_announced_arrivals": {},
-      "metadata": {
-        "type": "movie",
-        "title": "My Crazy Feminist Girlfriend",
-        "year": 2026,
-        "released": "2026-12-03",
-        "released_digital": "2026-12-03",
-        "runtime": null
-      },
-      "mdblist_watch_providers": [],
-      "other_watch_providers": [],
-      "status": "potential_premiere_unverified",
-      "reasons": [
-        "No transfer evidence found in incomplete sources; not verified"
-      ]
-    },
-    {
-      "tmdb_id": 1230440,
-      "media_type": "movie",
-      "title": "Secrets",
-      "streaming_dates": {
-        "netflix": "2026-12-03"
-      },
-      "earliest_streaming_date": "2026-12-03",
-      "observed_previous_services": [],
-      "earlier_announced_arrivals": {},
-      "metadata": {
-        "type": "movie",
-        "title": "Secrets",
-        "year": 2027,
-        "released": "2027-11-18",
-        "released_digital": "2027-11-18",
-        "runtime": 90
-      },
-      "mdblist_watch_providers": [],
-      "other_watch_providers": [],
-      "status": "release_date_conflict",
-      "reasons": [
-        "Theatrical/general release is after streaming arrival",
-        "Digital release is after streaming arrival"
-      ]
-    },
     {
       "tmdb_id": 1732479,
       "media_type": "movie",
@@ -153,6 +27,31 @@
         "released": "2026-11-27",
         "released_digital": "2026-12-04",
         "runtime": 108
+      },
+      "mdblist_watch_providers": [],
+      "other_watch_providers": [],
+      "status": "potential_premiere_unverified",
+      "reasons": [
+        "No transfer evidence found in incomplete sources; not verified"
+      ]
+    },
+    {
+      "tmdb_id": 1847797,
+      "media_type": "movie",
+      "title": "Breaking Spencer Matthews",
+      "streaming_dates": {
+        "disney-plus": "2026-12-04"
+      },
+      "earliest_streaming_date": "2026-12-04",
+      "observed_previous_services": [],
+      "earlier_announced_arrivals": {},
+      "metadata": {
+        "type": "movie",
+        "title": "Breaking Spencer Matthews",
+        "year": 2026,
+        "released": "2026-12-04",
+        "released_digital": "2026-12-04",
+        "runtime": null
       },
       "mdblist_watch_providers": [],
       "other_watch_providers": [],
