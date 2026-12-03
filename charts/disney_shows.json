@@ -27,22 +27,22 @@
     "release_year": 2005
   },
   {
-    "id": 456,
-    "rank": 4,
-    "adult": 0,
-    "title": "The Simpsons",
-    "mediatype": "show",
-    "imdb_id": "tt0096697",
-    "release_year": 1989
-  },
-  {
     "id": 136315,
-    "rank": 5,
+    "rank": 4,
     "adult": 0,
     "title": "The Bear",
     "mediatype": "show",
     "imdb_id": "tt14452776",
     "release_year": 2022
+  },
+  {
+    "id": 260471,
+    "rank": 5,
+    "adult": 0,
+    "title": "Shifting Gears",
+    "mediatype": "show",
+    "imdb_id": "tt31614348",
+    "release_year": 2025
   },
   {
     "id": 1508,
@@ -54,22 +54,22 @@
     "release_year": 2005
   },
   {
-    "id": 1100,
+    "id": 456,
     "rank": 7,
+    "adult": 0,
+    "title": "The Simpsons",
+    "mediatype": "show",
+    "imdb_id": "tt0096697",
+    "release_year": 1989
+  },
+  {
+    "id": 1100,
+    "rank": 8,
     "adult": 0,
     "title": "How I Met Your Mother",
     "mediatype": "show",
     "imdb_id": "tt0460649",
     "release_year": 2005
-  },
-  {
-    "id": 60572,
-    "rank": 8,
-    "adult": 0,
-    "title": "Pokémon",
-    "mediatype": "show",
-    "imdb_id": "tt0168366",
-    "release_year": 1997
   },
   {
     "id": 75219,
@@ -81,35 +81,17 @@
     "release_year": 2018
   },
   {
-    "id": 260471,
+    "id": 60572,
     "rank": 10,
     "adult": 0,
-    "title": "Shifting Gears",
+    "title": "Pokémon",
     "mediatype": "show",
-    "imdb_id": "tt31614348",
-    "release_year": 2025
-  },
-  {
-    "id": 84958,
-    "rank": 11,
-    "adult": 0,
-    "title": "Loki",
-    "mediatype": "show",
-    "imdb_id": "tt9140554",
-    "release_year": 2021
-  },
-  {
-    "id": 61617,
-    "rank": 12,
-    "adult": 0,
-    "title": "Over the Garden Wall",
-    "mediatype": "show",
-    "imdb_id": "tt3718778",
-    "release_year": 2014
+    "imdb_id": "tt0168366",
+    "release_year": 1997
   },
   {
     "id": 208569,
-    "rank": 13,
+    "rank": 11,
     "adult": 0,
     "title": "Will Trent",
     "mediatype": "show",
@@ -117,8 +99,35 @@
     "release_year": 2023
   },
   {
-    "id": 67178,
+    "id": 198178,
+    "rank": 12,
+    "adult": 0,
+    "title": "Wonder Man",
+    "mediatype": "show",
+    "imdb_id": "tt21066182",
+    "release_year": 2026
+  },
+  {
+    "id": 202555,
+    "rank": 13,
+    "adult": 0,
+    "title": "Daredevil: Born Again",
+    "mediatype": "show",
+    "imdb_id": "tt18923754",
+    "release_year": 2025
+  },
+  {
+    "id": 1877,
     "rank": 14,
+    "adult": 0,
+    "title": "Phineas and Ferb",
+    "mediatype": "show",
+    "imdb_id": "tt0852863",
+    "release_year": 2007
+  },
+  {
+    "id": 67178,
+    "rank": 15,
     "adult": 0,
     "title": "Marvel's The Punisher",
     "mediatype": "show",
@@ -126,8 +135,17 @@
     "release_year": 2017
   },
   {
+    "id": 84958,
+    "rank": 16,
+    "adult": 0,
+    "title": "Loki",
+    "mediatype": "show",
+    "imdb_id": "tt9140554",
+    "release_year": 2021
+  },
+  {
     "id": 40290,
-    "rank": 15,
+    "rank": 17,
     "adult": 0,
     "title": "MasterChef",
     "mediatype": "show",
@@ -136,7 +154,7 @@
   },
   {
     "id": 693,
-    "rank": 16,
+    "rank": 18,
     "adult": 0,
     "title": "Desperate Housewives",
     "mediatype": "show",
@@ -144,39 +162,21 @@
     "release_year": 2004
   },
   {
-    "id": 138501,
-    "rank": 17,
-    "adult": 0,
-    "title": "Agatha All Along",
-    "mediatype": "show",
-    "imdb_id": "tt15571732",
-    "release_year": 2024
-  },
-  {
-    "id": 83867,
-    "rank": 18,
-    "adult": 0,
-    "title": "Andor",
-    "mediatype": "show",
-    "imdb_id": "tt9253284",
-    "release_year": 2022
-  },
-  {
-    "id": 198178,
+    "id": 65334,
     "rank": 19,
     "adult": 0,
-    "title": "Wonder Man",
+    "title": "Miraculous: Tales of Ladybug & Cat Noir",
     "mediatype": "show",
-    "imdb_id": "tt21066182",
-    "release_year": 2026
+    "imdb_id": "tt2580046",
+    "release_year": 2015
   },
   {
-    "id": 1403,
+    "id": 4556,
     "rank": 20,
     "adult": 0,
-    "title": "Marvel's Agents of S.H.I.E.L.D.",
+    "title": "Scrubs",
     "mediatype": "show",
-    "imdb_id": "tt2364582",
-    "release_year": 2013
+    "imdb_id": "tt0285403",
+    "release_year": 2001
   }
 ]

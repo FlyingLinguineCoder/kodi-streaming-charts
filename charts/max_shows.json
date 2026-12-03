@@ -9,17 +9,8 @@
     "release_year": 2022
   },
   {
-    "id": 298852,
-    "rank": 2,
-    "adult": 0,
-    "title": "WAR",
-    "mediatype": "show",
-    "imdb_id": "tt37972251",
-    "release_year": 2026
-  },
-  {
     "id": 2190,
-    "rank": 3,
+    "rank": 2,
     "adult": 0,
     "title": "South Park",
     "mediatype": "show",
@@ -27,17 +18,17 @@
     "release_year": 1997
   },
   {
-    "id": 125935,
-    "rank": 4,
+    "id": 298852,
+    "rank": 3,
     "adult": 0,
-    "title": "Abbott Elementary",
+    "title": "WAR",
     "mediatype": "show",
-    "imdb_id": "tt14218830",
-    "release_year": 2021
+    "imdb_id": "tt37972251",
+    "release_year": 2026
   },
   {
     "id": 1104,
-    "rank": 5,
+    "rank": 4,
     "adult": 0,
     "title": "Mad Men",
     "mediatype": "show",
@@ -46,7 +37,7 @@
   },
   {
     "id": 95350,
-    "rank": 6,
+    "rank": 5,
     "adult": 0,
     "title": "Lanterns",
     "mediatype": "show",
@@ -54,35 +45,17 @@
     "release_year": 2026
   },
   {
-    "id": 1668,
-    "rank": 7,
+    "id": 125935,
+    "rank": 6,
     "adult": 0,
-    "title": "Friends",
+    "title": "Abbott Elementary",
     "mediatype": "show",
-    "imdb_id": "tt0108778",
-    "release_year": 1994
-  },
-  {
-    "id": 58957,
-    "rank": 8,
-    "adult": 0,
-    "title": "Nathan for You",
-    "mediatype": "show",
-    "imdb_id": "tt2297757",
-    "release_year": 2013
-  },
-  {
-    "id": 688,
-    "rank": 9,
-    "adult": 0,
-    "title": "The West Wing",
-    "mediatype": "show",
-    "imdb_id": "tt0200276",
-    "release_year": 1999
+    "imdb_id": "tt14218830",
+    "release_year": 2021
   },
   {
     "id": 250307,
-    "rank": 10,
+    "rank": 7,
     "adult": 0,
     "title": "The Pitt",
     "mediatype": "show",
@@ -90,8 +63,17 @@
     "release_year": 2025
   },
   {
+    "id": 1668,
+    "rank": 8,
+    "adult": 0,
+    "title": "Friends",
+    "mediatype": "show",
+    "imdb_id": "tt0108778",
+    "release_year": 1994
+  },
+  {
     "id": 218344,
-    "rank": 11,
+    "rank": 9,
     "adult": 0,
     "title": "Blue Lights",
     "mediatype": "show",
@@ -99,8 +81,17 @@
     "release_year": 2023
   },
   {
+    "id": 58957,
+    "rank": 10,
+    "adult": 0,
+    "title": "Nathan for You",
+    "mediatype": "show",
+    "imdb_id": "tt2297757",
+    "release_year": 2013
+  },
+  {
     "id": 243875,
-    "rank": 12,
+    "rank": 11,
     "adult": 0,
     "title": "Georgie & Mandy's First Marriage",
     "mediatype": "show",
@@ -108,13 +99,22 @@
     "release_year": 2024
   },
   {
-    "id": 301507,
+    "id": 688,
+    "rank": 12,
+    "adult": 0,
+    "title": "The West Wing",
+    "mediatype": "show",
+    "imdb_id": "tt0200276",
+    "release_year": 1999
+  },
+  {
+    "id": 204284,
     "rank": 13,
     "adult": 0,
-    "title": "Heated Rivalry",
+    "title": "The Rehearsal",
     "mediatype": "show",
-    "imdb_id": "tt35495073",
-    "release_year": 2025
+    "imdb_id": "tt10802170",
+    "release_year": 2022
   },
   {
     "id": 285418,
@@ -126,17 +126,8 @@
     "release_year": 2026
   },
   {
-    "id": 61662,
-    "rank": 15,
-    "adult": 0,
-    "title": "Schitt's Creek",
-    "mediatype": "show",
-    "imdb_id": "tt3526078",
-    "release_year": 2015
-  },
-  {
     "id": 1418,
-    "rank": 16,
+    "rank": 15,
     "adult": 0,
     "title": "The Big Bang Theory",
     "mediatype": "show",
@@ -144,39 +135,48 @@
     "release_year": 2007
   },
   {
-    "id": 1399,
+    "id": 301507,
+    "rank": 16,
+    "adult": 0,
+    "title": "Heated Rivalry",
+    "mediatype": "show",
+    "imdb_id": "tt35495073",
+    "release_year": 2025
+  },
+  {
+    "id": 68598,
     "rank": 17,
     "adult": 0,
-    "title": "Game of Thrones",
+    "title": "Holiday Baking Championship",
     "mediatype": "show",
-    "imdb_id": "tt0944947",
-    "release_year": 2011
+    "imdb_id": "tt4226226",
+    "release_year": 2014
   },
   {
-    "id": 204284,
+    "id": 1398,
     "rank": 18,
     "adult": 0,
-    "title": "The Rehearsal",
+    "title": "The Sopranos",
     "mediatype": "show",
-    "imdb_id": "tt10802170",
-    "release_year": 2022
+    "imdb_id": "tt0141842",
+    "release_year": 1999
   },
   {
-    "id": 90972,
+    "id": 61662,
     "rank": 19,
     "adult": 0,
-    "title": "Station Eleven",
+    "title": "Schitt's Creek",
     "mediatype": "show",
-    "imdb_id": "tt10574236",
-    "release_year": 2021
+    "imdb_id": "tt3526078",
+    "release_year": 2015
   },
   {
-    "id": 261668,
+    "id": 1438,
     "rank": 20,
     "adult": 0,
-    "title": "Outrageous",
+    "title": "The Wire",
     "mediatype": "show",
-    "imdb_id": "tt23856916",
-    "release_year": 2025
+    "imdb_id": "tt0306414",
+    "release_year": 2002
   }
 ]

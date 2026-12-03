@@ -1,9 +1,9 @@
 {
-  "generated_at_utc": "2026-12-02T17:19:47.274592+00:00",
+  "generated_at_utc": "2026-12-03T05:39:19.385353+00:00",
   "purpose": "Diagnostic only; no Kodi widget generated",
   "window": {
-    "start": "2026-12-02",
-    "end": "2027-03-02"
+    "start": "2026-12-03",
+    "end": "2027-03-03"
   },
   "limitations": "Calendar labels nominate candidates, not confirmed premieres. Release years do not prove first-ever subscription availability. An untyped premiere, season bundle, or season arrival without a premiere label requires review. Month-only listings are omitted. Movie review records identify films to check for a first U.S. subscription release. Audit-only dates lack a matching calendar entry.",
   "sources": [
@@ -11,9 +11,9 @@
       "url": "https://press.disneyplus.com/news/next-on-disney-plus-december-2026",
       "status": "parsed",
       "text_blocks": 289,
-      "upcoming_dated_entries": 172,
-      "movie_candidates": 10,
-      "series_premiere_candidates": 9,
+      "upcoming_dated_entries": 160,
+      "movie_candidates": 9,
+      "series_premiere_candidates": 8,
       "new_season_candidates": 3
     },
     {
@@ -33,143 +33,6 @@
     }
   ],
   "results": [
-    {
-      "date": "2026-12-02",
-      "services": [
-        "hulu"
-      ],
-      "title": "All’s Fair (Season 2) (Hulu Original) – Finale Episode",
-      "release_year": null,
-      "classification": "excluded_episode_or_live_event",
-      "confidence": "low",
-      "source": "https://press.disneyplus.com/news/next-on-disney-plus-december-2026"
-    },
-    {
-      "date": "2026-12-02",
-      "services": [
-        "hulu"
-      ],
-      "title": "All’s Fair: Official Podcast (Season 2) – Finale Episode",
-      "release_year": null,
-      "classification": "excluded_podcast",
-      "confidence": "low",
-      "source": "https://press.disneyplus.com/news/next-on-disney-plus-december-2026"
-    },
-    {
-      "date": "2026-12-02",
-      "services": [
-        "disney-plus",
-        "hulu"
-      ],
-      "title": "CMA Country Christmas (ABC) – Holiday Special",
-      "release_year": null,
-      "classification": "special_or_event_review",
-      "confidence": "low",
-      "source": "https://press.disneyplus.com/news/next-on-disney-plus-december-2026"
-    },
-    {
-      "date": "2026-12-02",
-      "services": [
-        "disney-plus",
-        "hulu"
-      ],
-      "title": "Dancing with The Holidays (ABC) – Holiday Special",
-      "release_year": null,
-      "classification": "special_or_event_review",
-      "confidence": "low",
-      "source": "https://press.disneyplus.com/news/next-on-disney-plus-december-2026"
-    },
-    {
-      "date": "2026-12-02",
-      "services": [
-        "disney-plus"
-      ],
-      "title": "Disney Storytime (Season 1) – Premiere",
-      "release_year": null,
-      "classification": "series_premiere_candidate",
-      "confidence": "medium",
-      "source": "https://press.disneyplus.com/news/next-on-disney-plus-december-2026"
-    },
-    {
-      "date": "2026-12-02",
-      "services": [
-        "disney-plus",
-        "hulu"
-      ],
-      "title": "Las Culturistas with Matt Rogers and Bowen Yang – New Podcast Episode",
-      "release_year": null,
-      "classification": "excluded_podcast",
-      "confidence": "low",
-      "source": "https://press.disneyplus.com/news/next-on-disney-plus-december-2026"
-    },
-    {
-      "date": "2026-12-02",
-      "services": [
-        "disney-plus",
-        "hulu"
-      ],
-      "title": "Merry Berry Love (Season 1) (Hulu Original) – New Episode",
-      "release_year": null,
-      "classification": "excluded_episode_or_live_event",
-      "confidence": "low",
-      "source": "https://press.disneyplus.com/news/next-on-disney-plus-december-2026"
-    },
-    {
-      "date": "2026-12-02",
-      "services": [
-        "disney-plus"
-      ],
-      "title": "Phineas and Ferb – Holiday Special Episode",
-      "release_year": null,
-      "classification": "excluded_episode_or_live_event",
-      "confidence": "low",
-      "source": "https://press.disneyplus.com/news/next-on-disney-plus-december-2026"
-    },
-    {
-      "date": "2026-12-02",
-      "services": [
-        "hulu"
-      ],
-      "title": "Rivals (Season 2, Part 2) (Hulu Original) – Finale Episode",
-      "release_year": null,
-      "classification": "excluded_episode_or_live_event",
-      "confidence": "low",
-      "source": "https://press.disneyplus.com/news/next-on-disney-plus-december-2026"
-    },
-    {
-      "date": "2026-12-02",
-      "services": [
-        "hulu"
-      ],
-      "title": "Rivals Official Podcast (Season 2) – Finale Episode",
-      "release_year": null,
-      "classification": "excluded_podcast",
-      "confidence": "low",
-      "source": "https://press.disneyplus.com/news/next-on-disney-plus-december-2026"
-    },
-    {
-      "date": "2026-12-02",
-      "services": [
-        "disney-plus",
-        "hulu"
-      ],
-      "title": "Style Wars (Season 1) (Hulu Original) – New Episodes",
-      "release_year": null,
-      "classification": "excluded_episode_or_live_event",
-      "confidence": "low",
-      "source": "https://press.disneyplus.com/news/next-on-disney-plus-december-2026"
-    },
-    {
-      "date": "2026-12-02",
-      "services": [
-        "hulu"
-      ],
-      "title": "The Witch (2015)",
-      "release_year": 2015,
-      "classification": "dated_movie_candidate",
-      "confidence": "medium",
-      "source": "https://press.disneyplus.com/news/next-on-disney-plus-december-2026"
-    },
     {
       "date": "2026-12-03",
       "services": [
