@@ -1,117 +1,17 @@
 {
-  "generated_at_utc": "2026-12-02T05:31:11.562328+00:00",
+  "generated_at_utc": "2026-12-03T05:39:36.615151+00:00",
   "purpose": "Diagnostic audit only; no verified Kodi widget",
   "source": "Powered by Galaxy Movies - https://www.galaxymovies.app",
   "metadata_source": "MDBList",
   "metadata_configured": true,
   "limitations": "MDBList watch_providers are not proof of past availability; announced dates may change; change-feed history begins when this workflow was installed. No complete historical subscription catalog is available, so no candidate is confirmed as a premiere.",
   "counts": {
-    "potential_premiere_unverified": 23,
     "exclude_nonfeature_special": 1,
+    "potential_premiere_unverified": 21,
     "release_date_conflict": 1,
     "needs_metadata": 1
   },
   "candidates": [
-    {
-      "tmdb_id": 1588626,
-      "media_type": "movie",
-      "title": "In a Holidaze",
-      "streaming_dates": {
-        "netflix": "2026-12-02"
-      },
-      "earliest_streaming_date": "2026-12-02",
-      "observed_previous_services": [],
-      "earlier_announced_arrivals": {},
-      "metadata": {
-        "type": "movie",
-        "title": "In a Holidaze",
-        "year": 2026,
-        "released": "2026-12-02",
-        "released_digital": "2026-12-02",
-        "runtime": 107
-      },
-      "mdblist_watch_providers": [],
-      "other_watch_providers": [],
-      "status": "potential_premiere_unverified",
-      "reasons": [
-        "No transfer evidence found in incomplete sources; not verified"
-      ]
-    },
-    {
-      "tmdb_id": 1422041,
-      "media_type": "movie",
-      "title": "La bola negra",
-      "streaming_dates": {
-        "netflix": "2026-12-02"
-      },
-      "earliest_streaming_date": "2026-12-02",
-      "observed_previous_services": [],
-      "earlier_announced_arrivals": {},
-      "metadata": {
-        "type": "movie",
-        "title": "LA BOLA NEGRA",
-        "year": 2026,
-        "released": "2026-09-25",
-        "released_digital": "2026-12-02",
-        "runtime": 159
-      },
-      "mdblist_watch_providers": [],
-      "other_watch_providers": [],
-      "status": "potential_premiere_unverified",
-      "reasons": [
-        "No transfer evidence found in incomplete sources; not verified"
-      ]
-    },
-    {
-      "tmdb_id": 1841173,
-      "media_type": "movie",
-      "title": "Marcos: Another World Is Possible",
-      "streaming_dates": {
-        "netflix": "2026-12-02"
-      },
-      "earliest_streaming_date": "2026-12-02",
-      "observed_previous_services": [],
-      "earlier_announced_arrivals": {},
-      "metadata": {
-        "type": "movie",
-        "title": "Marcos: Another World Is Possible",
-        "year": 2026,
-        "released": "2026-11-27",
-        "released_digital": "2026-12-02",
-        "runtime": null
-      },
-      "mdblist_watch_providers": [],
-      "other_watch_providers": [],
-      "status": "potential_premiere_unverified",
-      "reasons": [
-        "No transfer evidence found in incomplete sources; not verified"
-      ]
-    },
-    {
-      "tmdb_id": 1137888,
-      "media_type": "movie",
-      "title": "The Man with the Bag",
-      "streaming_dates": {
-        "amazon-prime-video": "2026-12-02"
-      },
-      "earliest_streaming_date": "2026-12-02",
-      "observed_previous_services": [],
-      "earlier_announced_arrivals": {},
-      "metadata": {
-        "type": "movie",
-        "title": "The Man with the Bag",
-        "year": 2026,
-        "released": "2026-12-02",
-        "released_digital": "2026-12-02",
-        "runtime": 113
-      },
-      "mdblist_watch_providers": [],
-      "other_watch_providers": [],
-      "status": "potential_premiere_unverified",
-      "reasons": [
-        "No transfer evidence found in incomplete sources; not verified"
-      ]
-    },
     {
       "tmdb_id": 1818957,
       "media_type": "movie",
@@ -464,7 +364,7 @@
     {
       "tmdb_id": 1620662,
       "media_type": "movie",
-      "title": "Campioni",
+      "title": "The Champs",
       "streaming_dates": {
         "netflix": "2026-12-15"
       },
@@ -604,6 +504,31 @@
       ]
     },
     {
+      "tmdb_id": 1619544,
+      "media_type": "movie",
+      "title": "Crappy Birthday to You",
+      "streaming_dates": {
+        "netflix": "2026-12-18"
+      },
+      "earliest_streaming_date": "2026-12-18",
+      "observed_previous_services": [],
+      "earlier_announced_arrivals": {},
+      "metadata": {
+        "type": "movie",
+        "title": "Crappy Birthday to You",
+        "year": 2026,
+        "released": "2026-12-18",
+        "released_digital": "2026-12-18",
+        "runtime": null
+      },
+      "mdblist_watch_providers": [],
+      "other_watch_providers": [],
+      "status": "potential_premiere_unverified",
+      "reasons": [
+        "No transfer evidence found in incomplete sources; not verified"
+      ]
+    },
+    {
       "tmdb_id": 940009,
       "media_type": "movie",
       "title": "Ray Gunn",
@@ -645,6 +570,31 @@
         "released": "2026-10-16",
         "released_digital": "2026-12-22",
         "runtime": 75
+      },
+      "mdblist_watch_providers": [],
+      "other_watch_providers": [],
+      "status": "potential_premiere_unverified",
+      "reasons": [
+        "No transfer evidence found in incomplete sources; not verified"
+      ]
+    },
+    {
+      "tmdb_id": 1457866,
+      "media_type": "movie",
+      "title": "The Further Mis-Adventures of Cliff Booth",
+      "streaming_dates": {
+        "netflix": "2026-12-23"
+      },
+      "earliest_streaming_date": "2026-12-23",
+      "observed_previous_services": [],
+      "earlier_announced_arrivals": {},
+      "metadata": {
+        "type": "movie",
+        "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+        "year": 2026,
+        "released": "2026-11-25",
+        "released_digital": "2026-12-23",
+        "runtime": 141
       },
       "mdblist_watch_providers": [],
       "other_watch_providers": [],
