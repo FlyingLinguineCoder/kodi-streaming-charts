@@ -1,7 +1,16 @@
 [
   {
-    "id": 81723,
+    "id": 125935,
     "rank": 1,
+    "adult": 0,
+    "title": "Abbott Elementary",
+    "mediatype": "show",
+    "imdb_id": "tt14218830",
+    "release_year": 2021
+  },
+  {
+    "id": 81723,
+    "rank": 2,
     "adult": 0,
     "title": "The Gilded Age",
     "mediatype": "show",
@@ -10,7 +19,7 @@
   },
   {
     "id": 2190,
-    "rank": 2,
+    "rank": 3,
     "adult": 0,
     "title": "South Park",
     "mediatype": "show",
@@ -18,31 +27,22 @@
     "release_year": 1997
   },
   {
-    "id": 125935,
-    "rank": 3,
-    "adult": 0,
-    "title": "Abbott Elementary",
-    "mediatype": "show",
-    "imdb_id": "tt14218830",
-    "release_year": 2021
-  },
-  {
-    "id": 95350,
+    "id": 218344,
     "rank": 4,
     "adult": 0,
-    "title": "Lanterns",
+    "title": "Blue Lights",
     "mediatype": "show",
-    "imdb_id": "tt26545992",
-    "release_year": 2026
+    "imdb_id": "tt14466018",
+    "release_year": 2023
   },
   {
-    "id": 90972,
+    "id": 250307,
     "rank": 5,
     "adult": 0,
-    "title": "Station Eleven",
+    "title": "The Pitt",
     "mediatype": "show",
-    "imdb_id": "tt10574236",
-    "release_year": 2021
+    "imdb_id": "tt31938062",
+    "release_year": 2025
   },
   {
     "id": 271938,
@@ -54,26 +54,17 @@
     "release_year": 2025
   },
   {
-    "id": 298852,
+    "id": 90972,
     "rank": 7,
     "adult": 0,
-    "title": "WAR",
+    "title": "Station Eleven",
     "mediatype": "show",
-    "imdb_id": "tt37972251",
-    "release_year": 2026
-  },
-  {
-    "id": 1399,
-    "rank": 8,
-    "adult": 0,
-    "title": "Game of Thrones",
-    "mediatype": "show",
-    "imdb_id": "tt0944947",
-    "release_year": 2011
+    "imdb_id": "tt10574236",
+    "release_year": 2021
   },
   {
     "id": 58957,
-    "rank": 9,
+    "rank": 8,
     "adult": 0,
     "title": "Nathan for You",
     "mediatype": "show",
@@ -81,44 +72,17 @@
     "release_year": 2013
   },
   {
-    "id": 250307,
-    "rank": 10,
+    "id": 298852,
+    "rank": 9,
     "adult": 0,
-    "title": "The Pitt",
+    "title": "WAR",
     "mediatype": "show",
-    "imdb_id": "tt31938062",
-    "release_year": 2025
-  },
-  {
-    "id": 1668,
-    "rank": 11,
-    "adult": 0,
-    "title": "Friends",
-    "mediatype": "show",
-    "imdb_id": "tt0108778",
-    "release_year": 1994
-  },
-  {
-    "id": 206828,
-    "rank": 12,
-    "adult": 0,
-    "title": "DTF St. Louis",
-    "mediatype": "show",
-    "imdb_id": "tt34385331",
+    "imdb_id": "tt37972251",
     "release_year": 2026
   },
   {
-    "id": 218344,
-    "rank": 13,
-    "adult": 0,
-    "title": "Blue Lights",
-    "mediatype": "show",
-    "imdb_id": "tt14466018",
-    "release_year": 2023
-  },
-  {
     "id": 1104,
-    "rank": 14,
+    "rank": 10,
     "adult": 0,
     "title": "Mad Men",
     "mediatype": "show",
@@ -126,8 +90,44 @@
     "release_year": 2007
   },
   {
+    "id": 95350,
+    "rank": 11,
+    "adult": 0,
+    "title": "Lanterns",
+    "mediatype": "show",
+    "imdb_id": "tt26545992",
+    "release_year": 2026
+  },
+  {
+    "id": 243875,
+    "rank": 12,
+    "adult": 0,
+    "title": "Georgie & Mandy's First Marriage",
+    "mediatype": "show",
+    "imdb_id": "tt31589662",
+    "release_year": 2024
+  },
+  {
+    "id": 206828,
+    "rank": 13,
+    "adult": 0,
+    "title": "DTF St. Louis",
+    "mediatype": "show",
+    "imdb_id": "tt34385331",
+    "release_year": 2026
+  },
+  {
+    "id": 224372,
+    "rank": 14,
+    "adult": 0,
+    "title": "A Knight of the Seven Kingdoms",
+    "mediatype": "show",
+    "imdb_id": "tt27497448",
+    "release_year": 2026
+  },
+  {
     "id": 204284,
-    "rank": 16,
+    "rank": 15,
     "adult": 0,
     "title": "The Rehearsal",
     "mediatype": "show",
@@ -136,7 +136,7 @@
   },
   {
     "id": 1418,
-    "rank": 17,
+    "rank": 16,
     "adult": 0,
     "title": "The Big Bang Theory",
     "mediatype": "show",
@@ -144,8 +144,26 @@
     "release_year": 2007
   },
   {
-    "id": 60573,
+    "id": 60625,
+    "rank": 17,
+    "adult": 0,
+    "title": "Rick and Morty",
+    "mediatype": "show",
+    "imdb_id": "tt2861424",
+    "release_year": 2013
+  },
+  {
+    "id": 688,
     "rank": 18,
+    "adult": 0,
+    "title": "The West Wing",
+    "mediatype": "show",
+    "imdb_id": "tt0200276",
+    "release_year": 1999
+  },
+  {
+    "id": 60573,
+    "rank": 19,
     "adult": 0,
     "title": "Silicon Valley",
     "mediatype": "show",
@@ -153,21 +171,12 @@
     "release_year": 2014
   },
   {
-    "id": 72748,
-    "rank": 19,
-    "adult": 0,
-    "title": "Strike",
-    "mediatype": "show",
-    "imdb_id": "tt4276618",
-    "release_year": 2017
-  },
-  {
-    "id": 243875,
+    "id": 46648,
     "rank": 20,
     "adult": 0,
-    "title": "Georgie & Mandy's First Marriage",
+    "title": "True Detective",
     "mediatype": "show",
-    "imdb_id": "tt31589662",
-    "release_year": 2024
+    "imdb_id": "tt2356777",
+    "release_year": 2014
   }
 ]
