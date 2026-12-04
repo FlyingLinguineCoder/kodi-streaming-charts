@@ -1,21 +1,21 @@
 [
   {
-    "id": 1280115,
-    "rank": 1,
-    "adult": 0,
-    "title": "Way of the Warrior Kid",
-    "mediatype": "movie",
-    "imdb_id": "tt32213169",
-    "release_year": 2026
-  },
-  {
     "id": 13187,
-    "rank": 2,
+    "rank": 1,
     "adult": 0,
     "title": "A Charlie Brown Christmas",
     "mediatype": "movie",
     "imdb_id": "tt0059026",
     "release_year": 1965
+  },
+  {
+    "id": 1280115,
+    "rank": 2,
+    "adult": 0,
+    "title": "Way of the Warrior Kid",
+    "mediatype": "movie",
+    "imdb_id": "tt32213169",
+    "release_year": 2026
   },
   {
     "id": 157336,
@@ -45,17 +45,8 @@
     "release_year": 2016
   },
   {
-    "id": 1098006,
-    "rank": 6,
-    "adult": 0,
-    "title": "Fountain of Youth",
-    "mediatype": "movie",
-    "imdb_id": "tt27075958",
-    "release_year": 2025
-  },
-  {
     "id": 881,
-    "rank": 7,
+    "rank": 6,
     "adult": 0,
     "title": "A Few Good Men",
     "mediatype": "movie",
@@ -63,26 +54,17 @@
     "release_year": 1992
   },
   {
-    "id": 686,
-    "rank": 8,
+    "id": 1098006,
+    "rank": 7,
     "adult": 0,
-    "title": "Contact",
+    "title": "Fountain of Youth",
     "mediatype": "movie",
-    "imdb_id": "tt0118884",
-    "release_year": 1997
-  },
-  {
-    "id": 334,
-    "rank": 9,
-    "adult": 0,
-    "title": "Magnolia",
-    "mediatype": "movie",
-    "imdb_id": "tt0175880",
-    "release_year": 1999
+    "imdb_id": "tt27075958",
+    "release_year": 2025
   },
   {
     "id": 1050981,
-    "rank": 10,
+    "rank": 8,
     "adult": 0,
     "title": "Being Heumann",
     "mediatype": "movie",
@@ -90,35 +72,8 @@
     "release_year": 2026
   },
   {
-    "id": 1137844,
-    "rank": 11,
-    "adult": 0,
-    "title": "Mayday",
-    "mediatype": "movie",
-    "imdb_id": "tt28014327",
-    "release_year": 2026
-  },
-  {
-    "id": 207,
-    "rank": 12,
-    "adult": 0,
-    "title": "Dead Poets Society",
-    "mediatype": "movie",
-    "imdb_id": "tt0097165",
-    "release_year": 1989
-  },
-  {
-    "id": 63,
-    "rank": 13,
-    "adult": 0,
-    "title": "Twelve Monkeys",
-    "mediatype": "movie",
-    "imdb_id": "tt0114746",
-    "release_year": 1995
-  },
-  {
     "id": 632856,
-    "rank": 14,
+    "rank": 9,
     "adult": 0,
     "title": "Spirited",
     "mediatype": "movie",
@@ -126,8 +81,26 @@
     "release_year": 2022
   },
   {
+    "id": 686,
+    "rank": 10,
+    "adult": 0,
+    "title": "Contact",
+    "mediatype": "movie",
+    "imdb_id": "tt0118884",
+    "release_year": 1997
+  },
+  {
+    "id": 207,
+    "rank": 11,
+    "adult": 0,
+    "title": "Dead Poets Society",
+    "mediatype": "movie",
+    "imdb_id": "tt0097165",
+    "release_year": 1989
+  },
+  {
     "id": 1288069,
-    "rank": 15,
+    "rank": 12,
     "adult": 0,
     "title": "Tenzing",
     "mediatype": "movie",
@@ -135,8 +108,26 @@
     "release_year": 2026
   },
   {
+    "id": 334,
+    "rank": 13,
+    "adult": 0,
+    "title": "Magnolia",
+    "mediatype": "movie",
+    "imdb_id": "tt0175880",
+    "release_year": 1999
+  },
+  {
+    "id": 1137844,
+    "rank": 14,
+    "adult": 0,
+    "title": "Mayday",
+    "mediatype": "movie",
+    "imdb_id": "tt28014327",
+    "release_year": 2026
+  },
+  {
     "id": 11324,
-    "rank": 16,
+    "rank": 15,
     "adult": 0,
     "title": "Shutter Island",
     "mediatype": "movie",
@@ -144,17 +135,17 @@
     "release_year": 2010
   },
   {
-    "id": 1259102,
-    "rank": 17,
+    "id": 597,
+    "rank": 16,
     "adult": 0,
-    "title": "Eternity",
+    "title": "Titanic",
     "mediatype": "movie",
-    "imdb_id": "tt24950660",
-    "release_year": 2025
+    "imdb_id": "tt0120338",
+    "release_year": 1997
   },
   {
     "id": 911430,
-    "rank": 18,
+    "rank": 17,
     "adult": 0,
     "title": "F1",
     "mediatype": "movie",
@@ -163,12 +154,21 @@
   },
   {
     "id": 616,
-    "rank": 19,
+    "rank": 18,
     "adult": 0,
     "title": "The Last Samurai",
     "mediatype": "movie",
     "imdb_id": "tt0325710",
     "release_year": 2003
+  },
+  {
+    "id": 1259102,
+    "rank": 19,
+    "adult": 0,
+    "title": "Eternity",
+    "mediatype": "movie",
+    "imdb_id": "tt24950660",
+    "release_year": 2025
   },
   {
     "id": 11036,
