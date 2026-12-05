@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-05T04:26:29.624772+00:00",
+  "generated_at_utc": "2026-12-05T16:06:07.844804+00:00",
   "purpose": "Diagnostic audit only; no verified Kodi widget",
   "source": "Powered by Galaxy Movies - https://www.galaxymovies.app",
   "metadata_source": "MDBList",
@@ -380,7 +380,7 @@
     {
       "tmdb_id": 1457866,
       "media_type": "movie",
-      "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+      "title": "The Further Mis-Adventures of Cliff Booth",
       "streaming_dates": {
         "netflix": "2026-12-23"
       },
