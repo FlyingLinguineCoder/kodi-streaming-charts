@@ -1,21 +1,21 @@
 [
   {
-    "id": 273247,
-    "rank": 1,
-    "adult": 0,
-    "title": "The Lowdown",
-    "mediatype": "show",
-    "imdb_id": "tt31289994",
-    "release_year": 2025
-  },
-  {
     "id": 125935,
-    "rank": 2,
+    "rank": 1,
     "adult": 0,
     "title": "Abbott Elementary",
     "mediatype": "show",
     "imdb_id": "tt14218830",
     "release_year": 2021
+  },
+  {
+    "id": 273247,
+    "rank": 2,
+    "adult": 0,
+    "title": "The Lowdown",
+    "mediatype": "show",
+    "imdb_id": "tt31289994",
+    "release_year": 2025
   },
   {
     "id": 14658,
@@ -45,21 +45,21 @@
     "release_year": 2026
   },
   {
-    "id": 291084,
+    "id": 103540,
     "rank": 6,
+    "adult": 0,
+    "title": "Percy Jackson and the Olympians",
+    "mediatype": "show",
+    "imdb_id": "tt12324366",
+    "release_year": 2023
+  },
+  {
+    "id": 291084,
+    "rank": 7,
     "adult": 0,
     "title": "Best Medicine",
     "mediatype": "show",
     "imdb_id": "tt36885662",
-    "release_year": 2026
-  },
-  {
-    "id": 287238,
-    "rank": 7,
-    "adult": 0,
-    "title": "Furious",
-    "mediatype": "show",
-    "imdb_id": "tt36303968",
     "release_year": 2026
   },
   {
@@ -72,17 +72,8 @@
     "release_year": 2024
   },
   {
-    "id": 258866,
-    "rank": 9,
-    "adult": 0,
-    "title": "Dance Moms: A New Era",
-    "mediatype": "show",
-    "imdb_id": "tt32875185",
-    "release_year": 2024
-  },
-  {
     "id": 107113,
-    "rank": 10,
+    "rank": 9,
     "adult": 0,
     "title": "Only Murders in the Building",
     "mediatype": "show",
@@ -90,17 +81,17 @@
     "release_year": 2021
   },
   {
-    "id": 815,
-    "rank": 11,
+    "id": 1457,
+    "rank": 10,
     "adult": 0,
-    "title": "Peep Show",
+    "title": "Pride and Prejudice",
     "mediatype": "show",
-    "imdb_id": "tt0387764",
-    "release_year": 2003
+    "imdb_id": "tt0112130",
+    "release_year": 1995
   },
   {
     "id": 46533,
-    "rank": 12,
+    "rank": 11,
     "adult": 0,
     "title": "The Americans",
     "mediatype": "show",
@@ -108,13 +99,22 @@
     "release_year": 2013
   },
   {
-    "id": 5920,
+    "id": 287238,
+    "rank": 12,
+    "adult": 0,
+    "title": "Furious",
+    "mediatype": "show",
+    "imdb_id": "tt36303968",
+    "release_year": 2026
+  },
+  {
+    "id": 815,
     "rank": 13,
     "adult": 0,
-    "title": "The Mentalist",
+    "title": "Peep Show",
     "mediatype": "show",
-    "imdb_id": "tt1196946",
-    "release_year": 2008
+    "imdb_id": "tt0387764",
+    "release_year": 2003
   },
   {
     "id": 30957,
@@ -126,17 +126,8 @@
     "release_year": 2001
   },
   {
-    "id": 103540,
-    "rank": 15,
-    "adult": 0,
-    "title": "Percy Jackson and the Olympians",
-    "mediatype": "show",
-    "imdb_id": "tt12324366",
-    "release_year": 2023
-  },
-  {
     "id": 208921,
-    "rank": 16,
+    "rank": 15,
     "adult": 0,
     "title": "Rivals",
     "mediatype": "show",
@@ -144,13 +135,22 @@
     "release_year": 2024
   },
   {
-    "id": 1457,
+    "id": 5920,
+    "rank": 16,
+    "adult": 0,
+    "title": "The Mentalist",
+    "mediatype": "show",
+    "imdb_id": "tt1196946",
+    "release_year": 2008
+  },
+  {
+    "id": 2734,
     "rank": 17,
     "adult": 0,
-    "title": "Pride and Prejudice",
+    "title": "Law & Order: Special Victims Unit",
     "mediatype": "show",
-    "imdb_id": "tt0112130",
-    "release_year": 1995
+    "imdb_id": "tt0203259",
+    "release_year": 1999
   },
   {
     "id": 255055,
@@ -171,12 +171,12 @@
     "release_year": 2022
   },
   {
-    "id": 2710,
+    "id": 1416,
     "rank": 20,
     "adult": 0,
-    "title": "It's Always Sunny in Philadelphia",
+    "title": "Grey's Anatomy",
     "mediatype": "show",
-    "imdb_id": "tt0472954",
+    "imdb_id": "tt0413573",
     "release_year": 2005
   }
 ]

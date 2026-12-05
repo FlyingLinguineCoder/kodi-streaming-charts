@@ -1,9 +1,9 @@
 {
-  "generated_at_utc": "2026-12-04T16:23:56.220205+00:00",
+  "generated_at_utc": "2026-12-05T04:26:15.988843+00:00",
   "purpose": "Diagnostic only; no Kodi widget generated",
   "window": {
-    "start": "2026-12-04",
-    "end": "2027-03-04"
+    "start": "2026-12-05",
+    "end": "2027-03-05"
   },
   "limitations": "Calendar labels nominate candidates, not confirmed premieres. Release years do not prove first-ever subscription availability. An untyped premiere, season bundle, or season arrival without a premiere label requires review. Month-only listings are omitted. Movie review records identify films to check for a first U.S. subscription release. Audit-only dates lack a matching calendar entry.",
   "sources": [
@@ -11,7 +11,7 @@
       "url": "https://press.disneyplus.com/news/next-on-disney-plus-december-2026",
       "status": "parsed",
       "text_blocks": 289,
-      "upcoming_dated_entries": 151,
+      "upcoming_dated_entries": 144,
       "movie_candidates": 9,
       "series_premiere_candidates": 8,
       "new_season_candidates": 2
@@ -33,86 +33,6 @@
     }
   ],
   "results": [
-    {
-      "date": "2026-12-04",
-      "services": [
-        "hulu"
-      ],
-      "title": "‘Can You Hide…Shaq?’ (ESPN Original) (ESPN, ABC) – New Episodes",
-      "release_year": null,
-      "classification": "excluded_episode_or_live_event",
-      "confidence": "low",
-      "source": "https://press.disneyplus.com/news/next-on-disney-plus-december-2026"
-    },
-    {
-      "date": "2026-12-04",
-      "services": [
-        "hulu"
-      ],
-      "title": "Celebrity Family Feud (Season 12) (ABC) – Holiday Special Episode",
-      "release_year": null,
-      "classification": "excluded_episode_or_live_event",
-      "confidence": "low",
-      "source": "https://press.disneyplus.com/news/next-on-disney-plus-december-2026"
-    },
-    {
-      "date": "2026-12-04",
-      "services": [
-        "disney-plus"
-      ],
-      "title": "Diary of a Wimpy Kid Christmas: The Getaway – Premiere",
-      "release_year": null,
-      "classification": "premiere_type_review",
-      "confidence": "low",
-      "source": "https://press.disneyplus.com/news/next-on-disney-plus-december-2026"
-    },
-    {
-      "date": "2026-12-04",
-      "services": [
-        "disney-plus",
-        "hulu"
-      ],
-      "title": "Percy Jackson and the Olympians (Season 3) – New Episodes",
-      "release_year": null,
-      "classification": "excluded_episode_or_live_event",
-      "confidence": "low",
-      "source": "https://press.disneyplus.com/news/next-on-disney-plus-december-2026"
-    },
-    {
-      "date": "2026-12-04",
-      "services": [
-        "disney-plus",
-        "hulu"
-      ],
-      "title": "Percy Jackson and the Olympians Official Podcast (Season 3) – New Episode",
-      "release_year": null,
-      "classification": "excluded_podcast",
-      "confidence": "low",
-      "source": "https://press.disneyplus.com/news/next-on-disney-plus-december-2026"
-    },
-    {
-      "date": "2026-12-04",
-      "services": [
-        "disney-plus",
-        "hulu"
-      ],
-      "title": "The Perfect Lie (Season 1) (Hulu Original) – New Episode",
-      "release_year": null,
-      "classification": "excluded_episode_or_live_event",
-      "confidence": "low",
-      "source": "https://press.disneyplus.com/news/next-on-disney-plus-december-2026"
-    },
-    {
-      "date": "2026-12-04",
-      "services": [
-        "hulu"
-      ],
-      "title": "Tokyo Revengers: War of the Three Titans Arc (Hulu Original) – New Episode",
-      "release_year": null,
-      "classification": "excluded_episode_or_live_event",
-      "confidence": "low",
-      "source": "https://press.disneyplus.com/news/next-on-disney-plus-december-2026"
-    },
     {
       "date": "2026-12-05",
       "services": [
@@ -1757,23 +1677,7 @@
   ],
   "movie_review": {
     "audit_status": "available",
-    "audit_generated_at_utc": "2026-12-04T04:40:13.813837+00:00",
-    "candidates": [
-      {
-        "title": "Breaking Spencer Matthews",
-        "tmdb_id": 1847797,
-        "service": "disney-plus",
-        "date": "2026-12-04",
-        "evidence": "movie_audit_only"
-      },
-      {
-        "title": "Diary of a Wimpy Kid Christmas: The Getaway",
-        "tmdb_id": 1519780,
-        "service": "disney-plus",
-        "date": "2026-12-04",
-        "evidence": "calendar_and_movie_audit",
-        "calendar_source": "https://press.disneyplus.com/news/next-on-disney-plus-december-2026"
-      }
-    ]
+    "audit_generated_at_utc": "2026-12-04T16:24:09.810306+00:00",
+    "candidates": []
   }
 }

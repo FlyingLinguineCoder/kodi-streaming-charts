@@ -27,8 +27,26 @@
     "release_year": 2021
   },
   {
-    "id": 14658,
+    "id": 259909,
     "rank": 4,
+    "adult": 0,
+    "title": "Dexter: Resurrection",
+    "mediatype": "show",
+    "imdb_id": "tt33043892",
+    "release_year": 2025
+  },
+  {
+    "id": 153312,
+    "rank": 5,
+    "adult": 0,
+    "title": "Tulsa King",
+    "mediatype": "show",
+    "imdb_id": "tt16358384",
+    "release_year": 2022
+  },
+  {
+    "id": 14658,
+    "rank": 6,
     "adult": 0,
     "title": "Survivor",
     "mediatype": "show",
@@ -37,7 +55,7 @@
   },
   {
     "id": 2190,
-    "rank": 5,
+    "rank": 7,
     "adult": 0,
     "title": "South Park",
     "mediatype": "show",
@@ -45,49 +63,31 @@
     "release_year": 1997
   },
   {
-    "id": 62476,
-    "rank": 6,
-    "adult": 0,
-    "title": "The Bureau",
-    "mediatype": "show",
-    "imdb_id": "tt4063800",
-    "release_year": 2015
-  },
-  {
-    "id": 259909,
-    "rank": 7,
-    "adult": 0,
-    "title": "Dexter: Resurrection",
-    "mediatype": "show",
-    "imdb_id": "tt33043892",
-    "release_year": 2025
-  },
-  {
-    "id": 211288,
+    "id": 113962,
     "rank": 8,
     "adult": 0,
-    "title": "Tracker",
+    "title": "Lioness",
     "mediatype": "show",
-    "imdb_id": "tt13875494",
-    "release_year": 2024
-  },
-  {
-    "id": 153312,
-    "rank": 9,
-    "adult": 0,
-    "title": "Tulsa King",
-    "mediatype": "show",
-    "imdb_id": "tt16358384",
-    "release_year": 2022
+    "imdb_id": "tt13111078",
+    "release_year": 2023
   },
   {
     "id": 30957,
-    "rank": 10,
+    "rank": 9,
     "adult": 0,
     "title": "The Amazing Race",
     "mediatype": "show",
     "imdb_id": "tt0285335",
     "release_year": 2001
+  },
+  {
+    "id": 211288,
+    "rank": 10,
+    "adult": 0,
+    "title": "Tracker",
+    "mediatype": "show",
+    "imdb_id": "tt13875494",
+    "release_year": 2024
   },
   {
     "id": 4614,
@@ -99,17 +99,35 @@
     "release_year": 2003
   },
   {
-    "id": 113962,
+    "id": 226285,
     "rank": 12,
     "adult": 0,
-    "title": "Lioness",
+    "title": "Elsbeth",
     "mediatype": "show",
-    "imdb_id": "tt13111078",
+    "imdb_id": "tt26591110",
+    "release_year": 2024
+  },
+  {
+    "id": 114655,
+    "rank": 13,
+    "adult": 0,
+    "title": "The Curse",
+    "mediatype": "show",
+    "imdb_id": "tt13623608",
     "release_year": 2023
   },
   {
+    "id": 313630,
+    "rank": 14,
+    "adult": 0,
+    "title": "Eternally Yours",
+    "mediatype": "show",
+    "imdb_id": "tt33078239",
+    "release_year": 2026
+  },
+  {
     "id": 58957,
-    "rank": 13,
+    "rank": 15,
     "adult": 0,
     "title": "Nathan for You",
     "mediatype": "show",
@@ -117,8 +135,17 @@
     "release_year": 2013
   },
   {
+    "id": 62476,
+    "rank": 16,
+    "adult": 0,
+    "title": "The Bureau",
+    "mediatype": "show",
+    "imdb_id": "tt4063800",
+    "release_year": 2015
+  },
+  {
     "id": 126027,
-    "rank": 14,
+    "rank": 17,
     "adult": 0,
     "title": "Ghosts",
     "mediatype": "show",
@@ -126,26 +153,8 @@
     "release_year": 2021
   },
   {
-    "id": 243006,
-    "rank": 15,
-    "adult": 0,
-    "title": "NCIS: Origins",
-    "mediatype": "show",
-    "imdb_id": "tt30796986",
-    "release_year": 2024
-  },
-  {
-    "id": 319800,
-    "rank": 16,
-    "adult": 0,
-    "title": "NCIS: New York",
-    "mediatype": "show",
-    "imdb_id": "tt41814550",
-    "release_year": 2026
-  },
-  {
     "id": 290856,
-    "rank": 17,
+    "rank": 18,
     "adult": 0,
     "title": "Marshals",
     "mediatype": "show",
@@ -153,30 +162,21 @@
     "release_year": 2026
   },
   {
-    "id": 1405,
-    "rank": 18,
-    "adult": 0,
-    "title": "Dexter",
-    "mediatype": "show",
-    "imdb_id": "tt0773262",
-    "release_year": 2006
-  },
-  {
-    "id": 1920,
+    "id": 243006,
     "rank": 19,
     "adult": 0,
-    "title": "Twin Peaks",
+    "title": "NCIS: Origins",
     "mediatype": "show",
-    "imdb_id": "tt0098936",
-    "release_year": 1990
+    "imdb_id": "tt30796986",
+    "release_year": 2024
   },
   {
-    "id": 114655,
+    "id": 243875,
     "rank": 20,
     "adult": 0,
-    "title": "The Curse",
+    "title": "Georgie & Mandy's First Marriage",
     "mediatype": "show",
-    "imdb_id": "tt13623608",
-    "release_year": 2023
+    "imdb_id": "tt31589662",
+    "release_year": 2024
   }
 ]

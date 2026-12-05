@@ -18,8 +18,26 @@
     "release_year": 2011
   },
   {
-    "id": 248830,
+    "id": 157061,
     "rank": 3,
+    "adult": 0,
+    "title": "The Devil's Hour",
+    "mediatype": "show",
+    "imdb_id": "tt14379784",
+    "release_year": 2022
+  },
+  {
+    "id": 117488,
+    "rank": 4,
+    "adult": 0,
+    "title": "Yellowjackets",
+    "mediatype": "show",
+    "imdb_id": "tt11041332",
+    "release_year": 2021
+  },
+  {
+    "id": 248830,
+    "rank": 5,
     "adult": 0,
     "title": "Stick",
     "mediatype": "show",
@@ -28,29 +46,11 @@
   },
   {
     "id": 84773,
-    "rank": 4,
+    "rank": 6,
     "adult": 0,
     "title": "The Lord of the Rings: The Rings of Power",
     "mediatype": "show",
     "imdb_id": "tt7631058",
-    "release_year": 2022
-  },
-  {
-    "id": 117488,
-    "rank": 5,
-    "adult": 0,
-    "title": "Yellowjackets",
-    "mediatype": "show",
-    "imdb_id": "tt11041332",
-    "release_year": 2021
-  },
-  {
-    "id": 157061,
-    "rank": 6,
-    "adult": 0,
-    "title": "The Devil's Hour",
-    "mediatype": "show",
-    "imdb_id": "tt14379784",
     "release_year": 2022
   },
   {
@@ -63,17 +63,8 @@
     "release_year": 2022
   },
   {
-    "id": 101352,
-    "rank": 8,
-    "adult": 0,
-    "title": "Panchayat",
-    "mediatype": "show",
-    "imdb_id": "tt12004706",
-    "release_year": 2020
-  },
-  {
     "id": 256711,
-    "rank": 9,
+    "rank": 8,
     "adult": 0,
     "title": "The Rainmaker",
     "mediatype": "show",
@@ -81,13 +72,22 @@
     "release_year": 2025
   },
   {
-    "id": 60948,
+    "id": 261317,
+    "rank": 9,
+    "adult": 0,
+    "title": "Mistletoe Murders",
+    "mediatype": "show",
+    "imdb_id": "tt32378211",
+    "release_year": 2024
+  },
+  {
+    "id": 314360,
     "rank": 10,
     "adult": 0,
-    "title": "12 Monkeys",
+    "title": "YAGA",
     "mediatype": "show",
-    "imdb_id": "tt3148266",
-    "release_year": 2015
+    "imdb_id": "tt39980704",
+    "release_year": 2026
   },
   {
     "id": 1622,
@@ -108,26 +108,35 @@
     "release_year": 2003
   },
   {
-    "id": 261317,
+    "id": 87017,
     "rank": 13,
     "adult": 0,
-    "title": "Mistletoe Murders",
+    "title": "P-Valley",
     "mediatype": "show",
-    "imdb_id": "tt32378211",
-    "release_year": 2024
+    "imdb_id": "tt9340526",
+    "release_year": 2020
   },
   {
-    "id": 314360,
+    "id": 60948,
     "rank": 14,
     "adult": 0,
-    "title": "YAGA",
+    "title": "12 Monkeys",
     "mediatype": "show",
-    "imdb_id": "tt39980704",
-    "release_year": 2026
+    "imdb_id": "tt3148266",
+    "release_year": 2015
+  },
+  {
+    "id": 85077,
+    "rank": 15,
+    "adult": 0,
+    "title": "The Chosen",
+    "mediatype": "show",
+    "imdb_id": "tt5622316",
+    "release_year": 2019
   },
   {
     "id": 120911,
-    "rank": 15,
+    "rank": 16,
     "adult": 0,
     "title": "The Terminal List",
     "mediatype": "show",
@@ -135,8 +144,17 @@
     "release_year": 2022
   },
   {
+    "id": 108978,
+    "rank": 17,
+    "adult": 0,
+    "title": "Reacher",
+    "mediatype": "show",
+    "imdb_id": "tt9288030",
+    "release_year": 2022
+  },
+  {
     "id": 283297,
-    "rank": 16,
+    "rank": 18,
     "adult": 0,
     "title": "Sterling Point",
     "mediatype": "show",
@@ -145,7 +163,7 @@
   },
   {
     "id": 76479,
-    "rank": 17,
+    "rank": 19,
     "adult": 0,
     "title": "The Boys",
     "mediatype": "show",
@@ -153,30 +171,12 @@
     "release_year": 2019
   },
   {
-    "id": 85077,
-    "rank": 18,
-    "adult": 0,
-    "title": "The Chosen",
-    "mediatype": "show",
-    "imdb_id": "tt5622316",
-    "release_year": 2019
-  },
-  {
-    "id": 108978,
-    "rank": 19,
-    "adult": 0,
-    "title": "Reacher",
-    "mediatype": "show",
-    "imdb_id": "tt9288030",
-    "release_year": 2022
-  },
-  {
-    "id": 51704,
+    "id": 101352,
     "rank": 20,
     "adult": 0,
-    "title": "Defiance",
+    "title": "Panchayat",
     "mediatype": "show",
-    "imdb_id": "tt2189221",
-    "release_year": 2013
+    "imdb_id": "tt12004706",
+    "release_year": 2020
   }
 ]
