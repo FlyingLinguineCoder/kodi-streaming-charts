@@ -81,17 +81,8 @@
     "release_year": 2026
   },
   {
-    "id": 196322,
-    "rank": 10,
-    "adult": 0,
-    "title": "Dark Matter",
-    "mediatype": "show",
-    "imdb_id": "tt19231492",
-    "release_year": 2024
-  },
-  {
     "id": 136311,
-    "rank": 11,
+    "rank": 10,
     "adult": 0,
     "title": "Shrinking",
     "mediatype": "show",
@@ -99,17 +90,17 @@
     "release_year": 2023
   },
   {
-    "id": 250203,
-    "rank": 12,
+    "id": 196322,
+    "rank": 11,
     "adult": 0,
-    "title": "Brothers",
+    "title": "Dark Matter",
     "mediatype": "show",
-    "imdb_id": "tt6773088",
-    "release_year": 2026
+    "imdb_id": "tt19231492",
+    "release_year": 2024
   },
   {
     "id": 225171,
-    "rank": 13,
+    "rank": 12,
     "adult": 0,
     "title": "Pluribus",
     "mediatype": "show",
@@ -117,26 +108,17 @@
     "release_year": 2025
   },
   {
-    "id": 306179,
-    "rank": 14,
+    "id": 250203,
+    "rank": 13,
     "adult": 0,
-    "title": "Awkwafina: The Unlikely Cook",
+    "title": "Brothers",
     "mediatype": "show",
-    "imdb_id": "tt38992068",
+    "imdb_id": "tt6773088",
     "release_year": 2026
   },
   {
-    "id": 202411,
-    "rank": 15,
-    "adult": 0,
-    "title": "Monarch: Legacy of Monsters",
-    "mediatype": "show",
-    "imdb_id": "tt17220216",
-    "release_year": 2023
-  },
-  {
     "id": 93740,
-    "rank": 16,
+    "rank": 14,
     "adult": 0,
     "title": "Foundation",
     "mediatype": "show",
@@ -144,8 +126,35 @@
     "release_year": 2021
   },
   {
-    "id": 252107,
+    "id": 306179,
+    "rank": 15,
+    "adult": 0,
+    "title": "Awkwafina: The Unlikely Cook",
+    "mediatype": "show",
+    "imdb_id": "tt38992068",
+    "release_year": 2026
+  },
+  {
+    "id": 247767,
+    "rank": 16,
+    "adult": 0,
+    "title": "The Studio",
+    "mediatype": "show",
+    "imdb_id": "tt23649128",
+    "release_year": 2025
+  },
+  {
+    "id": 95396,
     "rank": 17,
+    "adult": 0,
+    "title": "Severance",
+    "mediatype": "show",
+    "imdb_id": "tt11280740",
+    "release_year": 2022
+  },
+  {
+    "id": 252107,
+    "rank": 18,
     "adult": 0,
     "title": "Star City",
     "mediatype": "show",
@@ -153,22 +162,13 @@
     "release_year": 2026
   },
   {
-    "id": 203744,
-    "rank": 18,
-    "adult": 0,
-    "title": "Sugar",
-    "mediatype": "show",
-    "imdb_id": "tt16418808",
-    "release_year": 2024
-  },
-  {
-    "id": 95396,
+    "id": 87917,
     "rank": 19,
     "adult": 0,
-    "title": "Severance",
+    "title": "For All Mankind",
     "mediatype": "show",
-    "imdb_id": "tt11280740",
-    "release_year": 2022
+    "imdb_id": "tt7772588",
+    "release_year": 2019
   },
   {
     "id": 241609,

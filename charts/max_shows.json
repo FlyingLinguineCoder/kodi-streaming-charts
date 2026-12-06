@@ -18,13 +18,13 @@
     "release_year": 2022
   },
   {
-    "id": 305245,
+    "id": 243875,
     "rank": 3,
     "adult": 0,
-    "title": "Silent Night",
+    "title": "Georgie & Mandy's First Marriage",
     "mediatype": "show",
-    "imdb_id": "tt38961437",
-    "release_year": 2026
+    "imdb_id": "tt31589662",
+    "release_year": 2024
   },
   {
     "id": 2190,
@@ -36,53 +36,8 @@
     "release_year": 1997
   },
   {
-    "id": 243875,
-    "rank": 5,
-    "adult": 0,
-    "title": "Georgie & Mandy's First Marriage",
-    "mediatype": "show",
-    "imdb_id": "tt31589662",
-    "release_year": 2024
-  },
-  {
-    "id": 218344,
-    "rank": 6,
-    "adult": 0,
-    "title": "Blue Lights",
-    "mediatype": "show",
-    "imdb_id": "tt14466018",
-    "release_year": 2023
-  },
-  {
-    "id": 1104,
-    "rank": 7,
-    "adult": 0,
-    "title": "Mad Men",
-    "mediatype": "show",
-    "imdb_id": "tt0804503",
-    "release_year": 2007
-  },
-  {
-    "id": 58957,
-    "rank": 8,
-    "adult": 0,
-    "title": "Nathan for You",
-    "mediatype": "show",
-    "imdb_id": "tt2297757",
-    "release_year": 2013
-  },
-  {
-    "id": 224372,
-    "rank": 9,
-    "adult": 0,
-    "title": "A Knight of the Seven Kingdoms",
-    "mediatype": "show",
-    "imdb_id": "tt27497448",
-    "release_year": 2026
-  },
-  {
     "id": 298852,
-    "rank": 10,
+    "rank": 5,
     "adult": 0,
     "title": "WAR",
     "mediatype": "show",
@@ -90,44 +45,17 @@
     "release_year": 2026
   },
   {
-    "id": 273801,
-    "rank": 11,
+    "id": 305245,
+    "rank": 6,
     "adult": 0,
-    "title": "It's Florida, Man.",
+    "title": "Silent Night",
     "mediatype": "show",
-    "imdb_id": "tt33745056",
-    "release_year": 2024
-  },
-  {
-    "id": 204284,
-    "rank": 12,
-    "adult": 0,
-    "title": "The Rehearsal",
-    "mediatype": "show",
-    "imdb_id": "tt10802170",
-    "release_year": 2022
-  },
-  {
-    "id": 250307,
-    "rank": 13,
-    "adult": 0,
-    "title": "The Pitt",
-    "mediatype": "show",
-    "imdb_id": "tt31938062",
-    "release_year": 2025
-  },
-  {
-    "id": 94997,
-    "rank": 14,
-    "adult": 0,
-    "title": "House of the Dragon",
-    "mediatype": "show",
-    "imdb_id": "tt11198330",
-    "release_year": 2022
+    "imdb_id": "tt38961437",
+    "release_year": 2026
   },
   {
     "id": 72748,
-    "rank": 15,
+    "rank": 7,
     "adult": 0,
     "title": "Strike",
     "mediatype": "show",
@@ -135,8 +63,62 @@
     "release_year": 2017
   },
   {
+    "id": 273801,
+    "rank": 8,
+    "adult": 0,
+    "title": "It's Florida, Man.",
+    "mediatype": "show",
+    "imdb_id": "tt33745056",
+    "release_year": 2024
+  },
+  {
+    "id": 218344,
+    "rank": 9,
+    "adult": 0,
+    "title": "Blue Lights",
+    "mediatype": "show",
+    "imdb_id": "tt14466018",
+    "release_year": 2023
+  },
+  {
+    "id": 58957,
+    "rank": 10,
+    "adult": 0,
+    "title": "Nathan for You",
+    "mediatype": "show",
+    "imdb_id": "tt2297757",
+    "release_year": 2013
+  },
+  {
+    "id": 1104,
+    "rank": 11,
+    "adult": 0,
+    "title": "Mad Men",
+    "mediatype": "show",
+    "imdb_id": "tt0804503",
+    "release_year": 2007
+  },
+  {
+    "id": 250307,
+    "rank": 12,
+    "adult": 0,
+    "title": "The Pitt",
+    "mediatype": "show",
+    "imdb_id": "tt31938062",
+    "release_year": 2025
+  },
+  {
+    "id": 95350,
+    "rank": 13,
+    "adult": 0,
+    "title": "Lanterns",
+    "mediatype": "show",
+    "imdb_id": "tt26545992",
+    "release_year": 2026
+  },
+  {
     "id": 1668,
-    "rank": 16,
+    "rank": 14,
     "adult": 0,
     "title": "Friends",
     "mediatype": "show",
@@ -144,8 +126,44 @@
     "release_year": 1994
   },
   {
-    "id": 1398,
+    "id": 224372,
+    "rank": 15,
+    "adult": 0,
+    "title": "A Knight of the Seven Kingdoms",
+    "mediatype": "show",
+    "imdb_id": "tt27497448",
+    "release_year": 2026
+  },
+  {
+    "id": 94997,
+    "rank": 16,
+    "adult": 0,
+    "title": "House of the Dragon",
+    "mediatype": "show",
+    "imdb_id": "tt11198330",
+    "release_year": 2022
+  },
+  {
+    "id": 342644,
     "rank": 17,
+    "adult": 0,
+    "title": "My Favorite Murder",
+    "mediatype": "show",
+    "imdb_id": "tt51612504",
+    "release_year": 2026
+  },
+  {
+    "id": 89844,
+    "rank": 18,
+    "adult": 0,
+    "title": "30 Coins",
+    "mediatype": "show",
+    "imdb_id": "tt9764386",
+    "release_year": 2020
+  },
+  {
+    "id": 1398,
+    "rank": 19,
     "adult": 0,
     "title": "The Sopranos",
     "mediatype": "show",
@@ -153,30 +171,12 @@
     "release_year": 1999
   },
   {
-    "id": 61662,
-    "rank": 18,
-    "adult": 0,
-    "title": "Schitt's Creek",
-    "mediatype": "show",
-    "imdb_id": "tt3526078",
-    "release_year": 2015
-  },
-  {
-    "id": 1399,
-    "rank": 19,
-    "adult": 0,
-    "title": "Game of Thrones",
-    "mediatype": "show",
-    "imdb_id": "tt0944947",
-    "release_year": 2011
-  },
-  {
-    "id": 342644,
+    "id": 1418,
     "rank": 20,
     "adult": 0,
-    "title": "My Favorite Murder",
+    "title": "The Big Bang Theory",
     "mediatype": "show",
-    "imdb_id": "tt51612504",
-    "release_year": 2026
+    "imdb_id": "tt0898266",
+    "release_year": 2007
   }
 ]

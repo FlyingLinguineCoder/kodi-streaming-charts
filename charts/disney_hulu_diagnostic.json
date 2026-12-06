@@ -1,9 +1,9 @@
 {
-  "generated_at_utc": "2026-12-05T16:05:52.205895+00:00",
+  "generated_at_utc": "2026-12-06T04:22:03.455274+00:00",
   "purpose": "Diagnostic only; no Kodi widget generated",
   "window": {
-    "start": "2026-12-05",
-    "end": "2027-03-05"
+    "start": "2026-12-06",
+    "end": "2027-03-06"
   },
   "limitations": "Calendar labels nominate candidates, not confirmed premieres. Release years do not prove first-ever subscription availability. An untyped premiere, season bundle, or season arrival without a premiere label requires review. Month-only listings are omitted. Movie review records identify films to check for a first U.S. subscription release. Audit-only dates lack a matching calendar entry.",
   "sources": [
@@ -11,7 +11,7 @@
       "url": "https://press.disneyplus.com/news/next-on-disney-plus-december-2026",
       "status": "parsed",
       "text_blocks": 289,
-      "upcoming_dated_entries": 144,
+      "upcoming_dated_entries": 140,
       "movie_candidates": 9,
       "series_premiere_candidates": 8,
       "new_season_candidates": 2
@@ -33,51 +33,6 @@
     }
   ],
   "results": [
-    {
-      "date": "2026-12-05",
-      "services": [
-        "disney-plus"
-      ],
-      "title": "Asia Artist Awards 2026 – Streaming Live @ 4am ET",
-      "release_year": null,
-      "classification": "excluded_episode_or_live_event",
-      "confidence": "low",
-      "source": "https://press.disneyplus.com/news/next-on-disney-plus-december-2026"
-    },
-    {
-      "date": "2026-12-05",
-      "services": [
-        "disney-plus"
-      ],
-      "title": "Chibi Tiny Tales : Shorts ( Season 8) – New Episodes",
-      "release_year": null,
-      "classification": "excluded_episode_or_live_event",
-      "confidence": "low",
-      "source": "https://press.disneyplus.com/news/next-on-disney-plus-december-2026"
-    },
-    {
-      "date": "2026-12-05",
-      "services": [
-        "disney-plus"
-      ],
-      "title": "Ozzy Fox – Premiere",
-      "release_year": null,
-      "classification": "premiere_type_review",
-      "confidence": "low",
-      "source": "https://press.disneyplus.com/news/next-on-disney-plus-december-2026"
-    },
-    {
-      "date": "2026-12-05",
-      "services": [
-        "disney-plus",
-        "hulu"
-      ],
-      "title": "The Perfect Lie (Season 1) (Hulu Original) – Finale Episode",
-      "release_year": null,
-      "classification": "excluded_episode_or_live_event",
-      "confidence": "low",
-      "source": "https://press.disneyplus.com/news/next-on-disney-plus-december-2026"
-    },
     {
       "date": "2026-12-06",
       "services": [
@@ -1677,7 +1632,7 @@
   ],
   "movie_review": {
     "audit_status": "available",
-    "audit_generated_at_utc": "2026-12-05T04:26:29.624772+00:00",
+    "audit_generated_at_utc": "2026-12-05T16:06:07.844804+00:00",
     "candidates": []
   }
 }
