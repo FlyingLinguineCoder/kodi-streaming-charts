@@ -1,12 +1,12 @@
 {
-  "generated_at_utc": "2026-12-06T04:22:25.676191+00:00",
+  "generated_at_utc": "2026-12-06T16:06:56.744250+00:00",
   "purpose": "Diagnostic audit only; no verified Kodi widget",
   "source": "Powered by Galaxy Movies - https://www.galaxymovies.app",
   "metadata_source": "MDBList",
   "metadata_configured": true,
   "limitations": "MDBList watch_providers are not proof of past availability; announced dates may change; change-feed history begins when this workflow was installed. No complete historical subscription catalog is available, so no candidate is confirmed as a premiere.",
   "counts": {
-    "potential_premiere_unverified": 16,
+    "potential_premiere_unverified": 17,
     "needs_metadata": 1
   },
   "candidates": [
@@ -290,6 +290,31 @@
       "metadata": {
         "type": "movie",
         "title": "Crappy Birthday to You",
+        "year": 2026,
+        "released": "2026-12-18",
+        "released_digital": "2026-12-18",
+        "runtime": null
+      },
+      "mdblist_watch_providers": [],
+      "other_watch_providers": [],
+      "status": "potential_premiere_unverified",
+      "reasons": [
+        "No transfer evidence found in incomplete sources; not verified"
+      ]
+    },
+    {
+      "tmdb_id": 1852796,
+      "media_type": "movie",
+      "title": "Love Scam Aur Dhokha: The Sukesh Chandrashekhar Story",
+      "streaming_dates": {
+        "netflix": "2026-12-18"
+      },
+      "earliest_streaming_date": "2026-12-18",
+      "observed_previous_services": [],
+      "earlier_announced_arrivals": {},
+      "metadata": {
+        "type": "movie",
+        "title": "Love Scam Aur Dhokha: The Sukesh Chandrashekhar Story",
         "year": 2026,
         "released": "2026-12-18",
         "released_digital": "2026-12-18",
