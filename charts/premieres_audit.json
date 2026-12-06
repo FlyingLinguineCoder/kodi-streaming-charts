@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-05T16:06:07.844804+00:00",
+  "generated_at_utc": "2026-12-06T04:22:25.676191+00:00",
   "purpose": "Diagnostic audit only; no verified Kodi widget",
   "source": "Powered by Galaxy Movies - https://www.galaxymovies.app",
   "metadata_source": "MDBList",
@@ -101,7 +101,7 @@
         "year": 2026,
         "released": "2026-12-11",
         "released_digital": "2026-12-11",
-        "runtime": null
+        "runtime": 126
       },
       "mdblist_watch_providers": [],
       "other_watch_providers": [],
