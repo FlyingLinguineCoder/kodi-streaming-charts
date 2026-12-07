@@ -912,6 +912,22 @@
     "rank": 57
   },
   {
+    "id": 259878,
+    "title": "Vought Rising",
+    "mediatype": "show",
+    "premiere_date": "2027-03-03",
+    "premiere_type": "series",
+    "season": 1,
+    "services": [
+      "amazon-prime-video"
+    ],
+    "description": "A twisted murder mystery about the origins of Vought in the 1950s, the early exploits of Soldier Boy, and the diabolical maneuvers of a Supe known to fans as Stormfront, who was then going by the name Clara Vought.\n\nNew series listed for Prime Video on March 3, 2027. Schedule from TVmaze; U.S. streaming availability not independently verified.",
+    "source": "https://www.tvmaze.com/episodes/3849108/vought-rising-1x01-tba",
+    "verification": "tvmaze_schedule_us_unverified",
+    "imdb_id": "tt33041431",
+    "rank": 58
+  },
+  {
     "id": 247767,
     "title": "The Studio",
     "mediatype": "show",
@@ -925,7 +941,7 @@
     "source": "https://www.tvmaze.com/episodes/3842265/the-studio-2x01-tba",
     "verification": "tvmaze_schedule_us_unverified",
     "imdb_id": "tt23649128",
-    "rank": 58
+    "rank": 59
   },
   {
     "id": 219080,
@@ -941,7 +957,7 @@
     "source": "https://www.tvmaze.com/episodes/3821300/the-mighty-nein-2x01-tba",
     "verification": "tvmaze_schedule_us_unverified",
     "imdb_id": "tt26453092",
-    "rank": 59
+    "rank": 60
   },
   {
     "id": 311947,
@@ -957,7 +973,7 @@
     "source": "https://www.tvmaze.com/episodes/3844133/kennedy-1x01-episode-1",
     "verification": "tvmaze_schedule_us_unverified",
     "imdb_id": "tt30292738",
-    "rank": 60
+    "rank": 61
   },
   {
     "id": 90282,
@@ -973,6 +989,6 @@
     "source": "https://www.tvmaze.com/episodes/3844099/the-morning-show-5x01-episode-1",
     "verification": "tvmaze_schedule_us_unverified",
     "imdb_id": "tt7203552",
-    "rank": 61
+    "rank": 62
   }
 ]
