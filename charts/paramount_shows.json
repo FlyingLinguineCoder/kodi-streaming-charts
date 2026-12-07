@@ -27,17 +27,8 @@
     "release_year": 2026
   },
   {
-    "id": 153312,
-    "rank": 4,
-    "adult": 0,
-    "title": "Tulsa King",
-    "mediatype": "show",
-    "imdb_id": "tt16358384",
-    "release_year": 2022
-  },
-  {
     "id": 259909,
-    "rank": 5,
+    "rank": 4,
     "adult": 0,
     "title": "Dexter: Resurrection",
     "mediatype": "show",
@@ -45,31 +36,40 @@
     "release_year": 2025
   },
   {
-    "id": 2190,
-    "rank": 6,
+    "id": 153312,
+    "rank": 5,
     "adult": 0,
-    "title": "South Park",
+    "title": "Tulsa King",
     "mediatype": "show",
-    "imdb_id": "tt0121955",
-    "release_year": 1997
-  },
-  {
-    "id": 113962,
-    "rank": 7,
-    "adult": 0,
-    "title": "Lioness",
-    "mediatype": "show",
-    "imdb_id": "tt13111078",
-    "release_year": 2023
+    "imdb_id": "tt16358384",
+    "release_year": 2022
   },
   {
     "id": 211288,
-    "rank": 8,
+    "rank": 6,
     "adult": 0,
     "title": "Tracker",
     "mediatype": "show",
     "imdb_id": "tt13875494",
     "release_year": 2024
+  },
+  {
+    "id": 290856,
+    "rank": 7,
+    "adult": 0,
+    "title": "Marshals",
+    "mediatype": "show",
+    "imdb_id": "tt36849871",
+    "release_year": 2026
+  },
+  {
+    "id": 2190,
+    "rank": 8,
+    "adult": 0,
+    "title": "South Park",
+    "mediatype": "show",
+    "imdb_id": "tt0121955",
+    "release_year": 1997
   },
   {
     "id": 243875,
@@ -81,17 +81,8 @@
     "release_year": 2024
   },
   {
-    "id": 58957,
-    "rank": 10,
-    "adult": 0,
-    "title": "Nathan for You",
-    "mediatype": "show",
-    "imdb_id": "tt2297757",
-    "release_year": 2013
-  },
-  {
     "id": 126027,
-    "rank": 11,
+    "rank": 10,
     "adult": 0,
     "title": "Ghosts",
     "mediatype": "show",
@@ -99,22 +90,31 @@
     "release_year": 2021
   },
   {
-    "id": 226285,
-    "rank": 12,
+    "id": 113962,
+    "rank": 11,
     "adult": 0,
-    "title": "Elsbeth",
+    "title": "Lioness",
     "mediatype": "show",
-    "imdb_id": "tt26591110",
-    "release_year": 2024
+    "imdb_id": "tt13111078",
+    "release_year": 2023
   },
   {
-    "id": 290856,
+    "id": 6357,
+    "rank": 12,
+    "adult": 0,
+    "title": "The Twilight Zone",
+    "mediatype": "show",
+    "imdb_id": "tt0052520",
+    "release_year": 1959
+  },
+  {
+    "id": 58957,
     "rank": 13,
     "adult": 0,
-    "title": "Marshals",
+    "title": "Nathan for You",
     "mediatype": "show",
-    "imdb_id": "tt36849871",
-    "release_year": 2026
+    "imdb_id": "tt2297757",
+    "release_year": 2013
   },
   {
     "id": 4614,
@@ -126,26 +126,8 @@
     "release_year": 2003
   },
   {
-    "id": 1920,
-    "rank": 15,
-    "adult": 0,
-    "title": "Twin Peaks",
-    "mediatype": "show",
-    "imdb_id": "tt0098936",
-    "release_year": 1990
-  },
-  {
-    "id": 6357,
-    "rank": 16,
-    "adult": 0,
-    "title": "The Twilight Zone",
-    "mediatype": "show",
-    "imdb_id": "tt0052520",
-    "release_year": 1959
-  },
-  {
     "id": 14658,
-    "rank": 17,
+    "rank": 15,
     "adult": 0,
     "title": "Survivor",
     "mediatype": "show",
@@ -154,12 +136,30 @@
   },
   {
     "id": 1405,
-    "rank": 18,
+    "rank": 16,
     "adult": 0,
     "title": "Dexter",
     "mediatype": "show",
     "imdb_id": "tt0773262",
     "release_year": 2006
+  },
+  {
+    "id": 1920,
+    "rank": 17,
+    "adult": 0,
+    "title": "Twin Peaks",
+    "mediatype": "show",
+    "imdb_id": "tt0098936",
+    "release_year": 1990
+  },
+  {
+    "id": 313630,
+    "rank": 18,
+    "adult": 0,
+    "title": "Eternally Yours",
+    "mediatype": "show",
+    "imdb_id": "tt33078239",
+    "release_year": 2026
   },
   {
     "id": 30957,
@@ -171,12 +171,12 @@
     "release_year": 2001
   },
   {
-    "id": 114655,
+    "id": 157741,
     "rank": 20,
     "adult": 0,
-    "title": "The Curse",
+    "title": "Landman",
     "mediatype": "show",
-    "imdb_id": "tt13623608",
-    "release_year": 2023
+    "imdb_id": "tt14186672",
+    "release_year": 2024
   }
 ]
