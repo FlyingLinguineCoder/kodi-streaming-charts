@@ -18,17 +18,8 @@
     "release_year": 2017
   },
   {
-    "id": 298852,
-    "rank": 3,
-    "adult": 0,
-    "title": "WAR",
-    "mediatype": "show",
-    "imdb_id": "tt37972251",
-    "release_year": 2026
-  },
-  {
     "id": 125935,
-    "rank": 4,
+    "rank": 3,
     "adult": 0,
     "title": "Abbott Elementary",
     "mediatype": "show",
@@ -37,7 +28,7 @@
   },
   {
     "id": 2190,
-    "rank": 5,
+    "rank": 4,
     "adult": 0,
     "title": "South Park",
     "mediatype": "show",
@@ -45,26 +36,17 @@
     "release_year": 1997
   },
   {
-    "id": 243875,
-    "rank": 6,
+    "id": 298852,
+    "rank": 5,
     "adult": 0,
-    "title": "Georgie & Mandy's First Marriage",
+    "title": "WAR",
     "mediatype": "show",
-    "imdb_id": "tt31589662",
-    "release_year": 2024
-  },
-  {
-    "id": 1104,
-    "rank": 7,
-    "adult": 0,
-    "title": "Mad Men",
-    "mediatype": "show",
-    "imdb_id": "tt0804503",
-    "release_year": 2007
+    "imdb_id": "tt37972251",
+    "release_year": 2026
   },
   {
     "id": 58957,
-    "rank": 8,
+    "rank": 6,
     "adult": 0,
     "title": "Nathan for You",
     "mediatype": "show",
@@ -72,8 +54,17 @@
     "release_year": 2013
   },
   {
+    "id": 243875,
+    "rank": 7,
+    "adult": 0,
+    "title": "Georgie & Mandy's First Marriage",
+    "mediatype": "show",
+    "imdb_id": "tt31589662",
+    "release_year": 2024
+  },
+  {
     "id": 250307,
-    "rank": 9,
+    "rank": 8,
     "adult": 0,
     "title": "The Pitt",
     "mediatype": "show",
@@ -81,17 +72,8 @@
     "release_year": 2025
   },
   {
-    "id": 1399,
-    "rank": 10,
-    "adult": 0,
-    "title": "Game of Thrones",
-    "mediatype": "show",
-    "imdb_id": "tt0944947",
-    "release_year": 2011
-  },
-  {
     "id": 1668,
-    "rank": 11,
+    "rank": 9,
     "adult": 0,
     "title": "Friends",
     "mediatype": "show",
@@ -99,8 +81,17 @@
     "release_year": 1994
   },
   {
+    "id": 1104,
+    "rank": 10,
+    "adult": 0,
+    "title": "Mad Men",
+    "mediatype": "show",
+    "imdb_id": "tt0804503",
+    "release_year": 2007
+  },
+  {
     "id": 218344,
-    "rank": 12,
+    "rank": 11,
     "adult": 0,
     "title": "Blue Lights",
     "mediatype": "show",
@@ -109,12 +100,21 @@
   },
   {
     "id": 95350,
-    "rank": 13,
+    "rank": 12,
     "adult": 0,
     "title": "Lanterns",
     "mediatype": "show",
     "imdb_id": "tt26545992",
     "release_year": 2026
+  },
+  {
+    "id": 1399,
+    "rank": 13,
+    "adult": 0,
+    "title": "Game of Thrones",
+    "mediatype": "show",
+    "imdb_id": "tt0944947",
+    "release_year": 2011
   },
   {
     "id": 273801,
@@ -126,8 +126,17 @@
     "release_year": 2024
   },
   {
-    "id": 1398,
+    "id": 4613,
     "rank": 15,
+    "adult": 0,
+    "title": "Band of Brothers",
+    "mediatype": "show",
+    "imdb_id": "tt0185906",
+    "release_year": 2001
+  },
+  {
+    "id": 1398,
+    "rank": 16,
     "adult": 0,
     "title": "The Sopranos",
     "mediatype": "show",
@@ -135,35 +144,17 @@
     "release_year": 1999
   },
   {
-    "id": 1418,
-    "rank": 16,
-    "adult": 0,
-    "title": "The Big Bang Theory",
-    "mediatype": "show",
-    "imdb_id": "tt0898266",
-    "release_year": 2007
-  },
-  {
-    "id": 204284,
+    "id": 206828,
     "rank": 17,
     "adult": 0,
-    "title": "The Rehearsal",
+    "title": "DTF St. Louis",
     "mediatype": "show",
-    "imdb_id": "tt10802170",
-    "release_year": 2022
-  },
-  {
-    "id": 224372,
-    "rank": 18,
-    "adult": 0,
-    "title": "A Knight of the Seven Kingdoms",
-    "mediatype": "show",
-    "imdb_id": "tt27497448",
+    "imdb_id": "tt34385331",
     "release_year": 2026
   },
   {
     "id": 46648,
-    "rank": 19,
+    "rank": 18,
     "adult": 0,
     "title": "True Detective",
     "mediatype": "show",
@@ -171,12 +162,21 @@
     "release_year": 2014
   },
   {
-    "id": 61662,
+    "id": 257994,
+    "rank": 19,
+    "adult": 0,
+    "title": "Half Man",
+    "mediatype": "show",
+    "imdb_id": "tt32767294",
+    "release_year": 2026
+  },
+  {
+    "id": 341164,
     "rank": 20,
     "adult": 0,
-    "title": "Schitt's Creek",
+    "title": "OOBAH: Scams for a Better Tomorrow",
     "mediatype": "show",
-    "imdb_id": "tt3526078",
-    "release_year": 2015
+    "imdb_id": "tt50688819",
+    "release_year": 2026
   }
 ]
