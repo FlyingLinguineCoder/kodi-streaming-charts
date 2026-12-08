@@ -27,17 +27,8 @@
     "release_year": 1989
   },
   {
-    "id": 1416,
-    "rank": 4,
-    "adult": 0,
-    "title": "Grey's Anatomy",
-    "mediatype": "show",
-    "imdb_id": "tt0413573",
-    "release_year": 2005
-  },
-  {
     "id": 136315,
-    "rank": 5,
+    "rank": 4,
     "adult": 0,
     "title": "The Bear",
     "mediatype": "show",
@@ -46,12 +37,21 @@
   },
   {
     "id": 84958,
-    "rank": 6,
+    "rank": 5,
     "adult": 0,
     "title": "Loki",
     "mediatype": "show",
     "imdb_id": "tt9140554",
     "release_year": 2021
+  },
+  {
+    "id": 1416,
+    "rank": 6,
+    "adult": 0,
+    "title": "Grey's Anatomy",
+    "mediatype": "show",
+    "imdb_id": "tt0413573",
+    "release_year": 2005
   },
   {
     "id": 60572,
@@ -63,8 +63,35 @@
     "release_year": 1997
   },
   {
-    "id": 208569,
+    "id": 1100,
     "rank": 8,
+    "adult": 0,
+    "title": "How I Met Your Mother",
+    "mediatype": "show",
+    "imdb_id": "tt0460649",
+    "release_year": 2005
+  },
+  {
+    "id": 83867,
+    "rank": 9,
+    "adult": 0,
+    "title": "Andor",
+    "mediatype": "show",
+    "imdb_id": "tt9253284",
+    "release_year": 2022
+  },
+  {
+    "id": 61617,
+    "rank": 10,
+    "adult": 0,
+    "title": "Over the Garden Wall",
+    "mediatype": "show",
+    "imdb_id": "tt3718778",
+    "release_year": 2014
+  },
+  {
+    "id": 208569,
+    "rank": 11,
     "adult": 0,
     "title": "Will Trent",
     "mediatype": "show",
@@ -72,8 +99,26 @@
     "release_year": 2023
   },
   {
+    "id": 4556,
+    "rank": 12,
+    "adult": 0,
+    "title": "Scrubs",
+    "mediatype": "show",
+    "imdb_id": "tt0285403",
+    "release_year": 2001
+  },
+  {
+    "id": 65334,
+    "rank": 13,
+    "adult": 0,
+    "title": "Miraculous: Tales of Ladybug & Cat Noir",
+    "mediatype": "show",
+    "imdb_id": "tt2580046",
+    "release_year": 2015
+  },
+  {
     "id": 198178,
-    "rank": 9,
+    "rank": 14,
     "adult": 0,
     "title": "Wonder Man",
     "mediatype": "show",
@@ -82,7 +127,7 @@
   },
   {
     "id": 75219,
-    "rank": 10,
+    "rank": 15,
     "adult": 0,
     "title": "9-1-1",
     "mediatype": "show",
@@ -90,26 +135,8 @@
     "release_year": 2018
   },
   {
-    "id": 1100,
-    "rank": 11,
-    "adult": 0,
-    "title": "How I Met Your Mother",
-    "mediatype": "show",
-    "imdb_id": "tt0460649",
-    "release_year": 2005
-  },
-  {
-    "id": 61617,
-    "rank": 12,
-    "adult": 0,
-    "title": "Over the Garden Wall",
-    "mediatype": "show",
-    "imdb_id": "tt3718778",
-    "release_year": 2014
-  },
-  {
     "id": 88396,
-    "rank": 13,
+    "rank": 16,
     "adult": 0,
     "title": "The Falcon and the Winter Soldier",
     "mediatype": "show",
@@ -117,17 +144,8 @@
     "release_year": 2021
   },
   {
-    "id": 4556,
-    "rank": 14,
-    "adult": 0,
-    "title": "Scrubs",
-    "mediatype": "show",
-    "imdb_id": "tt0285403",
-    "release_year": 2001
-  },
-  {
     "id": 1508,
-    "rank": 15,
+    "rank": 17,
     "adult": 0,
     "title": "Dancing with the Stars",
     "mediatype": "show",
@@ -135,48 +153,30 @@
     "release_year": 2005
   },
   {
+    "id": 1417,
+    "rank": 18,
+    "adult": 0,
+    "title": "Glee",
+    "mediatype": "show",
+    "imdb_id": "tt1327801",
+    "release_year": 2009
+  },
+  {
+    "id": 138501,
+    "rank": 19,
+    "adult": 0,
+    "title": "Agatha All Along",
+    "mediatype": "show",
+    "imdb_id": "tt15571732",
+    "release_year": 2024
+  },
+  {
     "id": 67178,
-    "rank": 16,
+    "rank": 20,
     "adult": 0,
     "title": "Marvel's The Punisher",
     "mediatype": "show",
     "imdb_id": "tt5675620",
     "release_year": 2017
-  },
-  {
-    "id": 83867,
-    "rank": 17,
-    "adult": 0,
-    "title": "Andor",
-    "mediatype": "show",
-    "imdb_id": "tt9253284",
-    "release_year": 2022
-  },
-  {
-    "id": 693,
-    "rank": 18,
-    "adult": 0,
-    "title": "Desperate Housewives",
-    "mediatype": "show",
-    "imdb_id": "tt0410975",
-    "release_year": 2004
-  },
-  {
-    "id": 65334,
-    "rank": 19,
-    "adult": 0,
-    "title": "Miraculous: Tales of Ladybug & Cat Noir",
-    "mediatype": "show",
-    "imdb_id": "tt2580046",
-    "release_year": 2015
-  },
-  {
-    "id": 138502,
-    "rank": 20,
-    "adult": 0,
-    "title": "X-Men '97",
-    "mediatype": "show",
-    "imdb_id": "tt16026746",
-    "release_year": 2024
   }
 ]

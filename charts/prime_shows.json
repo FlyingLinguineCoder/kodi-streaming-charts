@@ -27,53 +27,8 @@
     "release_year": 2021
   },
   {
-    "id": 157061,
-    "rank": 4,
-    "adult": 0,
-    "title": "The Devil's Hour",
-    "mediatype": "show",
-    "imdb_id": "tt14379784",
-    "release_year": 2022
-  },
-  {
-    "id": 1667,
-    "rank": 5,
-    "adult": 0,
-    "title": "Saturday Night Live",
-    "mediatype": "show",
-    "imdb_id": "tt0072562",
-    "release_year": 1975
-  },
-  {
-    "id": 84773,
-    "rank": 6,
-    "adult": 0,
-    "title": "The Lord of the Rings: The Rings of Power",
-    "mediatype": "show",
-    "imdb_id": "tt7631058",
-    "release_year": 2022
-  },
-  {
-    "id": 85077,
-    "rank": 7,
-    "adult": 0,
-    "title": "The Chosen",
-    "mediatype": "show",
-    "imdb_id": "tt5622316",
-    "release_year": 2019
-  },
-  {
-    "id": 248830,
-    "rank": 8,
-    "adult": 0,
-    "title": "Stick",
-    "mediatype": "show",
-    "imdb_id": "tt31710249",
-    "release_year": 2025
-  },
-  {
     "id": 95480,
-    "rank": 9,
+    "rank": 4,
     "adult": 0,
     "title": "Slow Horses",
     "mediatype": "show",
@@ -81,8 +36,26 @@
     "release_year": 2022
   },
   {
+    "id": 84773,
+    "rank": 5,
+    "adult": 0,
+    "title": "The Lord of the Rings: The Rings of Power",
+    "mediatype": "show",
+    "imdb_id": "tt7631058",
+    "release_year": 2022
+  },
+  {
+    "id": 248830,
+    "rank": 6,
+    "adult": 0,
+    "title": "Stick",
+    "mediatype": "show",
+    "imdb_id": "tt31710249",
+    "release_year": 2025
+  },
+  {
     "id": 256711,
-    "rank": 10,
+    "rank": 7,
     "adult": 0,
     "title": "The Rainmaker",
     "mediatype": "show",
@@ -90,22 +63,49 @@
     "release_year": 2025
   },
   {
-    "id": 815,
-    "rank": 11,
+    "id": 85077,
+    "rank": 8,
     "adult": 0,
-    "title": "Peep Show",
+    "title": "The Chosen",
     "mediatype": "show",
-    "imdb_id": "tt0387764",
-    "release_year": 2003
+    "imdb_id": "tt5622316",
+    "release_year": 2019
+  },
+  {
+    "id": 1667,
+    "rank": 9,
+    "adult": 0,
+    "title": "Saturday Night Live",
+    "mediatype": "show",
+    "imdb_id": "tt0072562",
+    "release_year": 1975
+  },
+  {
+    "id": 157061,
+    "rank": 10,
+    "adult": 0,
+    "title": "The Devil's Hour",
+    "mediatype": "show",
+    "imdb_id": "tt14379784",
+    "release_year": 2022
   },
   {
     "id": 261317,
-    "rank": 12,
+    "rank": 11,
     "adult": 0,
     "title": "Mistletoe Murders",
     "mediatype": "show",
     "imdb_id": "tt32378211",
     "release_year": 2024
+  },
+  {
+    "id": 257519,
+    "rank": 12,
+    "adult": 0,
+    "title": "Bait",
+    "mediatype": "show",
+    "imdb_id": "tt32252887",
+    "release_year": 2026
   },
   {
     "id": 258862,
@@ -117,17 +117,8 @@
     "release_year": 2026
   },
   {
-    "id": 92957,
-    "rank": 14,
-    "adult": 0,
-    "title": "The Gulf",
-    "mediatype": "show",
-    "imdb_id": "tt9855482",
-    "release_year": 2019
-  },
-  {
     "id": 288673,
-    "rank": 15,
+    "rank": 14,
     "adult": 0,
     "title": "Carrie",
     "mediatype": "show",
@@ -135,35 +126,35 @@
     "release_year": 2026
   },
   {
-    "id": 120911,
+    "id": 92957,
+    "rank": 15,
+    "adult": 0,
+    "title": "The Gulf",
+    "mediatype": "show",
+    "imdb_id": "tt9855482",
+    "release_year": 2019
+  },
+  {
+    "id": 815,
     "rank": 16,
     "adult": 0,
-    "title": "The Terminal List",
+    "title": "Peep Show",
     "mediatype": "show",
-    "imdb_id": "tt11743610",
-    "release_year": 2022
+    "imdb_id": "tt0387764",
+    "release_year": 2003
   },
   {
-    "id": 257519,
+    "id": 64840,
     "rank": 17,
     "adult": 0,
-    "title": "Bait",
+    "title": "Signal",
     "mediatype": "show",
-    "imdb_id": "tt32252887",
-    "release_year": 2026
-  },
-  {
-    "id": 108978,
-    "rank": 18,
-    "adult": 0,
-    "title": "Reacher",
-    "mediatype": "show",
-    "imdb_id": "tt9288030",
-    "release_year": 2022
+    "imdb_id": "tt5332206",
+    "release_year": 2016
   },
   {
     "id": 87017,
-    "rank": 19,
+    "rank": 18,
     "adult": 0,
     "title": "P-Valley",
     "mediatype": "show",
@@ -171,12 +162,21 @@
     "release_year": 2020
   },
   {
-    "id": 1622,
+    "id": 108978,
+    "rank": 19,
+    "adult": 0,
+    "title": "Reacher",
+    "mediatype": "show",
+    "imdb_id": "tt9288030",
+    "release_year": 2022
+  },
+  {
+    "id": 120911,
     "rank": 20,
     "adult": 0,
-    "title": "Supernatural",
+    "title": "The Terminal List",
     "mediatype": "show",
-    "imdb_id": "tt0460681",
-    "release_year": 2005
+    "imdb_id": "tt11743610",
+    "release_year": 2022
   }
 ]
