@@ -63,31 +63,31 @@
     "release_year": 2023
   },
   {
-    "id": 97546,
-    "rank": 8,
-    "adult": 0,
-    "title": "Ted Lasso",
-    "mediatype": "show",
-    "imdb_id": "tt10986410",
-    "release_year": 2020
-  },
-  {
-    "id": 245318,
-    "rank": 9,
-    "adult": 0,
-    "title": "Margo's Got Money Troubles",
-    "mediatype": "show",
-    "imdb_id": "tt31137273",
-    "release_year": 2026
-  },
-  {
     "id": 196322,
-    "rank": 10,
+    "rank": 8,
     "adult": 0,
     "title": "Dark Matter",
     "mediatype": "show",
     "imdb_id": "tt19231492",
     "release_year": 2024
+  },
+  {
+    "id": 312693,
+    "rank": 9,
+    "adult": 0,
+    "title": "Small Prophets",
+    "mediatype": "show",
+    "imdb_id": "tt38504111",
+    "release_year": 2026
+  },
+  {
+    "id": 97546,
+    "rank": 10,
+    "adult": 0,
+    "title": "Ted Lasso",
+    "mediatype": "show",
+    "imdb_id": "tt10986410",
+    "release_year": 2020
   },
   {
     "id": 203744,
@@ -99,12 +99,12 @@
     "release_year": 2024
   },
   {
-    "id": 312693,
+    "id": 245318,
     "rank": 12,
     "adult": 0,
-    "title": "Small Prophets",
+    "title": "Margo's Got Money Troubles",
     "mediatype": "show",
-    "imdb_id": "tt38504111",
+    "imdb_id": "tt31137273",
     "release_year": 2026
   },
   {
@@ -126,21 +126,21 @@
     "release_year": 2023
   },
   {
-    "id": 247767,
-    "rank": 15,
-    "adult": 0,
-    "title": "The Studio",
-    "mediatype": "show",
-    "imdb_id": "tt23649128",
-    "release_year": 2025
-  },
-  {
     "id": 225171,
-    "rank": 16,
+    "rank": 15,
     "adult": 0,
     "title": "Pluribus",
     "mediatype": "show",
     "imdb_id": "tt22202452",
+    "release_year": 2025
+  },
+  {
+    "id": 247767,
+    "rank": 16,
+    "adult": 0,
+    "title": "The Studio",
+    "mediatype": "show",
+    "imdb_id": "tt23649128",
     "release_year": 2025
   },
   {
@@ -153,13 +153,13 @@
     "release_year": 2021
   },
   {
-    "id": 87917,
+    "id": 250203,
     "rank": 18,
     "adult": 0,
-    "title": "For All Mankind",
+    "title": "Brothers",
     "mediatype": "show",
-    "imdb_id": "tt7772588",
-    "release_year": 2019
+    "imdb_id": "tt6773088",
+    "release_year": 2026
   },
   {
     "id": 277439,
@@ -171,12 +171,12 @@
     "release_year": 2026
   },
   {
-    "id": 250203,
+    "id": 87917,
     "rank": 20,
     "adult": 0,
-    "title": "Brothers",
+    "title": "For All Mankind",
     "mediatype": "show",
-    "imdb_id": "tt6773088",
-    "release_year": 2026
+    "imdb_id": "tt7772588",
+    "release_year": 2019
   }
 ]

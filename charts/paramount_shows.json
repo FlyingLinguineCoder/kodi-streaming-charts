@@ -1,7 +1,16 @@
 [
   {
-    "id": 247718,
+    "id": 117488,
     "rank": 1,
+    "adult": 0,
+    "title": "Yellowjackets",
+    "mediatype": "show",
+    "imdb_id": "tt11041332",
+    "release_year": 2021
+  },
+  {
+    "id": 247718,
+    "rank": 2,
     "adult": 0,
     "title": "MobLand",
     "mediatype": "show",
@@ -10,7 +19,7 @@
   },
   {
     "id": 211288,
-    "rank": 2,
+    "rank": 3,
     "adult": 0,
     "title": "Tracker",
     "mediatype": "show",
@@ -18,21 +27,12 @@
     "release_year": 2024
   },
   {
-    "id": 117488,
-    "rank": 3,
-    "adult": 0,
-    "title": "Yellowjackets",
-    "mediatype": "show",
-    "imdb_id": "tt11041332",
-    "release_year": 2021
-  },
-  {
-    "id": 290856,
+    "id": 303630,
     "rank": 4,
     "adult": 0,
-    "title": "Marshals",
+    "title": "Cupertino",
     "mediatype": "show",
-    "imdb_id": "tt36849871",
+    "imdb_id": "tt33270224",
     "release_year": 2026
   },
   {
@@ -54,12 +54,12 @@
     "release_year": 2022
   },
   {
-    "id": 303630,
+    "id": 290856,
     "rank": 7,
     "adult": 0,
-    "title": "Cupertino",
+    "title": "Marshals",
     "mediatype": "show",
-    "imdb_id": "tt33270224",
+    "imdb_id": "tt36849871",
     "release_year": 2026
   },
   {
@@ -72,8 +72,17 @@
     "release_year": 1997
   },
   {
-    "id": 113962,
+    "id": 289560,
     "rank": 9,
+    "adult": 0,
+    "title": "CIA",
+    "mediatype": "show",
+    "imdb_id": "tt35515227",
+    "release_year": 2026
+  },
+  {
+    "id": 113962,
+    "rank": 10,
     "adult": 0,
     "title": "Lioness",
     "mediatype": "show",
@@ -81,53 +90,8 @@
     "release_year": 2023
   },
   {
-    "id": 126027,
-    "rank": 10,
-    "adult": 0,
-    "title": "Ghosts",
-    "mediatype": "show",
-    "imdb_id": "tt11379026",
-    "release_year": 2021
-  },
-  {
-    "id": 114655,
-    "rank": 11,
-    "adult": 0,
-    "title": "The Curse",
-    "mediatype": "show",
-    "imdb_id": "tt13623608",
-    "release_year": 2023
-  },
-  {
-    "id": 58957,
-    "rank": 12,
-    "adult": 0,
-    "title": "Nathan for You",
-    "mediatype": "show",
-    "imdb_id": "tt2297757",
-    "release_year": 2013
-  },
-  {
-    "id": 1405,
-    "rank": 13,
-    "adult": 0,
-    "title": "Dexter",
-    "mediatype": "show",
-    "imdb_id": "tt0773262",
-    "release_year": 2006
-  },
-  {
-    "id": 226285,
-    "rank": 14,
-    "adult": 0,
-    "title": "Elsbeth",
-    "mediatype": "show",
-    "imdb_id": "tt26591110",
-    "release_year": 2024
-  },
-  {
     "id": 80748,
-    "rank": 15,
+    "rank": 11,
     "adult": 0,
     "title": "FBI",
     "mediatype": "show",
@@ -135,17 +99,26 @@
     "release_year": 2018
   },
   {
-    "id": 1920,
-    "rank": 16,
+    "id": 1405,
+    "rank": 12,
     "adult": 0,
-    "title": "Twin Peaks",
+    "title": "Dexter",
     "mediatype": "show",
-    "imdb_id": "tt0098936",
-    "release_year": 1990
+    "imdb_id": "tt0773262",
+    "release_year": 2006
+  },
+  {
+    "id": 126027,
+    "rank": 13,
+    "adult": 0,
+    "title": "Ghosts",
+    "mediatype": "show",
+    "imdb_id": "tt11379026",
+    "release_year": 2021
   },
   {
     "id": 334470,
-    "rank": 17,
+    "rank": 14,
     "adult": 0,
     "title": "It Gets Worse",
     "mediatype": "show",
@@ -153,13 +126,40 @@
     "release_year": 2026
   },
   {
+    "id": 114655,
+    "rank": 15,
+    "adult": 0,
+    "title": "The Curse",
+    "mediatype": "show",
+    "imdb_id": "tt13623608",
+    "release_year": 2023
+  },
+  {
+    "id": 226285,
+    "rank": 16,
+    "adult": 0,
+    "title": "Elsbeth",
+    "mediatype": "show",
+    "imdb_id": "tt26591110",
+    "release_year": 2024
+  },
+  {
     "id": 6357,
-    "rank": 18,
+    "rank": 17,
     "adult": 0,
     "title": "The Twilight Zone",
     "mediatype": "show",
     "imdb_id": "tt0052520",
     "release_year": 1959
+  },
+  {
+    "id": 58957,
+    "rank": 18,
+    "adult": 0,
+    "title": "Nathan for You",
+    "mediatype": "show",
+    "imdb_id": "tt2297757",
+    "release_year": 2013
   },
   {
     "id": 203614,
@@ -171,12 +171,12 @@
     "release_year": 2022
   },
   {
-    "id": 4614,
+    "id": 14658,
     "rank": 20,
     "adult": 0,
-    "title": "NCIS",
+    "title": "Survivor",
     "mediatype": "show",
-    "imdb_id": "tt0364845",
-    "release_year": 2003
+    "imdb_id": "tt0239195",
+    "release_year": 2000
   }
 ]
