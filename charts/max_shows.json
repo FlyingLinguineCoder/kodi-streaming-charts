@@ -1,21 +1,21 @@
 [
   {
-    "id": 72748,
-    "rank": 1,
-    "adult": 0,
-    "title": "Strike",
-    "mediatype": "show",
-    "imdb_id": "tt4276618",
-    "release_year": 2017
-  },
-  {
     "id": 81723,
-    "rank": 2,
+    "rank": 1,
     "adult": 0,
     "title": "The Gilded Age",
     "mediatype": "show",
     "imdb_id": "tt4406178",
     "release_year": 2022
+  },
+  {
+    "id": 72748,
+    "rank": 2,
+    "adult": 0,
+    "title": "Strike",
+    "mediatype": "show",
+    "imdb_id": "tt4276618",
+    "release_year": 2017
   },
   {
     "id": 125935,
@@ -27,22 +27,22 @@
     "release_year": 2021
   },
   {
-    "id": 273801,
-    "rank": 4,
-    "adult": 0,
-    "title": "It's Florida, Man.",
-    "mediatype": "show",
-    "imdb_id": "tt33745056",
-    "release_year": 2024
-  },
-  {
     "id": 2190,
-    "rank": 5,
+    "rank": 4,
     "adult": 0,
     "title": "South Park",
     "mediatype": "show",
     "imdb_id": "tt0121955",
     "release_year": 1997
+  },
+  {
+    "id": 273801,
+    "rank": 5,
+    "adult": 0,
+    "title": "It's Florida, Man.",
+    "mediatype": "show",
+    "imdb_id": "tt33745056",
+    "release_year": 2024
   },
   {
     "id": 250307,
@@ -63,17 +63,8 @@
     "release_year": 2023
   },
   {
-    "id": 1104,
-    "rank": 8,
-    "adult": 0,
-    "title": "Mad Men",
-    "mediatype": "show",
-    "imdb_id": "tt0804503",
-    "release_year": 2007
-  },
-  {
     "id": 298852,
-    "rank": 9,
+    "rank": 8,
     "adult": 0,
     "title": "WAR",
     "mediatype": "show",
@@ -81,17 +72,17 @@
     "release_year": 2026
   },
   {
-    "id": 1398,
-    "rank": 10,
+    "id": 1104,
+    "rank": 9,
     "adult": 0,
-    "title": "The Sopranos",
+    "title": "Mad Men",
     "mediatype": "show",
-    "imdb_id": "tt0141842",
-    "release_year": 1999
+    "imdb_id": "tt0804503",
+    "release_year": 2007
   },
   {
     "id": 1668,
-    "rank": 11,
+    "rank": 10,
     "adult": 0,
     "title": "Friends",
     "mediatype": "show",
@@ -99,22 +90,31 @@
     "release_year": 1994
   },
   {
-    "id": 90812,
-    "rank": 12,
+    "id": 61662,
+    "rank": 11,
     "adult": 0,
-    "title": "Industry",
+    "title": "Schitt's Creek",
     "mediatype": "show",
-    "imdb_id": "tt7671070",
-    "release_year": 2020
+    "imdb_id": "tt3526078",
+    "release_year": 2015
   },
   {
-    "id": 206828,
+    "id": 1438,
+    "rank": 12,
+    "adult": 0,
+    "title": "The Wire",
+    "mediatype": "show",
+    "imdb_id": "tt0306414",
+    "release_year": 2002
+  },
+  {
+    "id": 1398,
     "rank": 13,
     "adult": 0,
-    "title": "DTF St. Louis",
+    "title": "The Sopranos",
     "mediatype": "show",
-    "imdb_id": "tt34385331",
-    "release_year": 2026
+    "imdb_id": "tt0141842",
+    "release_year": 1999
   },
   {
     "id": 58957,
@@ -126,35 +126,17 @@
     "release_year": 2013
   },
   {
-    "id": 61662,
+    "id": 61585,
     "rank": 15,
     "adult": 0,
-    "title": "Schitt's Creek",
+    "title": "Olive Kitteridge",
     "mediatype": "show",
-    "imdb_id": "tt3526078",
-    "release_year": 2015
-  },
-  {
-    "id": 688,
-    "rank": 16,
-    "adult": 0,
-    "title": "The West Wing",
-    "mediatype": "show",
-    "imdb_id": "tt0200276",
-    "release_year": 1999
-  },
-  {
-    "id": 46648,
-    "rank": 17,
-    "adult": 0,
-    "title": "True Detective",
-    "mediatype": "show",
-    "imdb_id": "tt2356777",
+    "imdb_id": "tt3012698",
     "release_year": 2014
   },
   {
     "id": 254897,
-    "rank": 18,
+    "rank": 16,
     "adult": 0,
     "title": "Death Valley",
     "mediatype": "show",
@@ -162,21 +144,39 @@
     "release_year": 2025
   },
   {
-    "id": 243875,
+    "id": 341164,
+    "rank": 17,
+    "adult": 0,
+    "title": "OOBAH: Scams for a Better Tomorrow",
+    "mediatype": "show",
+    "imdb_id": "tt50688819",
+    "release_year": 2026
+  },
+  {
+    "id": 343244,
+    "rank": 18,
+    "adult": 0,
+    "title": "I Want To Kill My Boss",
+    "mediatype": "show",
+    "imdb_id": "tt52845870",
+    "release_year": 2026
+  },
+  {
+    "id": 95350,
     "rank": 19,
+    "adult": 0,
+    "title": "Lanterns",
+    "mediatype": "show",
+    "imdb_id": "tt26545992",
+    "release_year": 2026
+  },
+  {
+    "id": 243875,
+    "rank": 20,
     "adult": 0,
     "title": "Georgie & Mandy's First Marriage",
     "mediatype": "show",
     "imdb_id": "tt31589662",
     "release_year": 2024
-  },
-  {
-    "id": 61585,
-    "rank": 20,
-    "adult": 0,
-    "title": "Olive Kitteridge",
-    "mediatype": "show",
-    "imdb_id": "tt3012698",
-    "release_year": 2014
   }
 ]

@@ -9,22 +9,22 @@
     "release_year": 2024
   },
   {
-    "id": 292741,
-    "rank": 2,
-    "adult": 0,
-    "title": "Nocturne",
-    "mediatype": "show",
-    "imdb_id": "tt26598805",
-    "release_year": 2026
-  },
-  {
     "id": 248830,
-    "rank": 3,
+    "rank": 2,
     "adult": 0,
     "title": "Stick",
     "mediatype": "show",
     "imdb_id": "tt31710249",
     "release_year": 2025
+  },
+  {
+    "id": 292741,
+    "rank": 3,
+    "adult": 0,
+    "title": "Nocturne",
+    "mediatype": "show",
+    "imdb_id": "tt26598805",
+    "release_year": 2026
   },
   {
     "id": 254630,
@@ -54,17 +54,8 @@
     "release_year": 2026
   },
   {
-    "id": 97546,
-    "rank": 7,
-    "adult": 0,
-    "title": "Ted Lasso",
-    "mediatype": "show",
-    "imdb_id": "tt10986410",
-    "release_year": 2020
-  },
-  {
     "id": 125988,
-    "rank": 8,
+    "rank": 7,
     "adult": 0,
     "title": "Silo",
     "mediatype": "show",
@@ -72,12 +63,21 @@
     "release_year": 2023
   },
   {
-    "id": 196322,
+    "id": 97546,
+    "rank": 8,
+    "adult": 0,
+    "title": "Ted Lasso",
+    "mediatype": "show",
+    "imdb_id": "tt10986410",
+    "release_year": 2020
+  },
+  {
+    "id": 234310,
     "rank": 9,
     "adult": 0,
-    "title": "Dark Matter",
+    "title": "Where's Wanda?",
     "mediatype": "show",
-    "imdb_id": "tt19231492",
+    "imdb_id": "tt29011445",
     "release_year": 2024
   },
   {
@@ -90,12 +90,12 @@
     "release_year": 2026
   },
   {
-    "id": 234310,
+    "id": 196322,
     "rank": 11,
     "adult": 0,
-    "title": "Where's Wanda?",
+    "title": "Dark Matter",
     "mediatype": "show",
-    "imdb_id": "tt29011445",
+    "imdb_id": "tt19231492",
     "release_year": 2024
   },
   {
@@ -117,8 +117,44 @@
     "release_year": 2026
   },
   {
-    "id": 87917,
+    "id": 225171,
     "rank": 14,
+    "adult": 0,
+    "title": "Pluribus",
+    "mediatype": "show",
+    "imdb_id": "tt22202452",
+    "release_year": 2025
+  },
+  {
+    "id": 156933,
+    "rank": 15,
+    "adult": 0,
+    "title": "Presumed Innocent",
+    "mediatype": "show",
+    "imdb_id": "tt17677860",
+    "release_year": 2024
+  },
+  {
+    "id": 136311,
+    "rank": 16,
+    "adult": 0,
+    "title": "Shrinking",
+    "mediatype": "show",
+    "imdb_id": "tt15677150",
+    "release_year": 2023
+  },
+  {
+    "id": 245318,
+    "rank": 17,
+    "adult": 0,
+    "title": "Margo's Got Money Troubles",
+    "mediatype": "show",
+    "imdb_id": "tt31137273",
+    "release_year": 2026
+  },
+  {
+    "id": 87917,
+    "rank": 18,
     "adult": 0,
     "title": "For All Mankind",
     "mediatype": "show",
@@ -127,7 +163,7 @@
   },
   {
     "id": 95396,
-    "rank": 15,
+    "rank": 19,
     "adult": 0,
     "title": "Severance",
     "mediatype": "show",
@@ -135,48 +171,12 @@
     "release_year": 2022
   },
   {
-    "id": 245318,
-    "rank": 16,
-    "adult": 0,
-    "title": "Margo's Got Money Troubles",
-    "mediatype": "show",
-    "imdb_id": "tt31137273",
-    "release_year": 2026
-  },
-  {
-    "id": 156933,
-    "rank": 17,
-    "adult": 0,
-    "title": "Presumed Innocent",
-    "mediatype": "show",
-    "imdb_id": "tt17677860",
-    "release_year": 2024
-  },
-  {
-    "id": 225171,
-    "rank": 18,
-    "adult": 0,
-    "title": "Pluribus",
-    "mediatype": "show",
-    "imdb_id": "tt22202452",
-    "release_year": 2025
-  },
-  {
-    "id": 258230,
-    "rank": 19,
-    "adult": 0,
-    "title": "Last Seen",
-    "mediatype": "show",
-    "imdb_id": "tt6037988",
-    "release_year": 2026
-  },
-  {
-    "id": 250203,
+    "id": 247767,
     "rank": 20,
     "adult": 0,
-    "title": "Brothers",
+    "title": "The Studio",
     "mediatype": "show",
-    "imdb_id": "tt6773088",
-    "release_year": 2026
+    "imdb_id": "tt23649128",
+    "release_year": 2025
   }
 ]

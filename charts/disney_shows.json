@@ -45,13 +45,13 @@
     "release_year": 2005
   },
   {
-    "id": 136315,
+    "id": 31677,
     "rank": 6,
     "adult": 0,
-    "title": "The Bear",
+    "title": "30 for 30",
     "mediatype": "show",
-    "imdb_id": "tt14452776",
-    "release_year": 2022
+    "imdb_id": "tt1408430",
+    "release_year": 2009
   },
   {
     "id": 1416,
@@ -63,8 +63,44 @@
     "release_year": 2005
   },
   {
-    "id": 84958,
+    "id": 693,
     "rank": 8,
+    "adult": 0,
+    "title": "Desperate Housewives",
+    "mediatype": "show",
+    "imdb_id": "tt0410975",
+    "release_year": 2004
+  },
+  {
+    "id": 136315,
+    "rank": 9,
+    "adult": 0,
+    "title": "The Bear",
+    "mediatype": "show",
+    "imdb_id": "tt14452776",
+    "release_year": 2022
+  },
+  {
+    "id": 208569,
+    "rank": 10,
+    "adult": 0,
+    "title": "Will Trent",
+    "mediatype": "show",
+    "imdb_id": "tt17543592",
+    "release_year": 2023
+  },
+  {
+    "id": 138501,
+    "rank": 11,
+    "adult": 0,
+    "title": "Agatha All Along",
+    "mediatype": "show",
+    "imdb_id": "tt15571732",
+    "release_year": 2024
+  },
+  {
+    "id": 84958,
+    "rank": 12,
     "adult": 0,
     "title": "Loki",
     "mediatype": "show",
@@ -72,26 +108,17 @@
     "release_year": 2021
   },
   {
-    "id": 31677,
-    "rank": 9,
+    "id": 65334,
+    "rank": 13,
     "adult": 0,
-    "title": "30 for 30",
+    "title": "Miraculous: Tales of Ladybug & Cat Noir",
     "mediatype": "show",
-    "imdb_id": "tt1408430",
-    "release_year": 2009
-  },
-  {
-    "id": 83867,
-    "rank": 10,
-    "adult": 0,
-    "title": "Andor",
-    "mediatype": "show",
-    "imdb_id": "tt9253284",
-    "release_year": 2022
+    "imdb_id": "tt2580046",
+    "release_year": 2015
   },
   {
     "id": 67178,
-    "rank": 11,
+    "rank": 14,
     "adult": 0,
     "title": "Marvel's The Punisher",
     "mediatype": "show",
@@ -100,7 +127,7 @@
   },
   {
     "id": 4556,
-    "rank": 12,
+    "rank": 15,
     "adult": 0,
     "title": "Scrubs",
     "mediatype": "show",
@@ -108,40 +135,13 @@
     "release_year": 2001
   },
   {
-    "id": 138501,
-    "rank": 13,
-    "adult": 0,
-    "title": "Agatha All Along",
-    "mediatype": "show",
-    "imdb_id": "tt15571732",
-    "release_year": 2024
-  },
-  {
-    "id": 75219,
-    "rank": 14,
-    "adult": 0,
-    "title": "9-1-1",
-    "mediatype": "show",
-    "imdb_id": "tt7235466",
-    "release_year": 2018
-  },
-  {
-    "id": 1678,
-    "rank": 15,
-    "adult": 0,
-    "title": "The Golden Girls",
-    "mediatype": "show",
-    "imdb_id": "tt0088526",
-    "release_year": 1985
-  },
-  {
-    "id": 65334,
+    "id": 61617,
     "rank": 16,
     "adult": 0,
-    "title": "Miraculous: Tales of Ladybug & Cat Noir",
+    "title": "Over the Garden Wall",
     "mediatype": "show",
-    "imdb_id": "tt2580046",
-    "release_year": 2015
+    "imdb_id": "tt3718778",
+    "release_year": 2014
   },
   {
     "id": 82728,
@@ -153,30 +153,30 @@
     "release_year": 2018
   },
   {
-    "id": 208569,
+    "id": 1678,
     "rank": 18,
     "adult": 0,
-    "title": "Will Trent",
+    "title": "The Golden Girls",
     "mediatype": "show",
-    "imdb_id": "tt17543592",
-    "release_year": 2023
+    "imdb_id": "tt0088526",
+    "release_year": 1985
   },
   {
-    "id": 61617,
+    "id": 83867,
     "rank": 19,
     "adult": 0,
-    "title": "Over the Garden Wall",
+    "title": "Andor",
     "mediatype": "show",
-    "imdb_id": "tt3718778",
-    "release_year": 2014
+    "imdb_id": "tt9253284",
+    "release_year": 2022
   },
   {
-    "id": 693,
+    "id": 1403,
     "rank": 20,
     "adult": 0,
-    "title": "Desperate Housewives",
+    "title": "Marvel's Agents of S.H.I.E.L.D.",
     "mediatype": "show",
-    "imdb_id": "tt0410975",
-    "release_year": 2004
+    "imdb_id": "tt2364582",
+    "release_year": 2013
   }
 ]
