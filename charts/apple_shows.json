@@ -18,22 +18,22 @@
     "release_year": 2026
   },
   {
-    "id": 254630,
-    "rank": 3,
-    "adult": 0,
-    "title": "12 12 12",
-    "mediatype": "show",
-    "imdb_id": "tt32375763",
-    "release_year": 2026
-  },
-  {
     "id": 248830,
-    "rank": 4,
+    "rank": 3,
     "adult": 0,
     "title": "Stick",
     "mediatype": "show",
     "imdb_id": "tt31710249",
     "release_year": 2025
+  },
+  {
+    "id": 254630,
+    "rank": 4,
+    "adult": 0,
+    "title": "12 12 12",
+    "mediatype": "show",
+    "imdb_id": "tt32375763",
+    "release_year": 2026
   },
   {
     "id": 95480,
@@ -63,17 +63,8 @@
     "release_year": 2020
   },
   {
-    "id": 312693,
-    "rank": 8,
-    "adult": 0,
-    "title": "Small Prophets",
-    "mediatype": "show",
-    "imdb_id": "tt38504111",
-    "release_year": 2026
-  },
-  {
     "id": 125988,
-    "rank": 9,
+    "rank": 8,
     "adult": 0,
     "title": "Silo",
     "mediatype": "show",
@@ -82,7 +73,7 @@
   },
   {
     "id": 196322,
-    "rank": 10,
+    "rank": 9,
     "adult": 0,
     "title": "Dark Matter",
     "mediatype": "show",
@@ -90,26 +81,17 @@
     "release_year": 2024
   },
   {
-    "id": 278624,
-    "rank": 11,
+    "id": 312693,
+    "rank": 10,
     "adult": 0,
-    "title": "Lucky",
+    "title": "Small Prophets",
     "mediatype": "show",
-    "imdb_id": "tt34866681",
-    "release_year": 2026
-  },
-  {
-    "id": 250203,
-    "rank": 12,
-    "adult": 0,
-    "title": "Brothers",
-    "mediatype": "show",
-    "imdb_id": "tt6773088",
+    "imdb_id": "tt38504111",
     "release_year": 2026
   },
   {
     "id": 234310,
-    "rank": 13,
+    "rank": 11,
     "adult": 0,
     "title": "Where's Wanda?",
     "mediatype": "show",
@@ -117,26 +99,17 @@
     "release_year": 2024
   },
   {
-    "id": 225171,
-    "rank": 14,
+    "id": 278624,
+    "rank": 12,
     "adult": 0,
-    "title": "Pluribus",
+    "title": "Lucky",
     "mediatype": "show",
-    "imdb_id": "tt22202452",
-    "release_year": 2025
-  },
-  {
-    "id": 203744,
-    "rank": 15,
-    "adult": 0,
-    "title": "Sugar",
-    "mediatype": "show",
-    "imdb_id": "tt16418808",
-    "release_year": 2024
+    "imdb_id": "tt34866681",
+    "release_year": 2026
   },
   {
     "id": 252107,
-    "rank": 16,
+    "rank": 13,
     "adult": 0,
     "title": "Star City",
     "mediatype": "show",
@@ -144,26 +117,17 @@
     "release_year": 2026
   },
   {
-    "id": 258230,
-    "rank": 17,
+    "id": 87917,
+    "rank": 14,
     "adult": 0,
-    "title": "Last Seen",
+    "title": "For All Mankind",
     "mediatype": "show",
-    "imdb_id": "tt6037988",
-    "release_year": 2026
-  },
-  {
-    "id": 277439,
-    "rank": 18,
-    "adult": 0,
-    "title": "Cape Fear",
-    "mediatype": "show",
-    "imdb_id": "tt34675596",
-    "release_year": 2026
+    "imdb_id": "tt7772588",
+    "release_year": 2019
   },
   {
     "id": 95396,
-    "rank": 19,
+    "rank": 15,
     "adult": 0,
     "title": "Severance",
     "mediatype": "show",
@@ -172,11 +136,47 @@
   },
   {
     "id": 245318,
-    "rank": 20,
+    "rank": 16,
     "adult": 0,
     "title": "Margo's Got Money Troubles",
     "mediatype": "show",
     "imdb_id": "tt31137273",
+    "release_year": 2026
+  },
+  {
+    "id": 156933,
+    "rank": 17,
+    "adult": 0,
+    "title": "Presumed Innocent",
+    "mediatype": "show",
+    "imdb_id": "tt17677860",
+    "release_year": 2024
+  },
+  {
+    "id": 225171,
+    "rank": 18,
+    "adult": 0,
+    "title": "Pluribus",
+    "mediatype": "show",
+    "imdb_id": "tt22202452",
+    "release_year": 2025
+  },
+  {
+    "id": 258230,
+    "rank": 19,
+    "adult": 0,
+    "title": "Last Seen",
+    "mediatype": "show",
+    "imdb_id": "tt6037988",
+    "release_year": 2026
+  },
+  {
+    "id": 250203,
+    "rank": 20,
+    "adult": 0,
+    "title": "Brothers",
+    "mediatype": "show",
+    "imdb_id": "tt6773088",
     "release_year": 2026
   }
 ]
