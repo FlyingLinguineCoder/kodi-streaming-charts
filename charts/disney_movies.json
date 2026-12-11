@@ -18,17 +18,8 @@
     "release_year": 1992
   },
   {
-    "id": 9279,
-    "rank": 3,
-    "adult": 0,
-    "title": "Jingle All the Way",
-    "mediatype": "movie",
-    "imdb_id": "tt0116705",
-    "release_year": 1996
-  },
-  {
     "id": 11395,
-    "rank": 4,
+    "rank": 3,
     "adult": 0,
     "title": "The Santa Clause",
     "mediatype": "movie",
@@ -37,12 +28,21 @@
   },
   {
     "id": 772,
-    "rank": 5,
+    "rank": 4,
     "adult": 0,
     "title": "Home Alone 2: Lost in New York",
     "mediatype": "movie",
     "imdb_id": "tt0104431",
     "release_year": 1992
+  },
+  {
+    "id": 9279,
+    "rank": 5,
+    "adult": 0,
+    "title": "Jingle All the Way",
+    "mediatype": "movie",
+    "imdb_id": "tt0116705",
+    "release_year": 1996
   },
   {
     "id": 11881,
@@ -73,7 +73,7 @@
   },
   {
     "id": 617126,
-    "rank": 9,
+    "rank": 10,
     "adult": 0,
     "title": "The Fantastic 4: First Steps",
     "mediatype": "movie",
@@ -81,17 +81,8 @@
     "release_year": 2025
   },
   {
-    "id": 1084244,
-    "rank": 11,
-    "adult": 0,
-    "title": "Toy Story 5",
-    "mediatype": "movie",
-    "imdb_id": "tt29355505",
-    "release_year": 2026
-  },
-  {
     "id": 9479,
-    "rank": 12,
+    "rank": 11,
     "adult": 0,
     "title": "The Nightmare Before Christmas",
     "mediatype": "movie",
@@ -99,13 +90,22 @@
     "release_year": 1993
   },
   {
-    "id": 454467,
+    "id": 986056,
+    "rank": 12,
+    "adult": 0,
+    "title": "Thunderbolts*",
+    "mediatype": "movie",
+    "imdb_id": "tt20969586",
+    "release_year": 2025
+  },
+  {
+    "id": 10510,
     "rank": 13,
     "adult": 0,
-    "title": "Noelle",
+    "title": "Miracle on 34th Street",
     "mediatype": "movie",
-    "imdb_id": "tt5097410",
-    "release_year": 2019
+    "imdb_id": "tt0110527",
+    "release_year": 1994
   },
   {
     "id": 2493,
@@ -126,48 +126,48 @@
     "release_year": 2021
   },
   {
-    "id": 986056,
+    "id": 162,
     "rank": 16,
     "adult": 0,
-    "title": "Thunderbolts*",
+    "title": "Edward Scissorhands",
     "mediatype": "movie",
-    "imdb_id": "tt20969586",
-    "release_year": 2025
+    "imdb_id": "tt0099487",
+    "release_year": 1990
   },
   {
-    "id": 36657,
+    "id": 15121,
     "rank": 17,
     "adult": 0,
-    "title": "X-Men",
+    "title": "The Sound of Music",
     "mediatype": "movie",
-    "imdb_id": "tt0120903",
-    "release_year": 2000
-  },
-  {
-    "id": 1228710,
-    "rank": 18,
-    "adult": 0,
-    "title": "The Mandalorian and Grogu",
-    "mediatype": "movie",
-    "imdb_id": "tt30825738",
-    "release_year": 2026
-  },
-  {
-    "id": 1266127,
-    "rank": 19,
-    "adult": 0,
-    "title": "Ready or Not: Here I Come",
-    "mediatype": "movie",
-    "imdb_id": "tt33978029",
-    "release_year": 2026
+    "imdb_id": "tt0059742",
+    "release_year": 1965
   },
   {
     "id": 299534,
-    "rank": 20,
+    "rank": 18,
     "adult": 0,
     "title": "Avengers: Endgame",
     "mediatype": "movie",
     "imdb_id": "tt4154796",
+    "release_year": 2019
+  },
+  {
+    "id": 1084244,
+    "rank": 19,
+    "adult": 0,
+    "title": "Toy Story 5",
+    "mediatype": "movie",
+    "imdb_id": "tt29355505",
+    "release_year": 2026
+  },
+  {
+    "id": 454467,
+    "rank": 20,
+    "adult": 0,
+    "title": "Noelle",
+    "mediatype": "movie",
+    "imdb_id": "tt5097410",
     "release_year": 2019
   }
 ]

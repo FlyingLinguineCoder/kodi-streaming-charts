@@ -1,16 +1,7 @@
 [
   {
-    "id": 107113,
-    "rank": 1,
-    "adult": 0,
-    "title": "Only Murders in the Building",
-    "mediatype": "show",
-    "imdb_id": "tt11691774",
-    "release_year": 2021
-  },
-  {
     "id": 103540,
-    "rank": 2,
+    "rank": 1,
     "adult": 0,
     "title": "Percy Jackson and the Olympians",
     "mediatype": "show",
@@ -18,17 +9,17 @@
     "release_year": 2023
   },
   {
-    "id": 291084,
-    "rank": 3,
+    "id": 107113,
+    "rank": 2,
     "adult": 0,
-    "title": "Best Medicine",
+    "title": "Only Murders in the Building",
     "mediatype": "show",
-    "imdb_id": "tt36885662",
-    "release_year": 2026
+    "imdb_id": "tt11691774",
+    "release_year": 2021
   },
   {
     "id": 125935,
-    "rank": 4,
+    "rank": 3,
     "adult": 0,
     "title": "Abbott Elementary",
     "mediatype": "show",
@@ -36,22 +27,31 @@
     "release_year": 2021
   },
   {
-    "id": 1457,
+    "id": 295778,
+    "rank": 4,
+    "adult": 0,
+    "title": "Scrubs",
+    "mediatype": "show",
+    "imdb_id": "tt40197357",
+    "release_year": 2026
+  },
+  {
+    "id": 291084,
     "rank": 5,
+    "adult": 0,
+    "title": "Best Medicine",
+    "mediatype": "show",
+    "imdb_id": "tt36885662",
+    "release_year": 2026
+  },
+  {
+    "id": 1457,
+    "rank": 6,
     "adult": 0,
     "title": "Pride and Prejudice",
     "mediatype": "show",
     "imdb_id": "tt0112130",
     "release_year": 1995
-  },
-  {
-    "id": 273247,
-    "rank": 6,
-    "adult": 0,
-    "title": "The Lowdown",
-    "mediatype": "show",
-    "imdb_id": "tt31289994",
-    "release_year": 2025
   },
   {
     "id": 308762,
@@ -72,31 +72,31 @@
     "release_year": 2000
   },
   {
-    "id": 295778,
+    "id": 273247,
     "rank": 9,
     "adult": 0,
-    "title": "Scrubs",
+    "title": "The Lowdown",
     "mediatype": "show",
-    "imdb_id": "tt40197357",
-    "release_year": 2026
-  },
-  {
-    "id": 211288,
-    "rank": 10,
-    "adult": 0,
-    "title": "Tracker",
-    "mediatype": "show",
-    "imdb_id": "tt13875494",
-    "release_year": 2024
+    "imdb_id": "tt31289994",
+    "release_year": 2025
   },
   {
     "id": 287238,
-    "rank": 11,
+    "rank": 10,
     "adult": 0,
     "title": "Furious",
     "mediatype": "show",
     "imdb_id": "tt36303968",
     "release_year": 2026
+  },
+  {
+    "id": 211288,
+    "rank": 11,
+    "adult": 0,
+    "title": "Tracker",
+    "mediatype": "show",
+    "imdb_id": "tt13875494",
+    "release_year": 2024
   },
   {
     "id": 30957,
@@ -134,17 +134,8 @@
     "release_year": 2008
   },
   {
-    "id": 46533,
-    "rank": 16,
-    "adult": 0,
-    "title": "The Americans",
-    "mediatype": "show",
-    "imdb_id": "tt2149175",
-    "release_year": 2013
-  },
-  {
     "id": 2710,
-    "rank": 17,
+    "rank": 16,
     "adult": 0,
     "title": "It's Always Sunny in Philadelphia",
     "mediatype": "show",
@@ -152,30 +143,39 @@
     "release_year": 2005
   },
   {
-    "id": 63404,
-    "rank": 18,
+    "id": 46533,
+    "rank": 17,
     "adult": 0,
-    "title": "Taskmaster",
+    "title": "The Americans",
     "mediatype": "show",
-    "imdb_id": "tt4934214",
-    "release_year": 2015
+    "imdb_id": "tt2149175",
+    "release_year": 2013
   },
   {
-    "id": 122066,
-    "rank": 19,
+    "id": 136315,
+    "rank": 18,
     "adult": 0,
-    "title": "The Dropout",
+    "title": "The Bear",
     "mediatype": "show",
-    "imdb_id": "tt10166622",
+    "imdb_id": "tt14452776",
     "release_year": 2022
   },
   {
-    "id": 60622,
+    "id": 2734,
+    "rank": 19,
+    "adult": 0,
+    "title": "Law & Order: Special Victims Unit",
+    "mediatype": "show",
+    "imdb_id": "tt0203259",
+    "release_year": 1999
+  },
+  {
+    "id": 4087,
     "rank": 20,
     "adult": 0,
-    "title": "Fargo",
+    "title": "The X-Files",
     "mediatype": "show",
-    "imdb_id": "tt2802850",
-    "release_year": 2014
+    "imdb_id": "tt0106179",
+    "release_year": 1993
   }
 ]
