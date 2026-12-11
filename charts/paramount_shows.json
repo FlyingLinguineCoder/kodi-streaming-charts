@@ -27,8 +27,17 @@
     "release_year": 2026
   },
   {
-    "id": 259909,
+    "id": 14658,
     "rank": 4,
+    "adult": 0,
+    "title": "Survivor",
+    "mediatype": "show",
+    "imdb_id": "tt0239195",
+    "release_year": 2000
+  },
+  {
+    "id": 259909,
+    "rank": 5,
     "adult": 0,
     "title": "Dexter: Resurrection",
     "mediatype": "show",
@@ -37,7 +46,7 @@
   },
   {
     "id": 4614,
-    "rank": 5,
+    "rank": 6,
     "adult": 0,
     "title": "NCIS",
     "mediatype": "show",
@@ -45,26 +54,8 @@
     "release_year": 2003
   },
   {
-    "id": 1920,
-    "rank": 6,
-    "adult": 0,
-    "title": "Twin Peaks",
-    "mediatype": "show",
-    "imdb_id": "tt0098936",
-    "release_year": 1990
-  },
-  {
-    "id": 153312,
-    "rank": 7,
-    "adult": 0,
-    "title": "Tulsa King",
-    "mediatype": "show",
-    "imdb_id": "tt16358384",
-    "release_year": 2022
-  },
-  {
     "id": 211288,
-    "rank": 8,
+    "rank": 7,
     "adult": 0,
     "title": "Tracker",
     "mediatype": "show",
@@ -72,26 +63,17 @@
     "release_year": 2024
   },
   {
-    "id": 243006,
-    "rank": 9,
+    "id": 1920,
+    "rank": 8,
     "adult": 0,
-    "title": "NCIS: Origins",
+    "title": "Twin Peaks",
     "mediatype": "show",
-    "imdb_id": "tt30796986",
-    "release_year": 2024
-  },
-  {
-    "id": 319800,
-    "rank": 10,
-    "adult": 0,
-    "title": "NCIS: New York",
-    "mediatype": "show",
-    "imdb_id": "tt41814550",
-    "release_year": 2026
+    "imdb_id": "tt0098936",
+    "release_year": 1990
   },
   {
     "id": 2190,
-    "rank": 11,
+    "rank": 9,
     "adult": 0,
     "title": "South Park",
     "mediatype": "show",
@@ -99,17 +81,26 @@
     "release_year": 1997
   },
   {
-    "id": 113962,
-    "rank": 12,
+    "id": 153312,
+    "rank": 10,
     "adult": 0,
-    "title": "Lioness",
+    "title": "Tulsa King",
     "mediatype": "show",
-    "imdb_id": "tt13111078",
-    "release_year": 2023
+    "imdb_id": "tt16358384",
+    "release_year": 2022
+  },
+  {
+    "id": 243006,
+    "rank": 11,
+    "adult": 0,
+    "title": "NCIS: Origins",
+    "mediatype": "show",
+    "imdb_id": "tt30796986",
+    "release_year": 2024
   },
   {
     "id": 6357,
-    "rank": 13,
+    "rank": 12,
     "adult": 0,
     "title": "The Twilight Zone",
     "mediatype": "show",
@@ -117,35 +108,17 @@
     "release_year": 1959
   },
   {
-    "id": 289560,
-    "rank": 14,
+    "id": 331480,
+    "rank": 13,
     "adult": 0,
-    "title": "CIA",
+    "title": "Who the Hell Is Hamish?",
     "mediatype": "show",
-    "imdb_id": "tt35515227",
-    "release_year": 2026
-  },
-  {
-    "id": 14658,
-    "rank": 15,
-    "adult": 0,
-    "title": "Survivor",
-    "mediatype": "show",
-    "imdb_id": "tt0239195",
-    "release_year": 2000
-  },
-  {
-    "id": 290856,
-    "rank": 16,
-    "adult": 0,
-    "title": "Marshals",
-    "mediatype": "show",
-    "imdb_id": "tt36849871",
+    "imdb_id": "tt44082819",
     "release_year": 2026
   },
   {
     "id": 126027,
-    "rank": 17,
+    "rank": 14,
     "adult": 0,
     "title": "Ghosts",
     "mediatype": "show",
@@ -153,12 +126,39 @@
     "release_year": 2021
   },
   {
-    "id": 313630,
+    "id": 113962,
+    "rank": 15,
+    "adult": 0,
+    "title": "Lioness",
+    "mediatype": "show",
+    "imdb_id": "tt13111078",
+    "release_year": 2023
+  },
+  {
+    "id": 319800,
+    "rank": 16,
+    "adult": 0,
+    "title": "NCIS: New York",
+    "mediatype": "show",
+    "imdb_id": "tt41814550",
+    "release_year": 2026
+  },
+  {
+    "id": 30957,
+    "rank": 17,
+    "adult": 0,
+    "title": "The Amazing Race",
+    "mediatype": "show",
+    "imdb_id": "tt0285335",
+    "release_year": 2001
+  },
+  {
+    "id": 289560,
     "rank": 18,
     "adult": 0,
-    "title": "Eternally Yours",
+    "title": "CIA",
     "mediatype": "show",
-    "imdb_id": "tt33078239",
+    "imdb_id": "tt35515227",
     "release_year": 2026
   },
   {
@@ -171,12 +171,12 @@
     "release_year": 2018
   },
   {
-    "id": 114655,
+    "id": 290856,
     "rank": 20,
     "adult": 0,
-    "title": "The Curse",
+    "title": "Marshals",
     "mediatype": "show",
-    "imdb_id": "tt13623608",
-    "release_year": 2023
+    "imdb_id": "tt36849871",
+    "release_year": 2026
   }
 ]

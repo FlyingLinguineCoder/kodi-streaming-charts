@@ -18,26 +18,8 @@
     "release_year": 2026
   },
   {
-    "id": 456,
-    "rank": 3,
-    "adult": 0,
-    "title": "The Simpsons",
-    "mediatype": "show",
-    "imdb_id": "tt0096697",
-    "release_year": 1989
-  },
-  {
-    "id": 60572,
-    "rank": 4,
-    "adult": 0,
-    "title": "Pokémon",
-    "mediatype": "show",
-    "imdb_id": "tt0168366",
-    "release_year": 1997
-  },
-  {
     "id": 1100,
-    "rank": 5,
+    "rank": 3,
     "adult": 0,
     "title": "How I Met Your Mother",
     "mediatype": "show",
@@ -45,13 +27,31 @@
     "release_year": 2005
   },
   {
-    "id": 31677,
+    "id": 136315,
+    "rank": 4,
+    "adult": 0,
+    "title": "The Bear",
+    "mediatype": "show",
+    "imdb_id": "tt14452776",
+    "release_year": 2022
+  },
+  {
+    "id": 693,
+    "rank": 5,
+    "adult": 0,
+    "title": "Desperate Housewives",
+    "mediatype": "show",
+    "imdb_id": "tt0410975",
+    "release_year": 2004
+  },
+  {
+    "id": 60572,
     "rank": 6,
     "adult": 0,
-    "title": "30 for 30",
+    "title": "Pokémon",
     "mediatype": "show",
-    "imdb_id": "tt1408430",
-    "release_year": 2009
+    "imdb_id": "tt0168366",
+    "release_year": 1997
   },
   {
     "id": 1416,
@@ -63,22 +63,22 @@
     "release_year": 2005
   },
   {
-    "id": 693,
+    "id": 456,
     "rank": 8,
     "adult": 0,
-    "title": "Desperate Housewives",
+    "title": "The Simpsons",
     "mediatype": "show",
-    "imdb_id": "tt0410975",
-    "release_year": 2004
+    "imdb_id": "tt0096697",
+    "release_year": 1989
   },
   {
-    "id": 136315,
+    "id": 61617,
     "rank": 9,
     "adult": 0,
-    "title": "The Bear",
+    "title": "Over the Garden Wall",
     "mediatype": "show",
-    "imdb_id": "tt14452776",
-    "release_year": 2022
+    "imdb_id": "tt3718778",
+    "release_year": 2014
   },
   {
     "id": 208569,
@@ -90,8 +90,26 @@
     "release_year": 2023
   },
   {
-    "id": 138501,
+    "id": 1678,
     "rank": 11,
+    "adult": 0,
+    "title": "The Golden Girls",
+    "mediatype": "show",
+    "imdb_id": "tt0088526",
+    "release_year": 1985
+  },
+  {
+    "id": 31677,
+    "rank": 12,
+    "adult": 0,
+    "title": "30 for 30",
+    "mediatype": "show",
+    "imdb_id": "tt1408430",
+    "release_year": 2009
+  },
+  {
+    "id": 138501,
+    "rank": 13,
     "adult": 0,
     "title": "Agatha All Along",
     "mediatype": "show",
@@ -100,7 +118,7 @@
   },
   {
     "id": 84958,
-    "rank": 12,
+    "rank": 14,
     "adult": 0,
     "title": "Loki",
     "mediatype": "show",
@@ -108,17 +126,17 @@
     "release_year": 2021
   },
   {
-    "id": 65334,
-    "rank": 13,
+    "id": 198178,
+    "rank": 15,
     "adult": 0,
-    "title": "Miraculous: Tales of Ladybug & Cat Noir",
+    "title": "Wonder Man",
     "mediatype": "show",
-    "imdb_id": "tt2580046",
-    "release_year": 2015
+    "imdb_id": "tt21066182",
+    "release_year": 2026
   },
   {
     "id": 67178,
-    "rank": 14,
+    "rank": 16,
     "adult": 0,
     "title": "Marvel's The Punisher",
     "mediatype": "show",
@@ -126,40 +144,22 @@
     "release_year": 2017
   },
   {
-    "id": 4556,
-    "rank": 15,
+    "id": 138502,
+    "rank": 17,
     "adult": 0,
-    "title": "Scrubs",
+    "title": "X-Men '97",
     "mediatype": "show",
-    "imdb_id": "tt0285403",
-    "release_year": 2001
-  },
-  {
-    "id": 61617,
-    "rank": 16,
-    "adult": 0,
-    "title": "Over the Garden Wall",
-    "mediatype": "show",
-    "imdb_id": "tt3718778",
-    "release_year": 2014
+    "imdb_id": "tt16026746",
+    "release_year": 2024
   },
   {
     "id": 82728,
-    "rank": 17,
+    "rank": 18,
     "adult": 0,
     "title": "Bluey",
     "mediatype": "show",
     "imdb_id": "tt7678620",
     "release_year": 2018
-  },
-  {
-    "id": 1678,
-    "rank": 18,
-    "adult": 0,
-    "title": "The Golden Girls",
-    "mediatype": "show",
-    "imdb_id": "tt0088526",
-    "release_year": 1985
   },
   {
     "id": 83867,
@@ -171,12 +171,12 @@
     "release_year": 2022
   },
   {
-    "id": 1403,
+    "id": 4556,
     "rank": 20,
     "adult": 0,
-    "title": "Marvel's Agents of S.H.I.E.L.D.",
+    "title": "Scrubs",
     "mediatype": "show",
-    "imdb_id": "tt2364582",
-    "release_year": 2013
+    "imdb_id": "tt0285403",
+    "release_year": 2001
   }
 ]
