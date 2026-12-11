@@ -1,53 +1,5 @@
 [
   {
-    "id": 1625106,
-    "title": "Permafrost",
-    "mediatype": "movie",
-    "premiere_date": "2026-12-10",
-    "services": [
-      "netflix"
-    ],
-    "source": "https://whentostream.com/heres-whats-streaming-on-netflix-in-december-2026/",
-    "description": "Follows Marcus Tell and Ann Wilding, the Swedish police's most unlikely duo, forced to unite when their seemingly vastly different investigations lead to the same dramatic conclusion: an attack during Stockholm's Nobel Week.\n\nU.S. subscription premiere on Netflix, December 10, 2026.",
-    "rank": 1
-  },
-  {
-    "id": 1515392,
-    "title": "Bad Day",
-    "mediatype": "movie",
-    "premiere_date": "2026-12-11",
-    "services": [
-      "netflix"
-    ],
-    "source": "https://www.netflix.com/tudum/features/new-fall-movies-on-netflix-2026",
-    "description": "On one of the worst and wildest days of her life, single mom Joy fights to keep one little promise to her daughter.\n\nU.S. subscription premiere on Netflix, December 11, 2026.",
-    "rank": 2
-  },
-  {
-    "id": 947502,
-    "title": "In Waves",
-    "mediatype": "movie",
-    "premiere_date": "2026-12-11",
-    "services": [
-      "netflix"
-    ],
-    "source": "https://www.netflix.com/tudum/articles/in-waves-release-date-cast-photos",
-    "description": "AJ, a reserved high school student in Los Angeles, spends his days drawing and skateboarding with his friends. Kristen, an energetic surfer, finds joy and freedom in the ocean. When they meet, curiosity evolves into deep love, and as their relationship grows closer, AJ is inspired to preserve their connection by drawing their story.\n\nU.S. subscription premiere on Netflix, December 11, 2026.",
-    "rank": 3
-  },
-  {
-    "id": 1158642,
-    "title": "Jean-Michel Basquiat",
-    "mediatype": "movie",
-    "premiere_date": "2026-12-11",
-    "services": [
-      "netflix"
-    ],
-    "source": "https://www.netflix.com/tudum/articles/jean-michel-basquiat-release-date-news",
-    "description": "Never-before-seen artwork, rare footage and intimate interviews with loved ones explore legendary artist Jean-Michel Basquiat's humanity beyond his work.\n\nU.S. subscription premiere on Netflix, December 11, 2026.",
-    "rank": 4
-  },
-  {
     "id": 1480574,
     "title": "Just Play Dead",
     "mediatype": "movie",
@@ -57,19 +9,7 @@
     ],
     "source": "https://press.hulu.com/schedule/december-2026/",
     "description": "A criminal mastermind plans to fake his death for insurance money while framing his wife's lover. His wife plots to kill him for real and take it all. Both race to outmanoeuvre each other in a deadly battle of wits.\n\nU.S. subscription premiere on Hulu, December 11, 2026.",
-    "rank": 5
-  },
-  {
-    "id": 1623160,
-    "title": "Proxies",
-    "mediatype": "movie",
-    "premiere_date": "2026-12-11",
-    "services": [
-      "netflix"
-    ],
-    "source": "https://about.netflix.com/en/news/proxies-is-coming-to-netflix-on-december-11",
-    "description": "A man walks into a police station with a confession, but soon reveals a larger scheme that sets off a twisted game connected to an impossible murder.\n\nU.S. subscription premiere on Netflix, December 11, 2026.",
-    "rank": 6
+    "rank": 1
   },
   {
     "id": 1629043,
@@ -81,7 +21,7 @@
     ],
     "source": "https://www.whats-on-netflix.com/news/netflix-sets-december-release-phoenix-jones-documentary/",
     "description": "A masked vigilante in Seattle gains fame fighting crime with his superhero team, until police expose his identity. Years later, during civil unrest, he returns despite controversy over his true motives and character.\n\nU.S. subscription premiere on Netflix, December 12, 2026.",
-    "rank": 7
+    "rank": 2
   },
   {
     "id": 1812061,
@@ -93,7 +33,7 @@
     ],
     "source": "https://www.paramountpressexpress.com/paramount-plus/shows/true-to-the-game-quadirs-redemption/releases/?view=113503-manny-halleys-true-to-the-game-quadirs-redemption-the-fourth-installment-in-the-fan-favorite-franchise-premieres-tuesday-december-15-exclusively-on-pa",
     "description": "Gena and Quadir continue to establish their life together amid Quadir's complicated ties to the drug world. Questions surrounding Gena's baby threaten to permanently change their relationship.\n\nU.S. subscription premiere on Paramount+, December 15, 2026.",
-    "rank": 8
+    "rank": 3
   },
   {
     "id": 1620662,
@@ -105,7 +45,7 @@
     ],
     "source": "https://whentostream.com/heres-whats-streaming-on-netflix-in-december-2026/",
     "description": "A stubborn and hotheaded minor league basketball coach is forced to train a Special Olympics team when he is sentenced to community service.\n\nU.S. subscription premiere on Netflix, December 15, 2026.",
-    "rank": 9
+    "rank": 4
   },
   {
     "id": 1831555,
@@ -117,7 +57,7 @@
     ],
     "source": "https://whentostream.com/heres-whats-streaming-on-netflix-in-december-2026/",
     "description": "In 1991, Gregg Smart was shot dead in the New Hampshire home he shared with his wife, Pamela. Within months, Pamela and her teenage lover, Billy Flynn, stood accused of his murder. Dubbed the most hated woman in America, Pamela became the face of a trial that held the country transfixed.\n\nU.S. subscription premiere on Netflix, December 16, 2026.",
-    "rank": 10
+    "rank": 5
   },
   {
     "id": 1559982,
@@ -129,7 +69,7 @@
     ],
     "source": "https://whentostream.com/heres-whats-streaming-on-netflix-in-december-2026/",
     "description": "A Chicago bakery owner is stunned by a miraculous discovery that challenges her to reclaim lost time, heal old wounds, and find purpose in the unexpected.\n\nU.S. subscription premiere on Netflix, December 16, 2026.",
-    "rank": 11
+    "rank": 6
   },
   {
     "id": 1403676,
@@ -141,7 +81,7 @@
     ],
     "source": "https://www.pubt.io/view/ADDAB118B827B76F7BD6389E4DB527462DF3265A",
     "description": "When his twin sister April goes missing, Bax searches every corner of their futuristic, post-Soviet cityscape to find her, ultimately descending into madness.\n\nU.S. subscription premiere on HBO Max, December 18, 2026.",
-    "rank": 12
+    "rank": 7
   },
   {
     "id": 1227877,
@@ -153,7 +93,7 @@
     ],
     "source": "https://press.hulu.com/schedule/december-2026/",
     "description": "A group of shoplifters take aim at a cutthroat fashion maven by stealing from her stores and reselling them at a lower price — what they call 'fashion-forward philanthropy'.\n\nU.S. subscription premiere on Hulu, December 18, 2026.",
-    "rank": 13
+    "rank": 8
   },
   {
     "id": 940009,
@@ -165,7 +105,7 @@
     ],
     "source": "https://whentostream.com/heres-whats-streaming-on-netflix-in-december-2026/",
     "description": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.\n\nU.S. subscription premiere on Netflix, December 18, 2026.",
-    "rank": 14
+    "rank": 9
   },
   {
     "id": 1827575,
@@ -177,7 +117,21 @@
     ],
     "source": "https://whentostream.com/heres-whats-streaming-on-netflix-in-december-2026/",
     "description": "Follows the greatest upset in Super Bowl history: the New York Giants' 2008 championship win over the undefeated New England Patriots. Well, undefeated no longer.\n\nU.S. subscription premiere on Netflix, December 21, 2026.",
-    "rank": 15
+    "rank": 10
+  },
+  {
+    "id": 1607127,
+    "title": "One Last Shot",
+    "mediatype": "movie",
+    "premiere_date": "2026-12-22",
+    "services": [
+      "netflix"
+    ],
+    "source": "https://whentostream.com/one-last-shot-2026/",
+    "description": "Navy Seal Jake Harris must stop a team of mercenaries, led by his disillusioned former comrade, from disabling the US missile defense network.\n\nU.S. subscription premiere on Netflix, December 22, 2026.",
+    "verification": "us-svod",
+    "corroboration": "https://www.whats-on-netflix.com/news/one-last-shot-scott-adkins-netflix-release-date/",
+    "rank": 11
   },
   {
     "id": 1284046,
@@ -189,7 +143,7 @@
     ],
     "source": "https://www.pubt.io/view/ADDAB118B827B76F7BD6389E4DB527462DF3265A",
     "description": "When a rogue squad of genetically engineered super soldiers break loose in the desert, a badass Army sniper must unleash hell to protect her young daughter.\n\nU.S. subscription premiere on HBO Max, December 22, 2026.",
-    "rank": 16
+    "rank": 12
   },
   {
     "id": 1457866,
@@ -201,7 +155,7 @@
     ],
     "source": "https://whentostream.com/heres-whats-streaming-on-netflix-in-december-2026/",
     "description": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and…\n\nU.S. subscription premiere on Netflix, December 23, 2026.",
-    "rank": 17
+    "rank": 13
   },
   {
     "id": 1124142,
@@ -213,7 +167,7 @@
     ],
     "source": "https://press.hulu.com/schedule/december-2026/",
     "description": "Deep within the backwoods of rural Oklahoma, charismatic and musically gifted Amziah King herds a bluegrass-playing band of misfits while overseeing the premier honey-making operation in town. When Amziah’s estranged foster daughter unexpectedly returns, Amziah leaps at the possibility to renew connection and create a family business. But the honey game is ruthless, and Amziah’s…\n\nU.S. subscription premiere on Hulu, December 27, 2026.",
-    "rank": 18
+    "rank": 14
   },
   {
     "id": 1766439,
@@ -225,7 +179,7 @@
     ],
     "source": "https://whentostream.com/heres-whats-streaming-on-netflix-in-december-2026/",
     "description": "Marine biologist Angela Ziltener spends years studying wild dolphins in Egypt's Red Sea, revealing their social relationships, remarkable behavior, and bonds with humans.\n\nU.S. subscription premiere on Netflix, December 28, 2026.",
-    "rank": 19
+    "rank": 15
   },
   {
     "id": 1596318,
@@ -239,7 +193,7 @@
     "description": "A celebration of girlhood and the complexities that come with it, Cookie Queens is a coming-of-age story about the joys, pressures, and tensions woven into one of America’s most cherished rituals: Girl Scout Cookie season.\n\nU.S. subscription premiere on Paramount+, January 6, 2027.",
     "verification": "us-svod",
     "corroboration": "https://www.movieinsider.com/movies/january/2027/6",
-    "rank": 20
+    "rank": 16
   },
   {
     "id": 1506509,
@@ -253,19 +207,7 @@
     "description": "Naomi and Nick are a couple who are about to get married and live happily ever after except for one thing: They’ve fallen completely out of love. With the wedding rapidly approaching and its pressure mounting, they both resolve to secretly push the other into calling off the wedding using all means at their disposal…\n\nU.S. subscription premiere on Prime Video, January 6, 2027.",
     "verification": "us-svod",
     "corroboration": "https://www.movieinsider.com/movies/january/2027/6",
-    "rank": 21
-  },
-  {
-    "id": 1532610,
-    "title": "Ink",
-    "mediatype": "movie",
-    "premiere_date": "2027-01-08",
-    "services": [
-      "netflix"
-    ],
-    "source": "https://www.netflix.com/tudum/articles/ink-release-date-danny-boyle-movie",
-    "description": "After buying a struggling British tabloid in 1969, mogul Rupert Murdoch and editor Larry Lamb band together a group of misfits and visionaries to reshape the image of the news industry as we know it.\n\nU.S. subscription premiere on Netflix, January 8, 2027.",
-    "rank": 22
+    "rank": 17
   },
   {
     "id": 701244,
@@ -277,7 +219,7 @@
     ],
     "source": "https://www.netflix.com/tudum/articles/the-take-release-date-cast-news",
     "description": "A bank guard, a teller and a master thief play a deadly game of cons and double-crosses.\n\nU.S. subscription premiere on Netflix, January 15, 2027.",
-    "rank": 23
+    "rank": 18
   },
   {
     "id": 1485292,
@@ -289,6 +231,6 @@
     ],
     "source": "https://www.apple.com/tv-pr/news/2026/10/apple-original-films-unveils-title-and-release-date-for-first-ever-fully-authorized-fleetwood-mac-documentary-fleetwood-mac-the-chain/",
     "description": "Fleetwood Mac reflects on their fortuitous meeting in 1974 and the uncompromising 50-plus-year history that’s followed, from their record-breaking recordings and tours — including never-before-seen footage, exclusive new interviews, and archival interviews — through to today. Explore how the band's trials and tribulations, personal resilience, and musical dexterity combined to create songs that have not…\n\nU.S. subscription premiere on Apple TV+, January 29, 2027.",
-    "rank": 24
+    "rank": 19
   }
 ]

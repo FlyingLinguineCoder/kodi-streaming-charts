@@ -1,140 +1,15 @@
 {
-  "generated_at_utc": "2026-12-11T04:59:39.609589+00:00",
+  "generated_at_utc": "2026-12-11T16:52:55.069162+00:00",
   "purpose": "Diagnostic audit only; no verified Kodi widget",
   "source": "Powered by Galaxy Movies - https://www.galaxymovies.app",
   "metadata_source": "MDBList",
   "metadata_configured": true,
   "limitations": "MDBList watch_providers are not proof of past availability; announced dates may change; change-feed history begins when this workflow was installed. No complete historical subscription catalog is available, so no candidate is confirmed as a premiere.",
   "counts": {
-    "potential_premiere_unverified": 17,
+    "potential_premiere_unverified": 12,
     "needs_metadata": 1
   },
   "candidates": [
-    {
-      "tmdb_id": 1515392,
-      "media_type": "movie",
-      "title": "Bad Day",
-      "streaming_dates": {
-        "netflix": "2026-12-11"
-      },
-      "earliest_streaming_date": "2026-12-11",
-      "observed_previous_services": [],
-      "earlier_announced_arrivals": {},
-      "metadata": {
-        "type": "movie",
-        "title": "Bad Day",
-        "year": 2026,
-        "released": "2026-12-11",
-        "released_digital": "2026-12-11",
-        "runtime": 100
-      },
-      "mdblist_watch_providers": [],
-      "other_watch_providers": [],
-      "status": "potential_premiere_unverified",
-      "reasons": [
-        "No transfer evidence found in incomplete sources; not verified"
-      ]
-    },
-    {
-      "tmdb_id": 947502,
-      "media_type": "movie",
-      "title": "In Waves",
-      "streaming_dates": {
-        "netflix": "2026-12-11"
-      },
-      "earliest_streaming_date": "2026-12-11",
-      "observed_previous_services": [],
-      "earlier_announced_arrivals": {},
-      "metadata": {
-        "type": "movie",
-        "title": "In Waves",
-        "year": 2026,
-        "released": "2026-07-01",
-        "released_digital": "2026-12-11",
-        "runtime": 91
-      },
-      "mdblist_watch_providers": [],
-      "other_watch_providers": [],
-      "status": "potential_premiere_unverified",
-      "reasons": [
-        "No transfer evidence found in incomplete sources; not verified"
-      ]
-    },
-    {
-      "tmdb_id": 1158642,
-      "media_type": "movie",
-      "title": "Jean-Michel Basquiat",
-      "streaming_dates": {
-        "netflix": "2026-12-11"
-      },
-      "earliest_streaming_date": "2026-12-11",
-      "observed_previous_services": [],
-      "earlier_announced_arrivals": {},
-      "metadata": {
-        "type": "movie",
-        "title": "Jean-Michel Basquiat",
-        "year": 2026,
-        "released": "2026-06-05",
-        "released_digital": "2026-12-11",
-        "runtime": 95
-      },
-      "mdblist_watch_providers": [],
-      "other_watch_providers": [],
-      "status": "potential_premiere_unverified",
-      "reasons": [
-        "No transfer evidence found in incomplete sources; not verified"
-      ]
-    },
-    {
-      "tmdb_id": 1623160,
-      "media_type": "movie",
-      "title": "Proxies",
-      "streaming_dates": {
-        "netflix": "2026-12-11"
-      },
-      "earliest_streaming_date": "2026-12-11",
-      "observed_previous_services": [],
-      "earlier_announced_arrivals": {},
-      "metadata": {
-        "type": "movie",
-        "title": "Proxies",
-        "year": 2026,
-        "released": "2026-12-11",
-        "released_digital": "2026-12-11",
-        "runtime": 126
-      },
-      "mdblist_watch_providers": [],
-      "other_watch_providers": [],
-      "status": "potential_premiere_unverified",
-      "reasons": [
-        "No transfer evidence found in incomplete sources; not verified"
-      ]
-    },
-    {
-      "tmdb_id": 1842604,
-      "media_type": "movie",
-      "title": "The Eternal Sunshine Diaries: The Making of the Tour",
-      "streaming_dates": {
-        "peacock": "2026-12-11"
-      },
-      "earliest_streaming_date": "2026-12-11",
-      "observed_previous_services": [],
-      "earlier_announced_arrivals": {},
-      "metadata": {
-        "type": "movie",
-        "title": "the eternal sunshine diaries: the making of the tour",
-        "year": 2026,
-        "released": "2026-12-11",
-        "released_digital": "2026-12-11",
-        "runtime": null
-      },
-      "mdblist_watch_providers": [],
-      "other_watch_providers": [],
-      "status": "potential_premiere_unverified",
-      "reasons": [
-        "No transfer evidence found in incomplete sources; not verified"
-      ]
-    },
     {
       "tmdb_id": 1620662,
       "media_type": "movie",
