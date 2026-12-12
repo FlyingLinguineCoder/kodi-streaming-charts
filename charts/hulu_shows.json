@@ -27,13 +27,13 @@
     "release_year": 2021
   },
   {
-    "id": 295778,
+    "id": 1457,
     "rank": 4,
     "adult": 0,
-    "title": "Scrubs",
+    "title": "Pride and Prejudice",
     "mediatype": "show",
-    "imdb_id": "tt40197357",
-    "release_year": 2026
+    "imdb_id": "tt0112130",
+    "release_year": 1995
   },
   {
     "id": 291084,
@@ -45,13 +45,13 @@
     "release_year": 2026
   },
   {
-    "id": 1457,
+    "id": 295778,
     "rank": 6,
     "adult": 0,
-    "title": "Pride and Prejudice",
+    "title": "Scrubs",
     "mediatype": "show",
-    "imdb_id": "tt0112130",
-    "release_year": 1995
+    "imdb_id": "tt40197357",
+    "release_year": 2026
   },
   {
     "id": 308762,
@@ -63,17 +63,8 @@
     "release_year": 2026
   },
   {
-    "id": 14658,
-    "rank": 8,
-    "adult": 0,
-    "title": "Survivor",
-    "mediatype": "show",
-    "imdb_id": "tt0239195",
-    "release_year": 2000
-  },
-  {
     "id": 273247,
-    "rank": 9,
+    "rank": 8,
     "adult": 0,
     "title": "The Lowdown",
     "mediatype": "show",
@@ -81,8 +72,26 @@
     "release_year": 2025
   },
   {
-    "id": 287238,
+    "id": 14658,
+    "rank": 9,
+    "adult": 0,
+    "title": "Survivor",
+    "mediatype": "show",
+    "imdb_id": "tt0239195",
+    "release_year": 2000
+  },
+  {
+    "id": 30957,
     "rank": 10,
+    "adult": 0,
+    "title": "The Amazing Race",
+    "mediatype": "show",
+    "imdb_id": "tt0285335",
+    "release_year": 2001
+  },
+  {
+    "id": 287238,
+    "rank": 11,
     "adult": 0,
     "title": "Furious",
     "mediatype": "show",
@@ -91,7 +100,7 @@
   },
   {
     "id": 211288,
-    "rank": 11,
+    "rank": 12,
     "adult": 0,
     "title": "Tracker",
     "mediatype": "show",
@@ -99,30 +108,21 @@
     "release_year": 2024
   },
   {
-    "id": 30957,
-    "rank": 12,
+    "id": 234430,
+    "rank": 13,
     "adult": 0,
-    "title": "The Amazing Race",
+    "title": "A Christmas Carol",
     "mediatype": "show",
-    "imdb_id": "tt0285335",
-    "release_year": 2001
+    "imdb_id": "tt7686464"
   },
   {
     "id": 275139,
-    "rank": 13,
+    "rank": 14,
     "adult": 0,
     "title": "Phony",
     "mediatype": "show",
     "imdb_id": "tt21952924",
     "release_year": 2026
-  },
-  {
-    "id": 234430,
-    "rank": 14,
-    "adult": 0,
-    "title": "A Christmas Carol",
-    "mediatype": "show",
-    "imdb_id": "tt7686464"
   },
   {
     "id": 5920,
@@ -134,17 +134,8 @@
     "release_year": 2008
   },
   {
-    "id": 2710,
-    "rank": 16,
-    "adult": 0,
-    "title": "It's Always Sunny in Philadelphia",
-    "mediatype": "show",
-    "imdb_id": "tt0472954",
-    "release_year": 2005
-  },
-  {
     "id": 46533,
-    "rank": 17,
+    "rank": 16,
     "adult": 0,
     "title": "The Americans",
     "mediatype": "show",
@@ -152,8 +143,26 @@
     "release_year": 2013
   },
   {
-    "id": 136315,
+    "id": 122066,
+    "rank": 17,
+    "adult": 0,
+    "title": "The Dropout",
+    "mediatype": "show",
+    "imdb_id": "tt10166622",
+    "release_year": 2022
+  },
+  {
+    "id": 60622,
     "rank": 18,
+    "adult": 0,
+    "title": "Fargo",
+    "mediatype": "show",
+    "imdb_id": "tt2802850",
+    "release_year": 2014
+  },
+  {
+    "id": 136315,
+    "rank": 19,
     "adult": 0,
     "title": "The Bear",
     "mediatype": "show",
@@ -161,21 +170,12 @@
     "release_year": 2022
   },
   {
-    "id": 2734,
-    "rank": 19,
-    "adult": 0,
-    "title": "Law & Order: Special Victims Unit",
-    "mediatype": "show",
-    "imdb_id": "tt0203259",
-    "release_year": 1999
-  },
-  {
-    "id": 4087,
+    "id": 2710,
     "rank": 20,
     "adult": 0,
-    "title": "The X-Files",
+    "title": "It's Always Sunny in Philadelphia",
     "mediatype": "show",
-    "imdb_id": "tt0106179",
-    "release_year": 1993
+    "imdb_id": "tt0472954",
+    "release_year": 2005
   }
 ]
