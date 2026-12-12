@@ -45,31 +45,31 @@
     "release_year": 2026
   },
   {
-    "id": 1668,
+    "id": 1104,
     "rank": 6,
     "adult": 0,
-    "title": "Friends",
+    "title": "Mad Men",
     "mediatype": "show",
-    "imdb_id": "tt0108778",
-    "release_year": 1994
-  },
-  {
-    "id": 224372,
-    "rank": 7,
-    "adult": 0,
-    "title": "A Knight of the Seven Kingdoms",
-    "mediatype": "show",
-    "imdb_id": "tt27497448",
-    "release_year": 2026
+    "imdb_id": "tt0804503",
+    "release_year": 2007
   },
   {
     "id": 2190,
-    "rank": 8,
+    "rank": 7,
     "adult": 0,
     "title": "South Park",
     "mediatype": "show",
     "imdb_id": "tt0121955",
     "release_year": 1997
+  },
+  {
+    "id": 58957,
+    "rank": 8,
+    "adult": 0,
+    "title": "Nathan for You",
+    "mediatype": "show",
+    "imdb_id": "tt2297757",
+    "release_year": 2013
   },
   {
     "id": 298852,
@@ -81,35 +81,8 @@
     "release_year": 2026
   },
   {
-    "id": 218344,
-    "rank": 10,
-    "adult": 0,
-    "title": "Blue Lights",
-    "mediatype": "show",
-    "imdb_id": "tt14466018",
-    "release_year": 2023
-  },
-  {
-    "id": 58957,
-    "rank": 11,
-    "adult": 0,
-    "title": "Nathan for You",
-    "mediatype": "show",
-    "imdb_id": "tt2297757",
-    "release_year": 2013
-  },
-  {
-    "id": 1104,
-    "rank": 12,
-    "adult": 0,
-    "title": "Mad Men",
-    "mediatype": "show",
-    "imdb_id": "tt0804503",
-    "release_year": 2007
-  },
-  {
     "id": 95350,
-    "rank": 13,
+    "rank": 10,
     "adult": 0,
     "title": "Lanterns",
     "mediatype": "show",
@@ -118,7 +91,7 @@
   },
   {
     "id": 77074,
-    "rank": 14,
+    "rank": 11,
     "adult": 0,
     "title": "Frank Lloyd Wright",
     "mediatype": "show",
@@ -126,13 +99,40 @@
     "release_year": 1998
   },
   {
-    "id": 206828,
+    "id": 218344,
+    "rank": 12,
+    "adult": 0,
+    "title": "Blue Lights",
+    "mediatype": "show",
+    "imdb_id": "tt14466018",
+    "release_year": 2023
+  },
+  {
+    "id": 1668,
+    "rank": 13,
+    "adult": 0,
+    "title": "Friends",
+    "mediatype": "show",
+    "imdb_id": "tt0108778",
+    "release_year": 1994
+  },
+  {
+    "id": 224372,
+    "rank": 14,
+    "adult": 0,
+    "title": "A Knight of the Seven Kingdoms",
+    "mediatype": "show",
+    "imdb_id": "tt27497448",
+    "release_year": 2026
+  },
+  {
+    "id": 204284,
     "rank": 15,
     "adult": 0,
-    "title": "DTF St. Louis",
+    "title": "The Rehearsal",
     "mediatype": "show",
-    "imdb_id": "tt34385331",
-    "release_year": 2026
+    "imdb_id": "tt10802170",
+    "release_year": 2022
   },
   {
     "id": 1399,
@@ -153,22 +153,22 @@
     "release_year": 2002
   },
   {
-    "id": 204284,
+    "id": 250307,
     "rank": 18,
     "adult": 0,
-    "title": "The Rehearsal",
+    "title": "The Pitt",
     "mediatype": "show",
-    "imdb_id": "tt10802170",
-    "release_year": 2022
+    "imdb_id": "tt31938062",
+    "release_year": 2025
   },
   {
-    "id": 46648,
+    "id": 688,
     "rank": 19,
     "adult": 0,
-    "title": "True Detective",
+    "title": "The West Wing",
     "mediatype": "show",
-    "imdb_id": "tt2356777",
-    "release_year": 2014
+    "imdb_id": "tt0200276",
+    "release_year": 1999
   },
   {
     "id": 1398,
