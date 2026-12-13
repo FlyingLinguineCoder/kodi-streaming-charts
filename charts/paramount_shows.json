@@ -1,21 +1,21 @@
 [
   {
-    "id": 259909,
-    "rank": 1,
-    "adult": 0,
-    "title": "Dexter: Resurrection",
-    "mediatype": "show",
-    "imdb_id": "tt33043892",
-    "release_year": 2025
-  },
-  {
     "id": 117488,
-    "rank": 2,
+    "rank": 1,
     "adult": 0,
     "title": "Yellowjackets",
     "mediatype": "show",
     "imdb_id": "tt11041332",
     "release_year": 2021
+  },
+  {
+    "id": 259909,
+    "rank": 2,
+    "adult": 0,
+    "title": "Dexter: Resurrection",
+    "mediatype": "show",
+    "imdb_id": "tt33043892",
+    "release_year": 2025
   },
   {
     "id": 153312,
@@ -72,13 +72,13 @@
     "release_year": 2024
   },
   {
-    "id": 1920,
+    "id": 2190,
     "rank": 9,
     "adult": 0,
-    "title": "Twin Peaks",
+    "title": "South Park",
     "mediatype": "show",
-    "imdb_id": "tt0098936",
-    "release_year": 1990
+    "imdb_id": "tt0121955",
+    "release_year": 1997
   },
   {
     "id": 226285,
@@ -90,53 +90,8 @@
     "release_year": 2024
   },
   {
-    "id": 14658,
-    "rank": 11,
-    "adult": 0,
-    "title": "Survivor",
-    "mediatype": "show",
-    "imdb_id": "tt0239195",
-    "release_year": 2000
-  },
-  {
-    "id": 2190,
-    "rank": 12,
-    "adult": 0,
-    "title": "South Park",
-    "mediatype": "show",
-    "imdb_id": "tt0121955",
-    "release_year": 1997
-  },
-  {
-    "id": 58957,
-    "rank": 13,
-    "adult": 0,
-    "title": "Nathan for You",
-    "mediatype": "show",
-    "imdb_id": "tt2297757",
-    "release_year": 2013
-  },
-  {
-    "id": 243006,
-    "rank": 14,
-    "adult": 0,
-    "title": "NCIS: Origins",
-    "mediatype": "show",
-    "imdb_id": "tt30796986",
-    "release_year": 2024
-  },
-  {
-    "id": 113962,
-    "rank": 15,
-    "adult": 0,
-    "title": "Lioness",
-    "mediatype": "show",
-    "imdb_id": "tt13111078",
-    "release_year": 2023
-  },
-  {
     "id": 211288,
-    "rank": 16,
+    "rank": 11,
     "adult": 0,
     "title": "Tracker",
     "mediatype": "show",
@@ -144,26 +99,26 @@
     "release_year": 2024
   },
   {
-    "id": 4614,
-    "rank": 17,
+    "id": 1920,
+    "rank": 12,
     "adult": 0,
-    "title": "NCIS",
+    "title": "Twin Peaks",
     "mediatype": "show",
-    "imdb_id": "tt0364845",
-    "release_year": 2003
+    "imdb_id": "tt0098936",
+    "release_year": 1990
   },
   {
-    "id": 6357,
-    "rank": 18,
+    "id": 14658,
+    "rank": 13,
     "adult": 0,
-    "title": "The Twilight Zone",
+    "title": "Survivor",
     "mediatype": "show",
-    "imdb_id": "tt0052520",
-    "release_year": 1959
+    "imdb_id": "tt0239195",
+    "release_year": 2000
   },
   {
     "id": 1972,
-    "rank": 19,
+    "rank": 14,
     "adult": 0,
     "title": "Battlestar Galactica",
     "mediatype": "show",
@@ -171,12 +126,57 @@
     "release_year": 2004
   },
   {
-    "id": 141,
+    "id": 6357,
+    "rank": 15,
+    "adult": 0,
+    "title": "The Twilight Zone",
+    "mediatype": "show",
+    "imdb_id": "tt0052520",
+    "release_year": 1959
+  },
+  {
+    "id": 4614,
+    "rank": 16,
+    "adult": 0,
+    "title": "NCIS",
+    "mediatype": "show",
+    "imdb_id": "tt0364845",
+    "release_year": 2003
+  },
+  {
+    "id": 253391,
+    "rank": 17,
+    "adult": 0,
+    "title": "Sheriff Country",
+    "mediatype": "show",
+    "imdb_id": "tt32268630",
+    "release_year": 2025
+  },
+  {
+    "id": 58957,
+    "rank": 18,
+    "adult": 0,
+    "title": "Nathan for You",
+    "mediatype": "show",
+    "imdb_id": "tt2297757",
+    "release_year": 2013
+  },
+  {
+    "id": 1405,
+    "rank": 19,
+    "adult": 0,
+    "title": "Dexter",
+    "mediatype": "show",
+    "imdb_id": "tt0773262",
+    "release_year": 2006
+  },
+  {
+    "id": 30957,
     "rank": 20,
     "adult": 0,
-    "title": "Cheers",
+    "title": "The Amazing Race",
     "mediatype": "show",
-    "imdb_id": "tt0083399",
-    "release_year": 1982
+    "imdb_id": "tt0285335",
+    "release_year": 2001
   }
 ]

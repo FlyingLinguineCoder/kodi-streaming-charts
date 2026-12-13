@@ -54,26 +54,8 @@
     "release_year": 2021
   },
   {
-    "id": 1416,
-    "rank": 7,
-    "adult": 0,
-    "title": "Grey's Anatomy",
-    "mediatype": "show",
-    "imdb_id": "tt0413573",
-    "release_year": 2005
-  },
-  {
-    "id": 208569,
-    "rank": 8,
-    "adult": 0,
-    "title": "Will Trent",
-    "mediatype": "show",
-    "imdb_id": "tt17543592",
-    "release_year": 2023
-  },
-  {
     "id": 1100,
-    "rank": 9,
+    "rank": 7,
     "adult": 0,
     "title": "How I Met Your Mother",
     "mediatype": "show",
@@ -81,53 +63,35 @@
     "release_year": 2005
   },
   {
-    "id": 83867,
+    "id": 1416,
+    "rank": 8,
+    "adult": 0,
+    "title": "Grey's Anatomy",
+    "mediatype": "show",
+    "imdb_id": "tt0413573",
+    "release_year": 2005
+  },
+  {
+    "id": 138502,
+    "rank": 9,
+    "adult": 0,
+    "title": "X-Men '97",
+    "mediatype": "show",
+    "imdb_id": "tt16026746",
+    "release_year": 2024
+  },
+  {
+    "id": 208569,
     "rank": 10,
     "adult": 0,
-    "title": "Andor",
+    "title": "Will Trent",
     "mediatype": "show",
-    "imdb_id": "tt9253284",
-    "release_year": 2022
-  },
-  {
-    "id": 51890,
-    "rank": 11,
-    "adult": 0,
-    "title": "Car S.O.S.",
-    "mediatype": "show",
-    "imdb_id": "tt3110590",
-    "release_year": 2013
-  },
-  {
-    "id": 75219,
-    "rank": 12,
-    "adult": 0,
-    "title": "9-1-1",
-    "mediatype": "show",
-    "imdb_id": "tt7235466",
-    "release_year": 2018
-  },
-  {
-    "id": 82728,
-    "rank": 13,
-    "adult": 0,
-    "title": "Bluey",
-    "mediatype": "show",
-    "imdb_id": "tt7678620",
-    "release_year": 2018
-  },
-  {
-    "id": 4556,
-    "rank": 14,
-    "adult": 0,
-    "title": "Scrubs",
-    "mediatype": "show",
-    "imdb_id": "tt0285403",
-    "release_year": 2001
+    "imdb_id": "tt17543592",
+    "release_year": 2023
   },
   {
     "id": 1417,
-    "rank": 15,
+    "rank": 11,
     "adult": 0,
     "title": "Glee",
     "mediatype": "show",
@@ -135,17 +99,17 @@
     "release_year": 2009
   },
   {
-    "id": 1678,
-    "rank": 16,
+    "id": 4556,
+    "rank": 12,
     "adult": 0,
-    "title": "The Golden Girls",
+    "title": "Scrubs",
     "mediatype": "show",
-    "imdb_id": "tt0088526",
-    "release_year": 1985
+    "imdb_id": "tt0285403",
+    "release_year": 2001
   },
   {
     "id": 198178,
-    "rank": 17,
+    "rank": 13,
     "adult": 0,
     "title": "Wonder Man",
     "mediatype": "show",
@@ -153,8 +117,26 @@
     "release_year": 2026
   },
   {
+    "id": 1678,
+    "rank": 14,
+    "adult": 0,
+    "title": "The Golden Girls",
+    "mediatype": "show",
+    "imdb_id": "tt0088526",
+    "release_year": 1985
+  },
+  {
+    "id": 82728,
+    "rank": 15,
+    "adult": 0,
+    "title": "Bluey",
+    "mediatype": "show",
+    "imdb_id": "tt7678620",
+    "release_year": 2018
+  },
+  {
     "id": 61617,
-    "rank": 18,
+    "rank": 16,
     "adult": 0,
     "title": "Over the Garden Wall",
     "mediatype": "show",
@@ -162,21 +144,38 @@
     "release_year": 2014
   },
   {
-    "id": 67178,
-    "rank": 19,
+    "id": 78022,
+    "rank": 17,
     "adult": 0,
-    "title": "Marvel's The Punisher",
+    "title": "Alexander The Great",
     "mediatype": "show",
-    "imdb_id": "tt5675620",
-    "release_year": 2017
+    "release_year": 2014
   },
   {
-    "id": 138501,
+    "id": 202555,
+    "rank": 18,
+    "adult": 0,
+    "title": "Daredevil: Born Again",
+    "mediatype": "show",
+    "imdb_id": "tt18923754",
+    "release_year": 2025
+  },
+  {
+    "id": 83867,
+    "rank": 19,
+    "adult": 0,
+    "title": "Andor",
+    "mediatype": "show",
+    "imdb_id": "tt9253284",
+    "release_year": 2022
+  },
+  {
+    "id": 693,
     "rank": 20,
     "adult": 0,
-    "title": "Agatha All Along",
+    "title": "Desperate Housewives",
     "mediatype": "show",
-    "imdb_id": "tt15571732",
-    "release_year": 2024
+    "imdb_id": "tt0410975",
+    "release_year": 2004
   }
 ]
