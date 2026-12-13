@@ -1,21 +1,21 @@
 [
   {
-    "id": 256711,
-    "rank": 1,
-    "adult": 0,
-    "title": "The Rainmaker",
-    "mediatype": "show",
-    "imdb_id": "tt6151526",
-    "release_year": 2025
-  },
-  {
     "id": 290826,
-    "rank": 2,
+    "rank": 1,
     "adult": 0,
     "title": "DIG",
     "mediatype": "show",
     "imdb_id": "tt36843594",
     "release_year": 2026
+  },
+  {
+    "id": 256711,
+    "rank": 2,
+    "adult": 0,
+    "title": "The Rainmaker",
+    "mediatype": "show",
+    "imdb_id": "tt6151526",
+    "release_year": 2025
   },
   {
     "id": 1457,
@@ -36,17 +36,8 @@
     "release_year": 2026
   },
   {
-    "id": 2316,
-    "rank": 5,
-    "adult": 0,
-    "title": "The Office",
-    "mediatype": "show",
-    "imdb_id": "tt0386676",
-    "release_year": 2005
-  },
-  {
     "id": 291334,
-    "rank": 6,
+    "rank": 5,
     "adult": 0,
     "title": "The Fall and Rise of Reggie Dinkins",
     "mediatype": "show",
@@ -55,7 +46,7 @@
   },
   {
     "id": 1667,
-    "rank": 7,
+    "rank": 6,
     "adult": 0,
     "title": "Saturday Night Live",
     "mediatype": "show",
@@ -63,35 +54,17 @@
     "release_year": 1975
   },
   {
-    "id": 8592,
-    "rank": 8,
+    "id": 2316,
+    "rank": 7,
     "adult": 0,
-    "title": "Parks and Recreation",
+    "title": "The Office",
     "mediatype": "show",
-    "imdb_id": "tt1266020",
-    "release_year": 2009
-  },
-  {
-    "id": 18347,
-    "rank": 9,
-    "adult": 0,
-    "title": "Community",
-    "mediatype": "show",
-    "imdb_id": "tt1439629",
-    "release_year": 2009
-  },
-  {
-    "id": 251941,
-    "rank": 10,
-    "adult": 0,
-    "title": "St. Denis Medical",
-    "mediatype": "show",
-    "imdb_id": "tt21433690",
-    "release_year": 2024
+    "imdb_id": "tt0386676",
+    "release_year": 2005
   },
   {
     "id": 316830,
-    "rank": 11,
+    "rank": 8,
     "adult": 0,
     "title": "Seeking Persephone",
     "mediatype": "show",
@@ -99,26 +72,17 @@
     "release_year": 2026
   },
   {
-    "id": 58841,
-    "rank": 12,
+    "id": 8592,
+    "rank": 9,
     "adult": 0,
-    "title": "Chicago P.D.",
+    "title": "Parks and Recreation",
     "mediatype": "show",
-    "imdb_id": "tt2805096",
-    "release_year": 2014
-  },
-  {
-    "id": 2734,
-    "rank": 13,
-    "adult": 0,
-    "title": "Law & Order: Special Victims Unit",
-    "mediatype": "show",
-    "imdb_id": "tt0203259",
-    "release_year": 1999
+    "imdb_id": "tt1266020",
+    "release_year": 2009
   },
   {
     "id": 73586,
-    "rank": 14,
+    "rank": 10,
     "adult": 0,
     "title": "Yellowstone",
     "mediatype": "show",
@@ -126,17 +90,17 @@
     "release_year": 2018
   },
   {
-    "id": 1622,
-    "rank": 15,
+    "id": 2734,
+    "rank": 11,
     "adult": 0,
-    "title": "Supernatural",
+    "title": "Law & Order: Special Victims Unit",
     "mediatype": "show",
-    "imdb_id": "tt0460681",
-    "release_year": 2005
+    "imdb_id": "tt0203259",
+    "release_year": 1999
   },
   {
     "id": 62650,
-    "rank": 16,
+    "rank": 12,
     "adult": 0,
     "title": "Chicago Med",
     "mediatype": "show",
@@ -144,8 +108,53 @@
     "release_year": 2015
   },
   {
-    "id": 2370,
+    "id": 251941,
+    "rank": 13,
+    "adult": 0,
+    "title": "St. Denis Medical",
+    "mediatype": "show",
+    "imdb_id": "tt21433690",
+    "release_year": 2024
+  },
+  {
+    "id": 1622,
+    "rank": 14,
+    "adult": 0,
+    "title": "Supernatural",
+    "mediatype": "show",
+    "imdb_id": "tt0460681",
+    "release_year": 2005
+  },
+  {
+    "id": 48891,
+    "rank": 15,
+    "adult": 0,
+    "title": "Brooklyn Nine-Nine",
+    "mediatype": "show",
+    "imdb_id": "tt2467372",
+    "release_year": 2013
+  },
+  {
+    "id": 18347,
+    "rank": 16,
+    "adult": 0,
+    "title": "Community",
+    "mediatype": "show",
+    "imdb_id": "tt1439629",
+    "release_year": 2009
+  },
+  {
+    "id": 58841,
     "rank": 17,
+    "adult": 0,
+    "title": "Chicago P.D.",
+    "mediatype": "show",
+    "imdb_id": "tt2805096",
+    "release_year": 2014
+  },
+  {
+    "id": 2370,
+    "rank": 18,
     "adult": 0,
     "title": "Hell's Kitchen",
     "mediatype": "show",
@@ -153,22 +162,13 @@
     "release_year": 2005
   },
   {
-    "id": 29393,
-    "rank": 18,
-    "adult": 0,
-    "title": "Exhibit A: Secrets of Forensic Science",
-    "mediatype": "show",
-    "imdb_id": "tt0182575",
-    "release_year": 1997
-  },
-  {
-    "id": 248172,
+    "id": 213562,
     "rank": 19,
     "adult": 0,
-    "title": "Baywatch",
+    "title": "Crystal Lake",
     "mediatype": "show",
-    "imdb_id": "tt27515995",
-    "release_year": 2027
+    "imdb_id": "tt23148340",
+    "release_year": 2026
   },
   {
     "id": 44006,
