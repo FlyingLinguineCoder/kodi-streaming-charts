@@ -36,22 +36,22 @@
     "release_year": 2025
   },
   {
-    "id": 95480,
+    "id": 84773,
     "rank": 5,
+    "adult": 0,
+    "title": "The Lord of the Rings: The Rings of Power",
+    "mediatype": "show",
+    "imdb_id": "tt7631058",
+    "release_year": 2022
+  },
+  {
+    "id": 95480,
+    "rank": 6,
     "adult": 0,
     "title": "Slow Horses",
     "mediatype": "show",
     "imdb_id": "tt5875444",
     "release_year": 2022
-  },
-  {
-    "id": 248830,
-    "rank": 6,
-    "adult": 0,
-    "title": "Stick",
-    "mediatype": "show",
-    "imdb_id": "tt31710249",
-    "release_year": 2025
   },
   {
     "id": 214259,
@@ -63,26 +63,17 @@
     "release_year": 2024
   },
   {
-    "id": 84773,
+    "id": 248830,
     "rank": 8,
     "adult": 0,
-    "title": "The Lord of the Rings: The Rings of Power",
+    "title": "Stick",
     "mediatype": "show",
-    "imdb_id": "tt7631058",
-    "release_year": 2022
-  },
-  {
-    "id": 261317,
-    "rank": 9,
-    "adult": 0,
-    "title": "Mistletoe Murders",
-    "mediatype": "show",
-    "imdb_id": "tt32378211",
-    "release_year": 2024
+    "imdb_id": "tt31710249",
+    "release_year": 2025
   },
   {
     "id": 1667,
-    "rank": 10,
+    "rank": 9,
     "adult": 0,
     "title": "Saturday Night Live",
     "mediatype": "show",
@@ -90,13 +81,22 @@
     "release_year": 1975
   },
   {
-    "id": 108978,
+    "id": 261317,
+    "rank": 10,
+    "adult": 0,
+    "title": "Mistletoe Murders",
+    "mediatype": "show",
+    "imdb_id": "tt32378211",
+    "release_year": 2024
+  },
+  {
+    "id": 815,
     "rank": 11,
     "adult": 0,
-    "title": "Reacher",
+    "title": "Peep Show",
     "mediatype": "show",
-    "imdb_id": "tt9288030",
-    "release_year": 2022
+    "imdb_id": "tt0387764",
+    "release_year": 2003
   },
   {
     "id": 85077,
@@ -108,13 +108,13 @@
     "release_year": 2019
   },
   {
-    "id": 815,
+    "id": 108978,
     "rank": 13,
     "adult": 0,
-    "title": "Peep Show",
+    "title": "Reacher",
     "mediatype": "show",
-    "imdb_id": "tt0387764",
-    "release_year": 2003
+    "imdb_id": "tt9288030",
+    "release_year": 2022
   },
   {
     "id": 250670,
@@ -144,39 +144,39 @@
     "release_year": 2026
   },
   {
-    "id": 1622,
-    "rank": 17,
-    "adult": 0,
-    "title": "Supernatural",
-    "mediatype": "show",
-    "imdb_id": "tt0460681",
-    "release_year": 2005
-  },
-  {
-    "id": 3452,
-    "rank": 18,
-    "adult": 0,
-    "title": "Frasier",
-    "mediatype": "show",
-    "imdb_id": "tt0106004",
-    "release_year": 1993
-  },
-  {
-    "id": 314360,
-    "rank": 19,
-    "adult": 0,
-    "title": "YAGA",
-    "mediatype": "show",
-    "imdb_id": "tt39980704",
-    "release_year": 2026
-  },
-  {
     "id": 288673,
-    "rank": 20,
+    "rank": 17,
     "adult": 0,
     "title": "Carrie",
     "mediatype": "show",
     "imdb_id": "tt11540908",
     "release_year": 2026
+  },
+  {
+    "id": 87017,
+    "rank": 18,
+    "adult": 0,
+    "title": "P-Valley",
+    "mediatype": "show",
+    "imdb_id": "tt9340526",
+    "release_year": 2020
+  },
+  {
+    "id": 89941,
+    "rank": 19,
+    "adult": 0,
+    "title": "Dwight in Shining Armor",
+    "mediatype": "show",
+    "imdb_id": "tt8690580",
+    "release_year": 2019
+  },
+  {
+    "id": 157061,
+    "rank": 20,
+    "adult": 0,
+    "title": "The Devil's Hour",
+    "mediatype": "show",
+    "imdb_id": "tt14379784",
+    "release_year": 2022
   }
 ]
