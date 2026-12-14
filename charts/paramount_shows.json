@@ -54,8 +54,26 @@
     "release_year": 2026
   },
   {
-    "id": 6357,
+    "id": 113962,
     "rank": 7,
+    "adult": 0,
+    "title": "Lioness",
+    "mediatype": "show",
+    "imdb_id": "tt13111078",
+    "release_year": 2023
+  },
+  {
+    "id": 211288,
+    "rank": 8,
+    "adult": 0,
+    "title": "Tracker",
+    "mediatype": "show",
+    "imdb_id": "tt13875494",
+    "release_year": 2024
+  },
+  {
+    "id": 6357,
+    "rank": 9,
     "adult": 0,
     "title": "The Twilight Zone",
     "mediatype": "show",
@@ -64,7 +82,7 @@
   },
   {
     "id": 226285,
-    "rank": 8,
+    "rank": 10,
     "adult": 0,
     "title": "Elsbeth",
     "mediatype": "show",
@@ -72,31 +90,13 @@
     "release_year": 2024
   },
   {
-    "id": 2190,
-    "rank": 9,
-    "adult": 0,
-    "title": "South Park",
-    "mediatype": "show",
-    "imdb_id": "tt0121955",
-    "release_year": 1997
-  },
-  {
     "id": 253391,
-    "rank": 10,
+    "rank": 11,
     "adult": 0,
     "title": "Sheriff Country",
     "mediatype": "show",
     "imdb_id": "tt32268630",
     "release_year": 2025
-  },
-  {
-    "id": 14658,
-    "rank": 11,
-    "adult": 0,
-    "title": "Survivor",
-    "mediatype": "show",
-    "imdb_id": "tt0239195",
-    "release_year": 2000
   },
   {
     "id": 284736,
@@ -108,44 +108,17 @@
     "release_year": 2025
   },
   {
-    "id": 113962,
+    "id": 243875,
     "rank": 13,
     "adult": 0,
-    "title": "Lioness",
+    "title": "Georgie & Mandy's First Marriage",
     "mediatype": "show",
-    "imdb_id": "tt13111078",
-    "release_year": 2023
-  },
-  {
-    "id": 1920,
-    "rank": 14,
-    "adult": 0,
-    "title": "Twin Peaks",
-    "mediatype": "show",
-    "imdb_id": "tt0098936",
-    "release_year": 1990
-  },
-  {
-    "id": 58957,
-    "rank": 15,
-    "adult": 0,
-    "title": "Nathan for You",
-    "mediatype": "show",
-    "imdb_id": "tt2297757",
-    "release_year": 2013
-  },
-  {
-    "id": 211288,
-    "rank": 16,
-    "adult": 0,
-    "title": "Tracker",
-    "mediatype": "show",
-    "imdb_id": "tt13875494",
+    "imdb_id": "tt31589662",
     "release_year": 2024
   },
   {
     "id": 202297,
-    "rank": 17,
+    "rank": 14,
     "adult": 0,
     "title": "Fire Country",
     "mediatype": "show",
@@ -153,17 +126,17 @@
     "release_year": 2022
   },
   {
-    "id": 4614,
-    "rank": 18,
+    "id": 30957,
+    "rank": 15,
     "adult": 0,
-    "title": "NCIS",
+    "title": "The Amazing Race",
     "mediatype": "show",
-    "imdb_id": "tt0364845",
-    "release_year": 2003
+    "imdb_id": "tt0285335",
+    "release_year": 2001
   },
   {
     "id": 141,
-    "rank": 19,
+    "rank": 16,
     "adult": 0,
     "title": "Cheers",
     "mediatype": "show",
@@ -171,12 +144,39 @@
     "release_year": 1982
   },
   {
-    "id": 243875,
+    "id": 2190,
+    "rank": 17,
+    "adult": 0,
+    "title": "South Park",
+    "mediatype": "show",
+    "imdb_id": "tt0121955",
+    "release_year": 1997
+  },
+  {
+    "id": 1405,
+    "rank": 18,
+    "adult": 0,
+    "title": "Dexter",
+    "mediatype": "show",
+    "imdb_id": "tt0773262",
+    "release_year": 2006
+  },
+  {
+    "id": 4614,
+    "rank": 19,
+    "adult": 0,
+    "title": "NCIS",
+    "mediatype": "show",
+    "imdb_id": "tt0364845",
+    "release_year": 2003
+  },
+  {
+    "id": 1972,
     "rank": 20,
     "adult": 0,
-    "title": "Georgie & Mandy's First Marriage",
+    "title": "Battlestar Galactica",
     "mediatype": "show",
-    "imdb_id": "tt31589662",
-    "release_year": 2024
+    "imdb_id": "tt0407362",
+    "release_year": 2004
   }
 ]

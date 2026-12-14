@@ -1,21 +1,21 @@
 [
   {
-    "id": 72748,
-    "rank": 1,
-    "adult": 0,
-    "title": "Strike",
-    "mediatype": "show",
-    "imdb_id": "tt4276618",
-    "release_year": 2017
-  },
-  {
     "id": 81723,
-    "rank": 2,
+    "rank": 1,
     "adult": 0,
     "title": "The Gilded Age",
     "mediatype": "show",
     "imdb_id": "tt4406178",
     "release_year": 2022
+  },
+  {
+    "id": 72748,
+    "rank": 2,
+    "adult": 0,
+    "title": "Strike",
+    "mediatype": "show",
+    "imdb_id": "tt4276618",
+    "release_year": 2017
   },
   {
     "id": 125935,
@@ -27,8 +27,17 @@
     "release_year": 2021
   },
   {
-    "id": 218344,
+    "id": 250307,
     "rank": 4,
+    "adult": 0,
+    "title": "The Pitt",
+    "mediatype": "show",
+    "imdb_id": "tt31938062",
+    "release_year": 2025
+  },
+  {
+    "id": 218344,
+    "rank": 5,
     "adult": 0,
     "title": "Blue Lights",
     "mediatype": "show",
@@ -36,8 +45,26 @@
     "release_year": 2023
   },
   {
+    "id": 298852,
+    "rank": 6,
+    "adult": 0,
+    "title": "WAR",
+    "mediatype": "show",
+    "imdb_id": "tt37972251",
+    "release_year": 2026
+  },
+  {
+    "id": 243875,
+    "rank": 7,
+    "adult": 0,
+    "title": "Georgie & Mandy's First Marriage",
+    "mediatype": "show",
+    "imdb_id": "tt31589662",
+    "release_year": 2024
+  },
+  {
     "id": 1104,
-    "rank": 5,
+    "rank": 8,
     "adult": 0,
     "title": "Mad Men",
     "mediatype": "show",
@@ -46,39 +73,12 @@
   },
   {
     "id": 2190,
-    "rank": 6,
+    "rank": 9,
     "adult": 0,
     "title": "South Park",
     "mediatype": "show",
     "imdb_id": "tt0121955",
     "release_year": 1997
-  },
-  {
-    "id": 298852,
-    "rank": 7,
-    "adult": 0,
-    "title": "WAR",
-    "mediatype": "show",
-    "imdb_id": "tt37972251",
-    "release_year": 2026
-  },
-  {
-    "id": 250307,
-    "rank": 8,
-    "adult": 0,
-    "title": "The Pitt",
-    "mediatype": "show",
-    "imdb_id": "tt31938062",
-    "release_year": 2025
-  },
-  {
-    "id": 58957,
-    "rank": 9,
-    "adult": 0,
-    "title": "Nathan for You",
-    "mediatype": "show",
-    "imdb_id": "tt2297757",
-    "release_year": 2013
   },
   {
     "id": 95350,
@@ -90,26 +90,17 @@
     "release_year": 2026
   },
   {
-    "id": 243875,
+    "id": 58957,
     "rank": 11,
     "adult": 0,
-    "title": "Georgie & Mandy's First Marriage",
+    "title": "Nathan for You",
     "mediatype": "show",
-    "imdb_id": "tt31589662",
-    "release_year": 2024
-  },
-  {
-    "id": 273801,
-    "rank": 12,
-    "adult": 0,
-    "title": "It's Florida, Man.",
-    "mediatype": "show",
-    "imdb_id": "tt33745056",
-    "release_year": 2024
+    "imdb_id": "tt2297757",
+    "release_year": 2013
   },
   {
     "id": 1399,
-    "rank": 13,
+    "rank": 12,
     "adult": 0,
     "title": "Game of Thrones",
     "mediatype": "show",
@@ -118,7 +109,7 @@
   },
   {
     "id": 1668,
-    "rank": 14,
+    "rank": 13,
     "adult": 0,
     "title": "Friends",
     "mediatype": "show",
@@ -126,26 +117,17 @@
     "release_year": 1994
   },
   {
-    "id": 61662,
-    "rank": 15,
+    "id": 1418,
+    "rank": 14,
     "adult": 0,
-    "title": "Schitt's Creek",
+    "title": "The Big Bang Theory",
     "mediatype": "show",
-    "imdb_id": "tt3526078",
-    "release_year": 2015
-  },
-  {
-    "id": 8624,
-    "rank": 16,
-    "adult": 0,
-    "title": "Eastbound & Down",
-    "mediatype": "show",
-    "imdb_id": "tt0866442",
-    "release_year": 2009
+    "imdb_id": "tt0898266",
+    "release_year": 2007
   },
   {
     "id": 301507,
-    "rank": 17,
+    "rank": 15,
     "adult": 0,
     "title": "Heated Rivalry",
     "mediatype": "show",
@@ -153,17 +135,17 @@
     "release_year": 2025
   },
   {
-    "id": 1438,
-    "rank": 18,
+    "id": 273801,
+    "rank": 16,
     "adult": 0,
-    "title": "The Wire",
+    "title": "It's Florida, Man.",
     "mediatype": "show",
-    "imdb_id": "tt0306414",
-    "release_year": 2002
+    "imdb_id": "tt33745056",
+    "release_year": 2024
   },
   {
     "id": 85552,
-    "rank": 19,
+    "rank": 17,
     "adult": 0,
     "title": "Euphoria",
     "mediatype": "show",
@@ -171,12 +153,30 @@
     "release_year": 2019
   },
   {
+    "id": 1398,
+    "rank": 18,
+    "adult": 0,
+    "title": "The Sopranos",
+    "mediatype": "show",
+    "imdb_id": "tt0141842",
+    "release_year": 1999
+  },
+  {
     "id": 204284,
-    "rank": 20,
+    "rank": 19,
     "adult": 0,
     "title": "The Rehearsal",
     "mediatype": "show",
     "imdb_id": "tt10802170",
     "release_year": 2022
+  },
+  {
+    "id": 1438,
+    "rank": 20,
+    "adult": 0,
+    "title": "The Wire",
+    "mediatype": "show",
+    "imdb_id": "tt0306414",
+    "release_year": 2002
   }
 ]

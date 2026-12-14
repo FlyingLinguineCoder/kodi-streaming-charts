@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-14T05:09:18.202319+00:00",
+  "generated_at_utc": "2026-12-14T16:58:04.109215+00:00",
   "purpose": "Diagnostic only; no Kodi widget generated",
   "window": {
     "start": "2026-12-14",
@@ -1064,7 +1064,7 @@
   ],
   "movie_review": {
     "audit_status": "available",
-    "audit_generated_at_utc": "2026-12-13T16:26:35.750197+00:00",
+    "audit_generated_at_utc": "2026-12-14T05:09:36.950720+00:00",
     "candidates": []
   }
 }
