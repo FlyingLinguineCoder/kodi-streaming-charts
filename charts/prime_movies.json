@@ -27,26 +27,8 @@
     "release_year": 1946
   },
   {
-    "id": 13187,
-    "rank": 4,
-    "adult": 0,
-    "title": "A Charlie Brown Christmas",
-    "mediatype": "movie",
-    "imdb_id": "tt0059026",
-    "release_year": 1965
-  },
-  {
-    "id": 1137888,
-    "rank": 5,
-    "adult": 0,
-    "title": "The Man with the Bag",
-    "mediatype": "movie",
-    "imdb_id": "tt16995302",
-    "release_year": 2026
-  },
-  {
     "id": 13368,
-    "rank": 6,
+    "rank": 4,
     "adult": 0,
     "title": "White Christmas",
     "mediatype": "movie",
@@ -55,7 +37,7 @@
   },
   {
     "id": 687163,
-    "rank": 7,
+    "rank": 5,
     "adult": 0,
     "title": "Project Hail Mary",
     "mediatype": "movie",
@@ -63,8 +45,17 @@
     "release_year": 2026
   },
   {
+    "id": 1137888,
+    "rank": 6,
+    "adult": 0,
+    "title": "The Man with the Bag",
+    "mediatype": "movie",
+    "imdb_id": "tt16995302",
+    "release_year": 2026
+  },
+  {
     "id": 9647,
-    "rank": 8,
+    "rank": 7,
     "adult": 0,
     "title": "Scrooged",
     "mediatype": "movie",
@@ -73,12 +64,21 @@
   },
   {
     "id": 9043,
-    "rank": 9,
+    "rank": 8,
     "adult": 0,
     "title": "The Family Stone",
     "mediatype": "movie",
     "imdb_id": "tt0356680",
     "release_year": 2005
+  },
+  {
+    "id": 1212523,
+    "rank": 9,
+    "adult": 0,
+    "title": "Betray",
+    "mediatype": "movie",
+    "imdb_id": "tt27553457",
+    "release_year": 2023
   },
   {
     "id": 9279,
@@ -144,26 +144,8 @@
     "release_year": 1947
   },
   {
-    "id": 1212523,
-    "rank": 17,
-    "adult": 0,
-    "title": "Betray",
-    "mediatype": "movie",
-    "imdb_id": "tt27553457",
-    "release_year": 2023
-  },
-  {
-    "id": 6072,
-    "rank": 18,
-    "adult": 0,
-    "title": "One Eight Seven",
-    "mediatype": "movie",
-    "imdb_id": "tt0118531",
-    "release_year": 1997
-  },
-  {
     "id": 1301421,
-    "rank": 19,
+    "rank": 17,
     "adult": 0,
     "title": "The Sheep Detectives",
     "mediatype": "movie",
@@ -172,11 +154,29 @@
   },
   {
     "id": 16938,
-    "rank": 20,
+    "rank": 18,
     "adult": 0,
     "title": "Black Christmas",
     "mediatype": "movie",
     "imdb_id": "tt0071222",
     "release_year": 1974
+  },
+  {
+    "id": 1010755,
+    "rank": 19,
+    "adult": 0,
+    "title": "The Strangers: Chapter 3",
+    "mediatype": "movie",
+    "imdb_id": "tt28682323",
+    "release_year": 2026
+  },
+  {
+    "id": 16716,
+    "rank": 20,
+    "adult": 0,
+    "title": "A Christmas Carol",
+    "mediatype": "movie",
+    "imdb_id": "tt0216621",
+    "release_year": 1999
   }
 ]
