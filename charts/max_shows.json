@@ -36,35 +36,8 @@
     "release_year": 1997
   },
   {
-    "id": 243875,
-    "rank": 5,
-    "adult": 0,
-    "title": "Georgie & Mandy's First Marriage",
-    "mediatype": "show",
-    "imdb_id": "tt31589662",
-    "release_year": 2024
-  },
-  {
-    "id": 250307,
-    "rank": 6,
-    "adult": 0,
-    "title": "The Pitt",
-    "mediatype": "show",
-    "imdb_id": "tt31938062",
-    "release_year": 2025
-  },
-  {
-    "id": 95350,
-    "rank": 7,
-    "adult": 0,
-    "title": "Lanterns",
-    "mediatype": "show",
-    "imdb_id": "tt26545992",
-    "release_year": 2026
-  },
-  {
     "id": 1668,
-    "rank": 8,
+    "rank": 5,
     "adult": 0,
     "title": "Friends",
     "mediatype": "show",
@@ -72,17 +45,8 @@
     "release_year": 1994
   },
   {
-    "id": 298852,
-    "rank": 9,
-    "adult": 0,
-    "title": "WAR",
-    "mediatype": "show",
-    "imdb_id": "tt37972251",
-    "release_year": 2026
-  },
-  {
     "id": 341164,
-    "rank": 10,
+    "rank": 6,
     "adult": 0,
     "title": "OOBAH: Scams for a Better Tomorrow",
     "mediatype": "show",
@@ -90,13 +54,49 @@
     "release_year": 2026
   },
   {
-    "id": 218344,
+    "id": 1399,
+    "rank": 7,
+    "adult": 0,
+    "title": "Game of Thrones",
+    "mediatype": "show",
+    "imdb_id": "tt0944947",
+    "release_year": 2011
+  },
+  {
+    "id": 298852,
+    "rank": 8,
+    "adult": 0,
+    "title": "WAR",
+    "mediatype": "show",
+    "imdb_id": "tt37972251",
+    "release_year": 2026
+  },
+  {
+    "id": 58957,
+    "rank": 9,
+    "adult": 0,
+    "title": "Nathan for You",
+    "mediatype": "show",
+    "imdb_id": "tt2297757",
+    "release_year": 2013
+  },
+  {
+    "id": 95350,
+    "rank": 10,
+    "adult": 0,
+    "title": "Lanterns",
+    "mediatype": "show",
+    "imdb_id": "tt26545992",
+    "release_year": 2026
+  },
+  {
+    "id": 243875,
     "rank": 11,
     "adult": 0,
-    "title": "Blue Lights",
+    "title": "Georgie & Mandy's First Marriage",
     "mediatype": "show",
-    "imdb_id": "tt14466018",
-    "release_year": 2023
+    "imdb_id": "tt31589662",
+    "release_year": 2024
   },
   {
     "id": 1104,
@@ -108,44 +108,17 @@
     "release_year": 2007
   },
   {
-    "id": 273801,
+    "id": 206828,
     "rank": 13,
     "adult": 0,
-    "title": "It's Florida, Man.",
+    "title": "DTF St. Louis",
     "mediatype": "show",
-    "imdb_id": "tt33745056",
-    "release_year": 2024
-  },
-  {
-    "id": 58957,
-    "rank": 14,
-    "adult": 0,
-    "title": "Nathan for You",
-    "mediatype": "show",
-    "imdb_id": "tt2297757",
-    "release_year": 2013
-  },
-  {
-    "id": 1399,
-    "rank": 15,
-    "adult": 0,
-    "title": "Game of Thrones",
-    "mediatype": "show",
-    "imdb_id": "tt0944947",
-    "release_year": 2011
-  },
-  {
-    "id": 1398,
-    "rank": 16,
-    "adult": 0,
-    "title": "The Sopranos",
-    "mediatype": "show",
-    "imdb_id": "tt0141842",
-    "release_year": 1999
+    "imdb_id": "tt34385331",
+    "release_year": 2026
   },
   {
     "id": 1438,
-    "rank": 17,
+    "rank": 14,
     "adult": 0,
     "title": "The Wire",
     "mediatype": "show",
@@ -154,7 +127,7 @@
   },
   {
     "id": 1418,
-    "rank": 18,
+    "rank": 15,
     "adult": 0,
     "title": "The Big Bang Theory",
     "mediatype": "show",
@@ -162,21 +135,48 @@
     "release_year": 2007
   },
   {
-    "id": 94997,
-    "rank": 19,
+    "id": 250307,
+    "rank": 16,
     "adult": 0,
-    "title": "House of the Dragon",
+    "title": "The Pitt",
     "mediatype": "show",
-    "imdb_id": "tt11198330",
-    "release_year": 2022
+    "imdb_id": "tt31938062",
+    "release_year": 2025
   },
   {
-    "id": 688,
+    "id": 87108,
+    "rank": 17,
+    "adult": 0,
+    "title": "Chernobyl",
+    "mediatype": "show",
+    "imdb_id": "tt7366338",
+    "release_year": 2019
+  },
+  {
+    "id": 46648,
+    "rank": 18,
+    "adult": 0,
+    "title": "True Detective",
+    "mediatype": "show",
+    "imdb_id": "tt2356777",
+    "release_year": 2014
+  },
+  {
+    "id": 285418,
+    "rank": 19,
+    "adult": 0,
+    "title": "Youth",
+    "mediatype": "show",
+    "imdb_id": "tt35949226",
+    "release_year": 2026
+  },
+  {
+    "id": 305016,
     "rank": 20,
     "adult": 0,
-    "title": "The West Wing",
+    "title": "Tournament of Champions: All-Star Christmas",
     "mediatype": "show",
-    "imdb_id": "tt0200276",
-    "release_year": 1999
+    "imdb_id": "tt38866811",
+    "release_year": 2025
   }
 ]
