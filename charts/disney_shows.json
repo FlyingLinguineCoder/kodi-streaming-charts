@@ -45,13 +45,13 @@
     "release_year": 2005
   },
   {
-    "id": 1416,
+    "id": 136315,
     "rank": 6,
     "adult": 0,
-    "title": "Grey's Anatomy",
+    "title": "The Bear",
     "mediatype": "show",
-    "imdb_id": "tt0413573",
-    "release_year": 2005
+    "imdb_id": "tt14452776",
+    "release_year": 2022
   },
   {
     "id": 208569,
@@ -63,17 +63,8 @@
     "release_year": 2023
   },
   {
-    "id": 136315,
-    "rank": 8,
-    "adult": 0,
-    "title": "The Bear",
-    "mediatype": "show",
-    "imdb_id": "tt14452776",
-    "release_year": 2022
-  },
-  {
     "id": 693,
-    "rank": 9,
+    "rank": 8,
     "adult": 0,
     "title": "Desperate Housewives",
     "mediatype": "show",
@@ -81,44 +72,8 @@
     "release_year": 2004
   },
   {
-    "id": 61617,
-    "rank": 10,
-    "adult": 0,
-    "title": "Over the Garden Wall",
-    "mediatype": "show",
-    "imdb_id": "tt3718778",
-    "release_year": 2014
-  },
-  {
-    "id": 75219,
-    "rank": 11,
-    "adult": 0,
-    "title": "9-1-1",
-    "mediatype": "show",
-    "imdb_id": "tt7235466",
-    "release_year": 2018
-  },
-  {
-    "id": 60572,
-    "rank": 12,
-    "adult": 0,
-    "title": "Pokémon",
-    "mediatype": "show",
-    "imdb_id": "tt0168366",
-    "release_year": 1997
-  },
-  {
-    "id": 2004,
-    "rank": 13,
-    "adult": 0,
-    "title": "Malcolm in the Middle",
-    "mediatype": "show",
-    "imdb_id": "tt0212671",
-    "release_year": 2000
-  },
-  {
     "id": 1678,
-    "rank": 14,
+    "rank": 9,
     "adult": 0,
     "title": "The Golden Girls",
     "mediatype": "show",
@@ -126,17 +81,71 @@
     "release_year": 1985
   },
   {
-    "id": 4556,
+    "id": 1416,
+    "rank": 10,
+    "adult": 0,
+    "title": "Grey's Anatomy",
+    "mediatype": "show",
+    "imdb_id": "tt0413573",
+    "release_year": 2005
+  },
+  {
+    "id": 60572,
+    "rank": 11,
+    "adult": 0,
+    "title": "Pokémon",
+    "mediatype": "show",
+    "imdb_id": "tt0168366",
+    "release_year": 1997
+  },
+  {
+    "id": 198178,
+    "rank": 12,
+    "adult": 0,
+    "title": "Wonder Man",
+    "mediatype": "show",
+    "imdb_id": "tt21066182",
+    "release_year": 2026
+  },
+  {
+    "id": 75219,
+    "rank": 13,
+    "adult": 0,
+    "title": "9-1-1",
+    "mediatype": "show",
+    "imdb_id": "tt7235466",
+    "release_year": 2018
+  },
+  {
+    "id": 61617,
+    "rank": 14,
+    "adult": 0,
+    "title": "Over the Garden Wall",
+    "mediatype": "show",
+    "imdb_id": "tt3718778",
+    "release_year": 2014
+  },
+  {
+    "id": 82728,
     "rank": 15,
     "adult": 0,
-    "title": "Scrubs",
+    "title": "Bluey",
     "mediatype": "show",
-    "imdb_id": "tt0285403",
-    "release_year": 2001
+    "imdb_id": "tt7678620",
+    "release_year": 2018
+  },
+  {
+    "id": 2004,
+    "rank": 16,
+    "adult": 0,
+    "title": "Malcolm in the Middle",
+    "mediatype": "show",
+    "imdb_id": "tt0212671",
+    "release_year": 2000
   },
   {
     "id": 83867,
-    "rank": 16,
+    "rank": 17,
     "adult": 0,
     "title": "Andor",
     "mediatype": "show",
@@ -144,26 +153,8 @@
     "release_year": 2022
   },
   {
-    "id": 138501,
-    "rank": 17,
-    "adult": 0,
-    "title": "Agatha All Along",
-    "mediatype": "show",
-    "imdb_id": "tt15571732",
-    "release_year": 2024
-  },
-  {
-    "id": 138503,
-    "rank": 18,
-    "adult": 0,
-    "title": "Your Friendly Neighborhood Spider-Man",
-    "mediatype": "show",
-    "imdb_id": "tt16027074",
-    "release_year": 2025
-  },
-  {
     "id": 138502,
-    "rank": 19,
+    "rank": 18,
     "adult": 0,
     "title": "X-Men '97",
     "mediatype": "show",
@@ -171,12 +162,21 @@
     "release_year": 2024
   },
   {
-    "id": 198178,
+    "id": 4556,
+    "rank": 19,
+    "adult": 0,
+    "title": "Scrubs",
+    "mediatype": "show",
+    "imdb_id": "tt0285403",
+    "release_year": 2001
+  },
+  {
+    "id": 138501,
     "rank": 20,
     "adult": 0,
-    "title": "Wonder Man",
+    "title": "Agatha All Along",
     "mediatype": "show",
-    "imdb_id": "tt21066182",
-    "release_year": 2026
+    "imdb_id": "tt15571732",
+    "release_year": 2024
   }
 ]

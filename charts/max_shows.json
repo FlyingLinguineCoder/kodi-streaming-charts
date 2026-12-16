@@ -1,7 +1,16 @@
 [
   {
-    "id": 81723,
+    "id": 224377,
     "rank": 1,
+    "adult": 0,
+    "title": "Harry Potter",
+    "mediatype": "show",
+    "imdb_id": "tt13918446",
+    "release_year": 2026
+  },
+  {
+    "id": 81723,
+    "rank": 2,
     "adult": 0,
     "title": "The Gilded Age",
     "mediatype": "show",
@@ -10,7 +19,7 @@
   },
   {
     "id": 72748,
-    "rank": 2,
+    "rank": 3,
     "adult": 0,
     "title": "Strike",
     "mediatype": "show",
@@ -19,7 +28,7 @@
   },
   {
     "id": 125935,
-    "rank": 3,
+    "rank": 4,
     "adult": 0,
     "title": "Abbott Elementary",
     "mediatype": "show",
@@ -27,40 +36,31 @@
     "release_year": 2021
   },
   {
-    "id": 298852,
-    "rank": 4,
+    "id": 77631,
+    "rank": 5,
     "adult": 0,
-    "title": "WAR",
+    "title": "The Great Pottery Throw Down",
     "mediatype": "show",
-    "imdb_id": "tt37972251",
-    "release_year": 2026
+    "imdb_id": "tt6417190",
+    "release_year": 2015
+  },
+  {
+    "id": 243875,
+    "rank": 6,
+    "adult": 0,
+    "title": "Georgie & Mandy's First Marriage",
+    "mediatype": "show",
+    "imdb_id": "tt31589662",
+    "release_year": 2024
   },
   {
     "id": 1668,
-    "rank": 5,
+    "rank": 7,
     "adult": 0,
     "title": "Friends",
     "mediatype": "show",
     "imdb_id": "tt0108778",
     "release_year": 1994
-  },
-  {
-    "id": 2190,
-    "rank": 6,
-    "adult": 0,
-    "title": "South Park",
-    "mediatype": "show",
-    "imdb_id": "tt0121955",
-    "release_year": 1997
-  },
-  {
-    "id": 1399,
-    "rank": 7,
-    "adult": 0,
-    "title": "Game of Thrones",
-    "mediatype": "show",
-    "imdb_id": "tt0944947",
-    "release_year": 2011
   },
   {
     "id": 1104,
@@ -72,44 +72,26 @@
     "release_year": 2007
   },
   {
-    "id": 341164,
+    "id": 298852,
     "rank": 9,
     "adult": 0,
-    "title": "OOBAH: Scams for a Better Tomorrow",
+    "title": "WAR",
     "mediatype": "show",
-    "imdb_id": "tt50688819",
+    "imdb_id": "tt37972251",
     "release_year": 2026
   },
   {
-    "id": 95350,
+    "id": 2190,
     "rank": 10,
     "adult": 0,
-    "title": "Lanterns",
+    "title": "South Park",
     "mediatype": "show",
-    "imdb_id": "tt26545992",
-    "release_year": 2026
-  },
-  {
-    "id": 58957,
-    "rank": 11,
-    "adult": 0,
-    "title": "Nathan for You",
-    "mediatype": "show",
-    "imdb_id": "tt2297757",
-    "release_year": 2013
-  },
-  {
-    "id": 206828,
-    "rank": 12,
-    "adult": 0,
-    "title": "DTF St. Louis",
-    "mediatype": "show",
-    "imdb_id": "tt34385331",
-    "release_year": 2026
+    "imdb_id": "tt0121955",
+    "release_year": 1997
   },
   {
     "id": 250307,
-    "rank": 13,
+    "rank": 11,
     "adult": 0,
     "title": "The Pitt",
     "mediatype": "show",
@@ -117,35 +99,8 @@
     "release_year": 2025
   },
   {
-    "id": 1418,
-    "rank": 14,
-    "adult": 0,
-    "title": "The Big Bang Theory",
-    "mediatype": "show",
-    "imdb_id": "tt0898266",
-    "release_year": 2007
-  },
-  {
-    "id": 305016,
-    "rank": 15,
-    "adult": 0,
-    "title": "Tournament of Champions: All-Star Christmas",
-    "mediatype": "show",
-    "imdb_id": "tt38866811",
-    "release_year": 2025
-  },
-  {
-    "id": 243875,
-    "rank": 16,
-    "adult": 0,
-    "title": "Georgie & Mandy's First Marriage",
-    "mediatype": "show",
-    "imdb_id": "tt31589662",
-    "release_year": 2024
-  },
-  {
     "id": 285418,
-    "rank": 17,
+    "rank": 12,
     "adult": 0,
     "title": "Youth",
     "mediatype": "show",
@@ -153,30 +108,75 @@
     "release_year": 2026
   },
   {
-    "id": 87108,
+    "id": 246,
+    "rank": 13,
+    "adult": 0,
+    "title": "Avatar: The Last Airbender",
+    "mediatype": "show",
+    "imdb_id": "tt0417299",
+    "release_year": 2005
+  },
+  {
+    "id": 95350,
+    "rank": 14,
+    "adult": 0,
+    "title": "Lanterns",
+    "mediatype": "show",
+    "imdb_id": "tt26545992",
+    "release_year": 2026
+  },
+  {
+    "id": 46648,
+    "rank": 15,
+    "adult": 0,
+    "title": "True Detective",
+    "mediatype": "show",
+    "imdb_id": "tt2356777",
+    "release_year": 2014
+  },
+  {
+    "id": 1426,
+    "rank": 16,
+    "adult": 0,
+    "title": "Luther",
+    "mediatype": "show",
+    "imdb_id": "tt1474684",
+    "release_year": 2010
+  },
+  {
+    "id": 342304,
+    "rank": 17,
+    "adult": 0,
+    "title": "90 Day: Florida",
+    "mediatype": "show",
+    "imdb_id": "tt50931130",
+    "release_year": 2026
+  },
+  {
+    "id": 82782,
     "rank": 18,
     "adult": 0,
-    "title": "Chernobyl",
+    "title": "The Righteous Gemstones",
     "mediatype": "show",
-    "imdb_id": "tt7366338",
+    "imdb_id": "tt8634332",
     "release_year": 2019
   },
   {
-    "id": 61662,
-    "rank": 19,
-    "adult": 0,
-    "title": "Schitt's Creek",
-    "mediatype": "show",
-    "imdb_id": "tt3526078",
-    "release_year": 2015
-  },
-  {
     "id": 1398,
-    "rank": 20,
+    "rank": 19,
     "adult": 0,
     "title": "The Sopranos",
     "mediatype": "show",
     "imdb_id": "tt0141842",
     "release_year": 1999
+  },
+  {
+    "id": 61662,
+    "rank": 20,
+    "adult": 0,
+    "title": "Schitt's Creek",
+    "mediatype": "show",
+    "imdb_id": "tt3526078",
+    "release_year": 2015
   }
 ]

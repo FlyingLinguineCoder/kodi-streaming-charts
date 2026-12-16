@@ -1,25 +1,7 @@
 [
   {
-    "id": 117488,
-    "rank": 1,
-    "adult": 0,
-    "title": "Yellowjackets",
-    "mediatype": "show",
-    "imdb_id": "tt11041332",
-    "release_year": 2021
-  },
-  {
-    "id": 259909,
-    "rank": 2,
-    "adult": 0,
-    "title": "Dexter: Resurrection",
-    "mediatype": "show",
-    "imdb_id": "tt33043892",
-    "release_year": 2025
-  },
-  {
     "id": 247718,
-    "rank": 3,
+    "rank": 1,
     "adult": 0,
     "title": "MobLand",
     "mediatype": "show",
@@ -27,26 +9,35 @@
     "release_year": 2025
   },
   {
-    "id": 126027,
-    "rank": 4,
+    "id": 117488,
+    "rank": 2,
     "adult": 0,
-    "title": "Ghosts",
+    "title": "Yellowjackets",
     "mediatype": "show",
-    "imdb_id": "tt11379026",
+    "imdb_id": "tt11041332",
     "release_year": 2021
   },
   {
-    "id": 303630,
-    "rank": 5,
+    "id": 80748,
+    "rank": 3,
     "adult": 0,
-    "title": "Cupertino",
+    "title": "FBI",
     "mediatype": "show",
-    "imdb_id": "tt33270224",
-    "release_year": 2026
+    "imdb_id": "tt7491982",
+    "release_year": 2018
+  },
+  {
+    "id": 259909,
+    "rank": 4,
+    "adult": 0,
+    "title": "Dexter: Resurrection",
+    "mediatype": "show",
+    "imdb_id": "tt33043892",
+    "release_year": 2025
   },
   {
     "id": 153312,
-    "rank": 6,
+    "rank": 5,
     "adult": 0,
     "title": "Tulsa King",
     "mediatype": "show",
@@ -54,13 +45,22 @@
     "release_year": 2022
   },
   {
-    "id": 80748,
+    "id": 303630,
+    "rank": 6,
+    "adult": 0,
+    "title": "Cupertino",
+    "mediatype": "show",
+    "imdb_id": "tt33270224",
+    "release_year": 2026
+  },
+  {
+    "id": 126027,
     "rank": 7,
     "adult": 0,
-    "title": "FBI",
+    "title": "Ghosts",
     "mediatype": "show",
-    "imdb_id": "tt7491982",
-    "release_year": 2018
+    "imdb_id": "tt11379026",
+    "release_year": 2021
   },
   {
     "id": 289560,
@@ -72,13 +72,13 @@
     "release_year": 2026
   },
   {
-    "id": 226285,
+    "id": 62476,
     "rank": 9,
     "adult": 0,
-    "title": "Elsbeth",
+    "title": "The Bureau",
     "mediatype": "show",
-    "imdb_id": "tt26591110",
-    "release_year": 2024
+    "imdb_id": "tt4063800",
+    "release_year": 2015
   },
   {
     "id": 113962,
@@ -90,26 +90,8 @@
     "release_year": 2023
   },
   {
-    "id": 62476,
-    "rank": 11,
-    "adult": 0,
-    "title": "The Bureau",
-    "mediatype": "show",
-    "imdb_id": "tt4063800",
-    "release_year": 2015
-  },
-  {
-    "id": 290856,
-    "rank": 12,
-    "adult": 0,
-    "title": "Marshals",
-    "mediatype": "show",
-    "imdb_id": "tt36849871",
-    "release_year": 2026
-  },
-  {
     "id": 1405,
-    "rank": 13,
+    "rank": 11,
     "adult": 0,
     "title": "Dexter",
     "mediatype": "show",
@@ -117,17 +99,62 @@
     "release_year": 2006
   },
   {
-    "id": 253391,
+    "id": 211288,
+    "rank": 12,
+    "adult": 0,
+    "title": "Tracker",
+    "mediatype": "show",
+    "imdb_id": "tt13875494",
+    "release_year": 2024
+  },
+  {
+    "id": 226285,
+    "rank": 13,
+    "adult": 0,
+    "title": "Elsbeth",
+    "mediatype": "show",
+    "imdb_id": "tt26591110",
+    "release_year": 2024
+  },
+  {
+    "id": 243875,
     "rank": 14,
     "adult": 0,
-    "title": "Sheriff Country",
+    "title": "Georgie & Mandy's First Marriage",
     "mediatype": "show",
-    "imdb_id": "tt32268630",
-    "release_year": 2025
+    "imdb_id": "tt31589662",
+    "release_year": 2024
+  },
+  {
+    "id": 14658,
+    "rank": 15,
+    "adult": 0,
+    "title": "Survivor",
+    "mediatype": "show",
+    "imdb_id": "tt0239195",
+    "release_year": 2000
+  },
+  {
+    "id": 1972,
+    "rank": 16,
+    "adult": 0,
+    "title": "Battlestar Galactica",
+    "mediatype": "show",
+    "imdb_id": "tt0407362",
+    "release_year": 2004
+  },
+  {
+    "id": 4057,
+    "rank": 17,
+    "adult": 0,
+    "title": "Criminal Minds",
+    "mediatype": "show",
+    "imdb_id": "tt0452046",
+    "release_year": 2005
   },
   {
     "id": 1920,
-    "rank": 15,
+    "rank": 18,
     "adult": 0,
     "title": "Twin Peaks",
     "mediatype": "show",
@@ -136,7 +163,7 @@
   },
   {
     "id": 4614,
-    "rank": 16,
+    "rank": 19,
     "adult": 0,
     "title": "NCIS",
     "mediatype": "show",
@@ -145,38 +172,11 @@
   },
   {
     "id": 2190,
-    "rank": 17,
+    "rank": 20,
     "adult": 0,
     "title": "South Park",
     "mediatype": "show",
     "imdb_id": "tt0121955",
     "release_year": 1997
-  },
-  {
-    "id": 243875,
-    "rank": 18,
-    "adult": 0,
-    "title": "Georgie & Mandy's First Marriage",
-    "mediatype": "show",
-    "imdb_id": "tt31589662",
-    "release_year": 2024
-  },
-  {
-    "id": 1972,
-    "rank": 19,
-    "adult": 0,
-    "title": "Battlestar Galactica",
-    "mediatype": "show",
-    "imdb_id": "tt0407362",
-    "release_year": 2004
-  },
-  {
-    "id": 58957,
-    "rank": 20,
-    "adult": 0,
-    "title": "Nathan for You",
-    "mediatype": "show",
-    "imdb_id": "tt2297757",
-    "release_year": 2013
   }
 ]
