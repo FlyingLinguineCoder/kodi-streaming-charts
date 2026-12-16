@@ -1,105 +1,37 @@
 {
-  "generated_at_utc": "2026-12-16T03:59:49.068972+00:00",
+  "generated_at_utc": "2026-12-16T15:57:25.312516+00:00",
   "purpose": "Diagnostic audit only; no verified Kodi widget",
   "source": "Powered by Galaxy Movies - https://www.galaxymovies.app",
   "metadata_source": "MDBList",
   "metadata_configured": true,
   "limitations": "MDBList watch_providers are not proof of past availability; announced dates may change; change-feed history begins when this workflow was installed. No complete historical subscription catalog is available, so no candidate is confirmed as a premiere.",
   "counts": {
-    "potential_premiere_unverified": 10,
-    "needs_metadata": 1
+    "potential_premiere_unverified": 11
   },
   "candidates": [
     {
-      "tmdb_id": 1831555,
+      "tmdb_id": 1417487,
       "media_type": "movie",
-      "title": "A Deadly Affair: The Pamela Smart Story",
+      "title": "Chor Nikal Ke Bhaga 2",
       "streaming_dates": {
-        "netflix": "2026-12-16"
+        "netflix": "2026-12-17"
       },
-      "earliest_streaming_date": "2026-12-16",
+      "earliest_streaming_date": "2026-12-17",
       "observed_previous_services": [],
       "earlier_announced_arrivals": {},
       "metadata": {
         "type": "movie",
-        "title": "A Deadly Affair: The Pamela Smart Story",
+        "title": "Chor Nikal Ke Bhaga 2",
         "year": 2026,
-        "released": "2026-12-16",
-        "released_digital": "2026-12-16",
-        "runtime": null
+        "released": "2026-12-17",
+        "released_digital": "2026-12-17",
+        "runtime": 90
       },
       "mdblist_watch_providers": [],
       "other_watch_providers": [],
       "status": "potential_premiere_unverified",
       "reasons": [
         "No transfer evidence found in incomplete sources; not verified"
-      ]
-    },
-    {
-      "tmdb_id": 1780021,
-      "media_type": "movie",
-      "title": "Another Disaster Holiday",
-      "streaming_dates": {
-        "netflix": "2026-12-16"
-      },
-      "earliest_streaming_date": "2026-12-16",
-      "observed_previous_services": [],
-      "earlier_announced_arrivals": {},
-      "metadata": {
-        "type": "movie",
-        "title": "Another Disaster Holiday",
-        "year": 2026,
-        "released": "2026-12-11",
-        "released_digital": "2026-12-11",
-        "runtime": 92
-      },
-      "mdblist_watch_providers": [],
-      "other_watch_providers": [],
-      "status": "potential_premiere_unverified",
-      "reasons": [
-        "No transfer evidence found in incomplete sources; not verified"
-      ]
-    },
-    {
-      "tmdb_id": 1559982,
-      "media_type": "movie",
-      "title": "Give Me Some Sugah",
-      "streaming_dates": {
-        "netflix": "2026-12-16"
-      },
-      "earliest_streaming_date": "2026-12-16",
-      "observed_previous_services": [],
-      "earlier_announced_arrivals": {},
-      "metadata": {
-        "type": "movie",
-        "title": "Give Me Some Sugah",
-        "year": 2026,
-        "released": "2026-12-16",
-        "released_digital": "2026-12-16",
-        "runtime": null
-      },
-      "mdblist_watch_providers": [],
-      "other_watch_providers": [],
-      "status": "potential_premiere_unverified",
-      "reasons": [
-        "No transfer evidence found in incomplete sources; not verified"
-      ]
-    },
-    {
-      "tmdb_id": 1677568,
-      "media_type": "movie",
-      "title": "The Cage",
-      "streaming_dates": {
-        "netflix": "2026-12-16"
-      },
-      "earliest_streaming_date": "2026-12-16",
-      "observed_previous_services": [],
-      "earlier_announced_arrivals": {},
-      "mdblist_watch_providers": [],
-      "other_watch_providers": [],
-      "status": "needs_metadata",
-      "reasons": [
-        "MDBList metadata unavailable"
       ]
     },
     {
@@ -253,6 +185,31 @@
       ]
     },
     {
+      "tmdb_id": 1313587,
+      "media_type": "movie",
+      "title": "Grotesqqque",
+      "streaming_dates": {
+        "netflix": "2026-12-24"
+      },
+      "earliest_streaming_date": "2026-12-24",
+      "observed_previous_services": [],
+      "earlier_announced_arrivals": {},
+      "metadata": {
+        "type": "movie",
+        "title": "GROTESQQQUE",
+        "year": 2026,
+        "released": "2026-11-06",
+        "released_digital": "2026-12-25",
+        "runtime": 104
+      },
+      "mdblist_watch_providers": [],
+      "other_watch_providers": [],
+      "status": "potential_premiere_unverified",
+      "reasons": [
+        "No transfer evidence found in incomplete sources; not verified"
+      ]
+    },
+    {
       "tmdb_id": 1579433,
       "media_type": "movie",
       "title": "Mission: Cross 2",
@@ -269,6 +226,56 @@
         "released": "2026-12-25",
         "released_digital": "2026-12-25",
         "runtime": 113
+      },
+      "mdblist_watch_providers": [],
+      "other_watch_providers": [],
+      "status": "potential_premiere_unverified",
+      "reasons": [
+        "No transfer evidence found in incomplete sources; not verified"
+      ]
+    },
+    {
+      "tmdb_id": 1656480,
+      "media_type": "movie",
+      "title": "Faceless",
+      "streaming_dates": {
+        "netflix": "2027-01-06"
+      },
+      "earliest_streaming_date": "2027-01-06",
+      "observed_previous_services": [],
+      "earlier_announced_arrivals": {},
+      "metadata": {
+        "type": "movie",
+        "title": "The Mask One: Faceless",
+        "year": 2026,
+        "released": "2026-03-18",
+        "released_digital": null,
+        "runtime": 90
+      },
+      "mdblist_watch_providers": [],
+      "other_watch_providers": [],
+      "status": "potential_premiere_unverified",
+      "reasons": [
+        "No transfer evidence found in incomplete sources; not verified"
+      ]
+    },
+    {
+      "tmdb_id": 1506509,
+      "media_type": "movie",
+      "title": "You Deserve Each Other",
+      "streaming_dates": {
+        "amazon-prime-video": "2027-01-06"
+      },
+      "earliest_streaming_date": "2027-01-06",
+      "observed_previous_services": [],
+      "earlier_announced_arrivals": {},
+      "metadata": {
+        "type": "movie",
+        "title": "You Deserve Each Other",
+        "year": 2027,
+        "released": "2027-01-06",
+        "released_digital": "2027-01-06",
+        "runtime": 101
       },
       "mdblist_watch_providers": [],
       "other_watch_providers": [],

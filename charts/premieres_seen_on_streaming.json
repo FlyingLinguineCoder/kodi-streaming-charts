@@ -184,6 +184,9 @@
   "10176": [
     "amazon-prime-video"
   ],
+  "1017616": [
+    "paramount-plus"
+  ],
   "1017751": [
     "hulu"
   ],
@@ -512,6 +515,9 @@
   ],
   "10413": [
     "amazon-prime-video"
+  ],
+  "1041513": [
+    "disney-plus"
   ],
   "104171": [
     "criterion"
@@ -943,7 +949,8 @@
     "disney-plus"
   ],
   "10768": [
-    "disney-plus"
+    "disney-plus",
+    "amazon-prime-video"
   ],
   "10775": [
     "max"
@@ -1203,6 +1210,9 @@
   "11023": [
     "amazon-prime-video"
   ],
+  "110261": [
+    "mgm-plus"
+  ],
   "1102774": [
     "peacock"
   ],
@@ -1395,6 +1405,9 @@
     "peacock",
     "hulu"
   ],
+  "1122358": [
+    "paramount-plus"
+  ],
   "1122602": [
     "hulu"
   ],
@@ -1484,6 +1497,9 @@
   ],
   "11283": [
     "amc-plus"
+  ],
+  "112842": [
+    "mgm-plus"
   ],
   "1128650": [
     "apple-tv"
@@ -2081,6 +2097,9 @@
   "118075": [
     "peacock"
   ],
+  "1180831": [
+    "netflix"
+  ],
   "11812": [
     "amazon-prime-video"
   ],
@@ -2199,6 +2218,9 @@
   "1195473": [
     "hulu",
     "netflix"
+  ],
+  "1195475": [
+    "paramount-plus"
   ],
   "1195486": [
     "discovery-plus"
@@ -2590,6 +2612,9 @@
   "1240889": [
     "apple-tv"
   ],
+  "1240928": [
+    "peacock"
+  ],
   "124117": [
     "disney-plus"
   ],
@@ -2908,7 +2933,8 @@
     "max"
   ],
   "1280300": [
-    "apple-tv"
+    "apple-tv",
+    "amazon-prime-video"
   ],
   "1280483": [
     "max"
@@ -3034,6 +3060,9 @@
   "1293033": [
     "max"
   ],
+  "129465": [
+    "amazon-prime-video"
+  ],
   "1295400": [
     "amazon-prime-video"
   ],
@@ -3088,6 +3117,9 @@
   ],
   "1303331": [
     "netflix"
+  ],
+  "1303660": [
+    "paramount-plus"
   ],
   "1304313": [
     "amazon-prime-video"
@@ -3390,6 +3422,9 @@
   "1339588": [
     "peacock"
   ],
+  "1339658": [
+    "netflix"
+  ],
   "13397": [
     "amc-plus"
   ],
@@ -3575,6 +3610,9 @@
   "13673": [
     "max"
   ],
+  "1367353": [
+    "amazon-prime-video"
+  ],
   "1367575": [
     "netflix"
   ],
@@ -3757,6 +3795,9 @@
   ],
   "13827": [
     "peacock"
+  ],
+  "1382832": [
+    "amazon-prime-video"
   ],
   "1382980": [
     "peacock"
@@ -4135,6 +4176,9 @@
   "1441228": [
     "netflix"
   ],
+  "1441563": [
+    "netflix"
+  ],
   "14423": [
     "starz"
   ],
@@ -4352,6 +4396,9 @@
   "1475721": [
     "amazon-prime-video"
   ],
+  "1477535": [
+    "peacock"
+  ],
   "14776": [
     "criterion"
   ],
@@ -4391,6 +4438,9 @@
   ],
   "1481955": [
     "netflix"
+  ],
+  "14821": [
+    "disney-plus"
   ],
   "14822": [
     "disney-plus"
@@ -4917,7 +4967,8 @@
     "starz"
   ],
   "1584720": [
-    "hulu"
+    "hulu",
+    "disney-plus"
   ],
   "1585": [
     "amazon-prime-video"
@@ -5000,6 +5051,9 @@
     "netflix"
   ],
   "1595325": [
+    "amazon-prime-video"
+  ],
+  "1595852": [
     "amazon-prime-video"
   ],
   "1596266": [
@@ -5135,6 +5189,9 @@
   "1623160": [
     "netflix"
   ],
+  "1623256": [
+    "netflix"
+  ],
   "16235": [
     "amazon-prime-video"
   ],
@@ -5159,6 +5216,9 @@
   ],
   "16290": [
     "paramount-plus"
+  ],
+  "162903": [
+    "disney-plus"
   ],
   "1629109": [
     "shudder"
@@ -5492,6 +5552,9 @@
   ],
   "1731494": [
     "peacock"
+  ],
+  "1731694": [
+    "disney-plus"
   ],
   "1732479": [
     "netflix"
@@ -5880,6 +5943,9 @@
   "184080": [
     "criterion"
   ],
+  "1841136": [
+    "peacock"
+  ],
   "1841173": [
     "netflix"
   ],
@@ -5936,6 +6002,9 @@
   ],
   "1860352": [
     "netflix"
+  ],
+  "1860468": [
+    "peacock"
   ],
   "1861039": [
     "max"
@@ -6348,6 +6417,9 @@
     "criterion",
     "apple-tv"
   ],
+  "2000": [
+    "amazon-prime-video"
+  ],
   "200011": [
     "criterion"
   ],
@@ -6682,6 +6754,9 @@
     "peacock",
     "mgm-plus",
     "hulu"
+  ],
+  "21542": [
+    "amazon-prime-video"
   ],
   "21588": [
     "criterion"
@@ -7410,6 +7485,9 @@
     "paramount-plus",
     "hulu"
   ],
+  "255685": [
+    "mgm-plus"
+  ],
   "256": [
     "criterion"
   ],
@@ -7574,6 +7652,9 @@
   "26286": [
     "criterion"
   ],
+  "262903": [
+    "hulu"
+  ],
   "263105": [
     "hulu"
   ],
@@ -7670,6 +7751,9 @@
   "26561": [
     "mgm-plus"
   ],
+  "265712": [
+    "netflix"
+  ],
   "26573": [
     "mgm-plus"
   ],
@@ -7718,6 +7802,9 @@
   ],
   "267806": [
     "peacock"
+  ],
+  "26809": [
+    "disney-plus"
   ],
   "26860": [
     "mgm-plus"
@@ -8045,7 +8132,8 @@
     "amazon-prime-video"
   ],
   "28272": [
-    "max"
+    "max",
+    "criterion"
   ],
   "28273": [
     "max"
@@ -8098,11 +8186,17 @@
   "284689": [
     "hulu"
   ],
+  "28503": [
+    "mgm-plus"
+  ],
   "285213": [
     "amazon-prime-video"
   ],
   "285843": [
     "amc-plus"
+  ],
+  "28586": [
+    "mgm-plus"
   ],
   "28605": [
     "mgm-plus"
@@ -8949,6 +9043,9 @@
   "328425": [
     "criterion"
   ],
+  "328740": [
+    "paramount-plus"
+  ],
   "328901": [
     "starz"
   ],
@@ -9249,6 +9346,9 @@
   "3418": [
     "criterion"
   ],
+  "34181": [
+    "criterion"
+  ],
   "34205": [
     "hulu",
     "disney-plus"
@@ -9256,6 +9356,9 @@
   "342521": [
     "netflix",
     "starz"
+  ],
+  "342546": [
+    "paramount-plus"
   ],
   "343611": [
     "apple-tv",
@@ -9280,6 +9383,9 @@
     "paramount-plus"
   ],
   "34549": [
+    "disney-plus"
+  ],
+  "34560": [
     "disney-plus"
   ],
   "34574": [
@@ -9414,6 +9520,9 @@
   ],
   "35169": [
     "peacock"
+  ],
+  "351819": [
+    "amazon-prime-video"
   ],
   "35201": [
     "mgm-plus"
@@ -9652,7 +9761,8 @@
     "peacock"
   ],
   "367960": [
-    "hulu"
+    "hulu",
+    "paramount-plus"
   ],
   "368006": [
     "hulu"
@@ -10413,6 +10523,9 @@
   "406997": [
     "apple-tv"
   ],
+  "407375": [
+    "amazon-prime-video"
+  ],
   "407449": [
     "amazon-prime-video",
     "criterion"
@@ -10564,6 +10677,9 @@
   ],
   "41513": [
     "netflix"
+  ],
+  "415542": [
+    "paramount-plus"
   ],
   "416153": [
     "amazon-prime-video"
@@ -10981,6 +11097,9 @@
   "43003": [
     "max"
   ],
+  "43014": [
+    "mgm-plus"
+  ],
   "430155": [
     "amazon-prime-video"
   ],
@@ -11172,6 +11291,9 @@
     "max",
     "criterion"
   ],
+  "43799": [
+    "mgm-plus"
+  ],
   "438137": [
     "max"
   ],
@@ -11260,8 +11382,14 @@
   "441701": [
     "netflix"
   ],
+  "441779": [
+    "paramount-plus"
+  ],
   "441829": [
     "disney-plus"
+  ],
+  "44192": [
+    "mgm-plus"
   ],
   "442249": [
     "max"
@@ -11276,7 +11404,8 @@
     "peacock"
   ],
   "443509": [
-    "hulu"
+    "hulu",
+    "paramount-plus"
   ],
   "443635": [
     "hulu"
@@ -11721,6 +11850,9 @@
     "paramount-plus",
     "peacock"
   ],
+  "46724": [
+    "criterion"
+  ],
   "46725": [
     "max"
   ],
@@ -11741,7 +11873,8 @@
     "max"
   ],
   "467917": [
-    "paramount-plus"
+    "paramount-plus",
+    "amc-plus"
   ],
   "467936": [
     "netflix"
@@ -12406,6 +12539,9 @@
   "505904": [
     "disney-plus"
   ],
+  "505948": [
+    "netflix"
+  ],
   "50610": [
     "mgm-plus"
   ],
@@ -12850,6 +12986,9 @@
   "532408": [
     "netflix"
   ],
+  "53244": [
+    "criterion"
+  ],
   "532671": [
     "amazon-prime-video"
   ],
@@ -13155,6 +13294,12 @@
   ],
   "558655": [
     "hulu"
+  ],
+  "55910": [
+    "hulu"
+  ],
+  "559581": [
+    "netflix"
   ],
   "559907": [
     "hulu"
@@ -15134,6 +15279,9 @@
     "paramount-plus",
     "amazon-prime-video"
   ],
+  "732203": [
+    "amazon-prime-video"
+  ],
   "73249": [
     "mgm-plus"
   ],
@@ -15201,6 +15349,9 @@
   ],
   "736769": [
     "netflix"
+  ],
+  "737125": [
+    "criterion"
   ],
   "73723": [
     "peacock",
@@ -15736,6 +15887,9 @@
   "786110": [
     "amc-plus"
   ],
+  "786300": [
+    "hulu"
+  ],
   "78691": [
     "mgm-plus"
   ],
@@ -15781,7 +15935,8 @@
     "hulu"
   ],
   "79113": [
-    "peacock"
+    "peacock",
+    "amazon-prime-video"
   ],
   "791155": [
     "amazon-prime-video"
@@ -16343,6 +16498,9 @@
   "839": [
     "criterion"
   ],
+  "8390": [
+    "apple-tv"
+  ],
   "839033": [
     "amazon-prime-video"
   ],
@@ -16471,6 +16629,9 @@
   ],
   "845387": [
     "netflix"
+  ],
+  "845659": [
+    "amazon-prime-video"
   ],
   "8457": [
     "paramount-plus"
@@ -16626,6 +16787,9 @@
   ],
   "86000": [
     "amazon-prime-video"
+  ],
+  "860159": [
+    "disney-plus"
   ],
   "86068": [
     "mgm-plus"
@@ -16969,6 +17133,9 @@
   "8856": [
     "netflix"
   ],
+  "887": [
+    "amazon-prime-video"
+  ],
   "887142": [
     "discovery-plus"
   ],
@@ -16998,6 +17165,9 @@
   ],
   "890138": [
     "hulu"
+  ],
+  "890980": [
+    "netflix"
   ],
   "8913": [
     "apple-tv"
@@ -17054,6 +17224,9 @@
   ],
   "896912": [
     "paramount-plus"
+  ],
+  "897": [
+    "criterion"
   ],
   "8975": [
     "amazon-prime-video",
@@ -17208,6 +17381,9 @@
   ],
   "910760": [
     "peacock"
+  ],
+  "910850": [
+    "netflix"
   ],
   "911068": [
     "netflix"
@@ -18421,6 +18597,9 @@
   "999075": [
     "netflix"
   ],
+  "999136": [
+    "amazon-prime-video"
+  ],
   "999582": [
     "netflix"
   ],
@@ -18452,6 +18631,12 @@
     "1307474": {
       "netflix": "2026-11-20"
     },
+    "1313587": {
+      "netflix": "2026-12-24"
+    },
+    "1417487": {
+      "netflix": "2026-12-17"
+    },
     "1422041": {
       "netflix": "2026-12-02"
     },
@@ -18466,6 +18651,9 @@
     },
     "1487852": {
       "netflix": "2026-12-22"
+    },
+    "1506509": {
+      "amazon-prime-video": "2027-01-06"
     },
     "1515392": {
       "netflix": "2026-12-11"
@@ -18521,6 +18709,9 @@
     "1632599": {
       "max": "2026-11-25"
     },
+    "1656480": {
+      "netflix": "2027-01-06"
+    },
     "1674241": {
       "hulu": "2026-11-23"
     },
@@ -18529,6 +18720,9 @@
     },
     "1732479": {
       "netflix": "2026-12-04"
+    },
+    "1737740": {
+      "shudder": "2026-12-18"
     },
     "1780021": {
       "netflix": "2026-12-16"
