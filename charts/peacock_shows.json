@@ -1,16 +1,7 @@
 [
   {
-    "id": 1663,
-    "rank": 1,
-    "adult": 0,
-    "title": "The Six Million Dollar Man",
-    "mediatype": "show",
-    "imdb_id": "tt0071054",
-    "release_year": 1974
-  },
-  {
     "id": 290826,
-    "rank": 2,
+    "rank": 1,
     "adult": 0,
     "title": "DIG",
     "mediatype": "show",
@@ -18,8 +9,26 @@
     "release_year": 2026
   },
   {
-    "id": 256711,
+    "id": 249565,
+    "rank": 2,
+    "adult": 0,
+    "title": "The Good Daughter",
+    "mediatype": "show",
+    "imdb_id": "tt31842126",
+    "release_year": 2026
+  },
+  {
+    "id": 1663,
     "rank": 3,
+    "adult": 0,
+    "title": "The Six Million Dollar Man",
+    "mediatype": "show",
+    "imdb_id": "tt0071054",
+    "release_year": 1974
+  },
+  {
+    "id": 256711,
+    "rank": 4,
     "adult": 0,
     "title": "The Rainmaker",
     "mediatype": "show",
@@ -28,7 +37,7 @@
   },
   {
     "id": 1457,
-    "rank": 4,
+    "rank": 5,
     "adult": 0,
     "title": "Pride and Prejudice",
     "mediatype": "show",
@@ -36,22 +45,13 @@
     "release_year": 1995
   },
   {
-    "id": 249565,
-    "rank": 5,
-    "adult": 0,
-    "title": "The Good Daughter",
-    "mediatype": "show",
-    "imdb_id": "tt31842126",
-    "release_year": 2026
-  },
-  {
-    "id": 1667,
+    "id": 291334,
     "rank": 6,
     "adult": 0,
-    "title": "Saturday Night Live",
+    "title": "The Fall and Rise of Reggie Dinkins",
     "mediatype": "show",
-    "imdb_id": "tt0072562",
-    "release_year": 1975
+    "imdb_id": "tt36153709",
+    "release_year": 2026
   },
   {
     "id": 251941,
@@ -72,8 +72,17 @@
     "release_year": 2005
   },
   {
-    "id": 222766,
+    "id": 1667,
     "rank": 9,
+    "adult": 0,
+    "title": "Saturday Night Live",
+    "mediatype": "show",
+    "imdb_id": "tt0072562",
+    "release_year": 1975
+  },
+  {
+    "id": 222766,
+    "rank": 10,
     "adult": 0,
     "title": "The Day of the Jackal",
     "mediatype": "show",
@@ -82,7 +91,7 @@
   },
   {
     "id": 1622,
-    "rank": 10,
+    "rank": 11,
     "adult": 0,
     "title": "Supernatural",
     "mediatype": "show",
@@ -90,26 +99,8 @@
     "release_year": 2005
   },
   {
-    "id": 8592,
-    "rank": 11,
-    "adult": 0,
-    "title": "Parks and Recreation",
-    "mediatype": "show",
-    "imdb_id": "tt1266020",
-    "release_year": 2009
-  },
-  {
-    "id": 291334,
-    "rank": 12,
-    "adult": 0,
-    "title": "The Fall and Rise of Reggie Dinkins",
-    "mediatype": "show",
-    "imdb_id": "tt36153709",
-    "release_year": 2026
-  },
-  {
     "id": 213562,
-    "rank": 13,
+    "rank": 12,
     "adult": 0,
     "title": "Crystal Lake",
     "mediatype": "show",
@@ -117,22 +108,31 @@
     "release_year": 2026
   },
   {
-    "id": 73586,
-    "rank": 14,
+    "id": 43982,
+    "rank": 13,
     "adult": 0,
-    "title": "Yellowstone",
+    "title": "Line of Duty",
     "mediatype": "show",
-    "imdb_id": "tt4236770",
-    "release_year": 2018
+    "imdb_id": "tt2303687",
+    "release_year": 2012
   },
   {
-    "id": 1421,
+    "id": 8592,
+    "rank": 14,
+    "adult": 0,
+    "title": "Parks and Recreation",
+    "mediatype": "show",
+    "imdb_id": "tt1266020",
+    "release_year": 2009
+  },
+  {
+    "id": 33907,
     "rank": 15,
     "adult": 0,
-    "title": "Modern Family",
+    "title": "Downton Abbey",
     "mediatype": "show",
-    "imdb_id": "tt1442437",
-    "release_year": 2009
+    "imdb_id": "tt1606375",
+    "release_year": 2010
   },
   {
     "id": 2734,
@@ -153,17 +153,8 @@
     "release_year": 1990
   },
   {
-    "id": 44006,
-    "rank": 18,
-    "adult": 0,
-    "title": "Chicago Fire",
-    "mediatype": "show",
-    "imdb_id": "tt2261391",
-    "release_year": 2012
-  },
-  {
     "id": 48891,
-    "rank": 19,
+    "rank": 18,
     "adult": 0,
     "title": "Brooklyn Nine-Nine",
     "mediatype": "show",
@@ -171,12 +162,21 @@
     "release_year": 2013
   },
   {
-    "id": 33907,
+    "id": 1421,
+    "rank": 19,
+    "adult": 0,
+    "title": "Modern Family",
+    "mediatype": "show",
+    "imdb_id": "tt1442437",
+    "release_year": 2009
+  },
+  {
+    "id": 18347,
     "rank": 20,
     "adult": 0,
-    "title": "Downton Abbey",
+    "title": "Community",
     "mediatype": "show",
-    "imdb_id": "tt1606375",
-    "release_year": 2010
+    "imdb_id": "tt1439629",
+    "release_year": 2009
   }
 ]

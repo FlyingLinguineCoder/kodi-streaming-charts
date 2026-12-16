@@ -1,20 +1,20 @@
 [
   {
-    "id": 292741,
-    "rank": 1,
-    "adult": 0,
-    "title": "Nocturne",
-    "mediatype": "show",
-    "imdb_id": "tt26598805",
-    "release_year": 2026
-  },
-  {
     "id": 343253,
-    "rank": 2,
+    "rank": 1,
     "adult": 0,
     "title": "TIMBERLAKE",
     "mediatype": "show",
     "imdb_id": "tt52101992",
+    "release_year": 2026
+  },
+  {
+    "id": 292741,
+    "rank": 2,
+    "adult": 0,
+    "title": "Nocturne",
+    "mediatype": "show",
+    "imdb_id": "tt26598805",
     "release_year": 2026
   },
   {
@@ -54,17 +54,8 @@
     "release_year": 2026
   },
   {
-    "id": 248830,
-    "rank": 7,
-    "adult": 0,
-    "title": "Stick",
-    "mediatype": "show",
-    "imdb_id": "tt31710249",
-    "release_year": 2025
-  },
-  {
     "id": 125988,
-    "rank": 8,
+    "rank": 7,
     "adult": 0,
     "title": "Silo",
     "mediatype": "show",
@@ -73,7 +64,7 @@
   },
   {
     "id": 97546,
-    "rank": 9,
+    "rank": 8,
     "adult": 0,
     "title": "Ted Lasso",
     "mediatype": "show",
@@ -81,17 +72,17 @@
     "release_year": 2020
   },
   {
-    "id": 312693,
-    "rank": 10,
+    "id": 248830,
+    "rank": 9,
     "adult": 0,
-    "title": "Small Prophets",
+    "title": "Stick",
     "mediatype": "show",
-    "imdb_id": "tt38504111",
-    "release_year": 2026
+    "imdb_id": "tt31710249",
+    "release_year": 2025
   },
   {
     "id": 87917,
-    "rank": 11,
+    "rank": 10,
     "adult": 0,
     "title": "For All Mankind",
     "mediatype": "show",
@@ -99,17 +90,8 @@
     "release_year": 2019
   },
   {
-    "id": 196322,
-    "rank": 12,
-    "adult": 0,
-    "title": "Dark Matter",
-    "mediatype": "show",
-    "imdb_id": "tt19231492",
-    "release_year": 2024
-  },
-  {
     "id": 136311,
-    "rank": 13,
+    "rank": 11,
     "adult": 0,
     "title": "Shrinking",
     "mediatype": "show",
@@ -117,8 +99,17 @@
     "release_year": 2023
   },
   {
+    "id": 312693,
+    "rank": 12,
+    "adult": 0,
+    "title": "Small Prophets",
+    "mediatype": "show",
+    "imdb_id": "tt38504111",
+    "release_year": 2026
+  },
+  {
     "id": 203744,
-    "rank": 14,
+    "rank": 13,
     "adult": 0,
     "title": "Sugar",
     "mediatype": "show",
@@ -126,35 +117,17 @@
     "release_year": 2024
   },
   {
-    "id": 225171,
-    "rank": 15,
+    "id": 196322,
+    "rank": 14,
     "adult": 0,
-    "title": "Pluribus",
+    "title": "Dark Matter",
     "mediatype": "show",
-    "imdb_id": "tt22202452",
-    "release_year": 2025
-  },
-  {
-    "id": 245318,
-    "rank": 16,
-    "adult": 0,
-    "title": "Margo's Got Money Troubles",
-    "mediatype": "show",
-    "imdb_id": "tt31137273",
-    "release_year": 2026
-  },
-  {
-    "id": 95396,
-    "rank": 17,
-    "adult": 0,
-    "title": "Severance",
-    "mediatype": "show",
-    "imdb_id": "tt11280740",
-    "release_year": 2022
+    "imdb_id": "tt19231492",
+    "release_year": 2024
   },
   {
     "id": 285404,
-    "rank": 18,
+    "rank": 15,
     "adult": 0,
     "title": "Maximum Pleasure Guaranteed",
     "mediatype": "show",
@@ -163,7 +136,7 @@
   },
   {
     "id": 278624,
-    "rank": 19,
+    "rank": 16,
     "adult": 0,
     "title": "Lucky",
     "mediatype": "show",
@@ -171,12 +144,39 @@
     "release_year": 2026
   },
   {
-    "id": 108171,
+    "id": 225171,
+    "rank": 17,
+    "adult": 0,
+    "title": "Pluribus",
+    "mediatype": "show",
+    "imdb_id": "tt22202452",
+    "release_year": 2025
+  },
+  {
+    "id": 245318,
+    "rank": 18,
+    "adult": 0,
+    "title": "Margo's Got Money Troubles",
+    "mediatype": "show",
+    "imdb_id": "tt31137273",
+    "release_year": 2026
+  },
+  {
+    "id": 95396,
+    "rank": 19,
+    "adult": 0,
+    "title": "Severance",
+    "mediatype": "show",
+    "imdb_id": "tt11280740",
+    "release_year": 2022
+  },
+  {
+    "id": 93740,
     "rank": 20,
     "adult": 0,
-    "title": "The Essex Serpent",
+    "title": "Foundation",
     "mediatype": "show",
-    "imdb_id": "tt12976224",
-    "release_year": 2022
+    "imdb_id": "tt0804484",
+    "release_year": 2021
   }
 ]

@@ -1,9 +1,9 @@
 {
-  "generated_at_utc": "2026-12-15T16:55:56.414138+00:00",
+  "generated_at_utc": "2026-12-16T03:59:34.680801+00:00",
   "purpose": "Diagnostic only; no Kodi widget generated",
   "window": {
-    "start": "2026-12-15",
-    "end": "2027-03-15"
+    "start": "2026-12-16",
+    "end": "2027-03-16"
   },
   "limitations": "Calendar labels nominate candidates, not confirmed premieres. Release years do not prove first-ever subscription availability. An untyped premiere, season bundle, or season arrival without a premiere label requires review. Month-only listings are omitted. Movie review records identify films to check for a first U.S. subscription release. Audit-only dates lack a matching calendar entry.",
   "sources": [
@@ -11,7 +11,7 @@
       "url": "https://press.disneyplus.com/news/next-on-disney-plus-december-2026",
       "status": "parsed",
       "text_blocks": 289,
-      "upcoming_dated_entries": 84,
+      "upcoming_dated_entries": 73,
       "movie_candidates": 4,
       "series_premiere_candidates": 8,
       "new_season_candidates": 1
@@ -33,134 +33,6 @@
     }
   ],
   "results": [
-    {
-      "date": "2026-12-15",
-      "services": [
-        "disney-plus",
-        "hulu"
-      ],
-      "title": "Best Friends – New Podcast Episode",
-      "release_year": null,
-      "classification": "excluded_podcast",
-      "confidence": "low",
-      "source": "https://press.disneyplus.com/news/next-on-disney-plus-december-2026"
-    },
-    {
-      "date": "2026-12-15",
-      "services": [
-        "disney-plus",
-        "hulu"
-      ],
-      "title": "Clues – New Podcast Episode",
-      "release_year": null,
-      "classification": "excluded_podcast",
-      "confidence": "low",
-      "source": "https://press.disneyplus.com/news/next-on-disney-plus-december-2026"
-    },
-    {
-      "date": "2026-12-15",
-      "services": [
-        "disney-plus",
-        "hulu"
-      ],
-      "title": "Hey Jonas! – New Podcast Episode",
-      "release_year": null,
-      "classification": "excluded_podcast",
-      "confidence": "low",
-      "source": "https://press.disneyplus.com/news/next-on-disney-plus-december-2026"
-    },
-    {
-      "date": "2026-12-15",
-      "services": [
-        "hulu"
-      ],
-      "title": "Only Murders in London (Season 6) (Hulu Original) – New Episodes",
-      "release_year": null,
-      "classification": "excluded_episode_or_live_event",
-      "confidence": "low",
-      "source": "https://press.disneyplus.com/news/next-on-disney-plus-december-2026"
-    },
-    {
-      "date": "2026-12-15",
-      "services": [
-        "hulu"
-      ],
-      "title": "Only Murders in the Building Podcast (Season 6) – New Episode",
-      "release_year": null,
-      "classification": "excluded_podcast",
-      "confidence": "low",
-      "source": "https://press.disneyplus.com/news/next-on-disney-plus-december-2026"
-    },
-    {
-      "date": "2026-12-15",
-      "services": [
-        "disney-plus",
-        "hulu"
-      ],
-      "title": "Perfect Person – New Podcast Episode",
-      "release_year": null,
-      "classification": "excluded_podcast",
-      "confidence": "low",
-      "source": "https://press.disneyplus.com/news/next-on-disney-plus-december-2026"
-    },
-    {
-      "date": "2026-12-15",
-      "services": [
-        "disney-plus"
-      ],
-      "title": "Stick to Football (Season 1) – New Podcast Episode",
-      "release_year": null,
-      "classification": "excluded_podcast",
-      "confidence": "low",
-      "source": "https://press.disneyplus.com/news/next-on-disney-plus-december-2026"
-    },
-    {
-      "date": "2026-12-15",
-      "services": [
-        "disney-plus"
-      ],
-      "title": "Stick to United with Wayne Rooney (Season 1) – New Podcast Episode",
-      "release_year": null,
-      "classification": "excluded_podcast",
-      "confidence": "low",
-      "source": "https://press.disneyplus.com/news/next-on-disney-plus-december-2026"
-    },
-    {
-      "date": "2026-12-15",
-      "services": [
-        "disney-plus",
-        "hulu"
-      ],
-      "title": "StraightioLab – New Podcast Episode",
-      "release_year": null,
-      "classification": "excluded_podcast",
-      "confidence": "low",
-      "source": "https://press.disneyplus.com/news/next-on-disney-plus-december-2026"
-    },
-    {
-      "date": "2026-12-15",
-      "services": [
-        "disney-plus",
-        "hulu"
-      ],
-      "title": "Thanks Dad with Ego Nwodim – New Podcast Episode",
-      "release_year": null,
-      "classification": "excluded_podcast",
-      "confidence": "low",
-      "source": "https://press.disneyplus.com/news/next-on-disney-plus-december-2026"
-    },
-    {
-      "date": "2026-12-15",
-      "services": [
-        "disney-plus",
-        "hulu"
-      ],
-      "title": "We’re Here to Help – New Podcast Episode",
-      "release_year": null,
-      "classification": "excluded_podcast",
-      "confidence": "low",
-      "source": "https://press.disneyplus.com/news/next-on-disney-plus-december-2026"
-    },
     {
       "date": "2026-12-16",
       "services": [
@@ -996,7 +868,7 @@
   ],
   "movie_review": {
     "audit_status": "available",
-    "audit_generated_at_utc": "2026-12-15T05:01:05.494030+00:00",
+    "audit_generated_at_utc": "2026-12-15T16:56:10.131306+00:00",
     "candidates": []
   }
 }
