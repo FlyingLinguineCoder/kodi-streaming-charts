@@ -45,17 +45,8 @@
     "release_year": 2005
   },
   {
-    "id": 136315,
-    "rank": 6,
-    "adult": 0,
-    "title": "The Bear",
-    "mediatype": "show",
-    "imdb_id": "tt14452776",
-    "release_year": 2022
-  },
-  {
     "id": 208569,
-    "rank": 7,
+    "rank": 6,
     "adult": 0,
     "title": "Will Trent",
     "mediatype": "show",
@@ -63,26 +54,26 @@
     "release_year": 2023
   },
   {
-    "id": 693,
-    "rank": 8,
+    "id": 136315,
+    "rank": 7,
     "adult": 0,
-    "title": "Desperate Housewives",
+    "title": "The Bear",
     "mediatype": "show",
-    "imdb_id": "tt0410975",
-    "release_year": 2004
+    "imdb_id": "tt14452776",
+    "release_year": 2022
   },
   {
-    "id": 1678,
-    "rank": 9,
+    "id": 2004,
+    "rank": 8,
     "adult": 0,
-    "title": "The Golden Girls",
+    "title": "Malcolm in the Middle",
     "mediatype": "show",
-    "imdb_id": "tt0088526",
-    "release_year": 1985
+    "imdb_id": "tt0212671",
+    "release_year": 2000
   },
   {
     "id": 1416,
-    "rank": 10,
+    "rank": 9,
     "adult": 0,
     "title": "Grey's Anatomy",
     "mediatype": "show",
@@ -90,8 +81,44 @@
     "release_year": 2005
   },
   {
-    "id": 60572,
+    "id": 61617,
+    "rank": 10,
+    "adult": 0,
+    "title": "Over the Garden Wall",
+    "mediatype": "show",
+    "imdb_id": "tt3718778",
+    "release_year": 2014
+  },
+  {
+    "id": 83867,
     "rank": 11,
+    "adult": 0,
+    "title": "Andor",
+    "mediatype": "show",
+    "imdb_id": "tt9253284",
+    "release_year": 2022
+  },
+  {
+    "id": 4556,
+    "rank": 12,
+    "adult": 0,
+    "title": "Scrubs",
+    "mediatype": "show",
+    "imdb_id": "tt0285403",
+    "release_year": 2001
+  },
+  {
+    "id": 1678,
+    "rank": 13,
+    "adult": 0,
+    "title": "The Golden Girls",
+    "mediatype": "show",
+    "imdb_id": "tt0088526",
+    "release_year": 1985
+  },
+  {
+    "id": 60572,
+    "rank": 14,
     "adult": 0,
     "title": "Pokémon",
     "mediatype": "show",
@@ -99,8 +126,26 @@
     "release_year": 1997
   },
   {
+    "id": 311883,
+    "rank": 15,
+    "adult": 0,
+    "title": "SABAN",
+    "mediatype": "show",
+    "imdb_id": "tt39380586",
+    "release_year": 2026
+  },
+  {
+    "id": 67178,
+    "rank": 16,
+    "adult": 0,
+    "title": "Marvel's The Punisher",
+    "mediatype": "show",
+    "imdb_id": "tt5675620",
+    "release_year": 2017
+  },
+  {
     "id": 198178,
-    "rank": 12,
+    "rank": 17,
     "adult": 0,
     "title": "Wonder Man",
     "mediatype": "show",
@@ -109,7 +154,7 @@
   },
   {
     "id": 75219,
-    "rank": 13,
+    "rank": 18,
     "adult": 0,
     "title": "9-1-1",
     "mediatype": "show",
@@ -117,66 +162,21 @@
     "release_year": 2018
   },
   {
-    "id": 61617,
-    "rank": 14,
-    "adult": 0,
-    "title": "Over the Garden Wall",
-    "mediatype": "show",
-    "imdb_id": "tt3718778",
-    "release_year": 2014
-  },
-  {
-    "id": 82728,
-    "rank": 15,
-    "adult": 0,
-    "title": "Bluey",
-    "mediatype": "show",
-    "imdb_id": "tt7678620",
-    "release_year": 2018
-  },
-  {
-    "id": 2004,
-    "rank": 16,
-    "adult": 0,
-    "title": "Malcolm in the Middle",
-    "mediatype": "show",
-    "imdb_id": "tt0212671",
-    "release_year": 2000
-  },
-  {
-    "id": 83867,
-    "rank": 17,
-    "adult": 0,
-    "title": "Andor",
-    "mediatype": "show",
-    "imdb_id": "tt9253284",
-    "release_year": 2022
-  },
-  {
-    "id": 138502,
-    "rank": 18,
-    "adult": 0,
-    "title": "X-Men '97",
-    "mediatype": "show",
-    "imdb_id": "tt16026746",
-    "release_year": 2024
-  },
-  {
-    "id": 4556,
+    "id": 82856,
     "rank": 19,
     "adult": 0,
-    "title": "Scrubs",
+    "title": "The Mandalorian",
     "mediatype": "show",
-    "imdb_id": "tt0285403",
-    "release_year": 2001
+    "imdb_id": "tt8111088",
+    "release_year": 2019
   },
   {
-    "id": 138501,
+    "id": 693,
     "rank": 20,
     "adult": 0,
-    "title": "Agatha All Along",
+    "title": "Desperate Housewives",
     "mediatype": "show",
-    "imdb_id": "tt15571732",
-    "release_year": 2024
+    "imdb_id": "tt0410975",
+    "release_year": 2004
   }
 ]
