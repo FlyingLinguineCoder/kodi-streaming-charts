@@ -45,22 +45,22 @@
     "release_year": 2005
   },
   {
-    "id": 208569,
-    "rank": 6,
-    "adult": 0,
-    "title": "Will Trent",
-    "mediatype": "show",
-    "imdb_id": "tt17543592",
-    "release_year": 2023
-  },
-  {
     "id": 136315,
-    "rank": 7,
+    "rank": 6,
     "adult": 0,
     "title": "The Bear",
     "mediatype": "show",
     "imdb_id": "tt14452776",
     "release_year": 2022
+  },
+  {
+    "id": 208569,
+    "rank": 7,
+    "adult": 0,
+    "title": "Will Trent",
+    "mediatype": "show",
+    "imdb_id": "tt17543592",
+    "release_year": 2023
   },
   {
     "id": 2004,
@@ -108,8 +108,17 @@
     "release_year": 2001
   },
   {
-    "id": 1678,
+    "id": 693,
     "rank": 13,
+    "adult": 0,
+    "title": "Desperate Housewives",
+    "mediatype": "show",
+    "imdb_id": "tt0410975",
+    "release_year": 2004
+  },
+  {
+    "id": 1678,
+    "rank": 14,
     "adult": 0,
     "title": "The Golden Girls",
     "mediatype": "show",
@@ -117,44 +126,17 @@
     "release_year": 1985
   },
   {
-    "id": 60572,
-    "rank": 14,
-    "adult": 0,
-    "title": "Pokémon",
-    "mediatype": "show",
-    "imdb_id": "tt0168366",
-    "release_year": 1997
-  },
-  {
-    "id": 311883,
+    "id": 138502,
     "rank": 15,
     "adult": 0,
-    "title": "SABAN",
+    "title": "X-Men '97",
     "mediatype": "show",
-    "imdb_id": "tt39380586",
-    "release_year": 2026
-  },
-  {
-    "id": 67178,
-    "rank": 16,
-    "adult": 0,
-    "title": "Marvel's The Punisher",
-    "mediatype": "show",
-    "imdb_id": "tt5675620",
-    "release_year": 2017
-  },
-  {
-    "id": 198178,
-    "rank": 17,
-    "adult": 0,
-    "title": "Wonder Man",
-    "mediatype": "show",
-    "imdb_id": "tt21066182",
-    "release_year": 2026
+    "imdb_id": "tt16026746",
+    "release_year": 2024
   },
   {
     "id": 75219,
-    "rank": 18,
+    "rank": 16,
     "adult": 0,
     "title": "9-1-1",
     "mediatype": "show",
@@ -162,21 +144,39 @@
     "release_year": 2018
   },
   {
-    "id": 82856,
-    "rank": 19,
+    "id": 311883,
+    "rank": 17,
     "adult": 0,
-    "title": "The Mandalorian",
+    "title": "SABAN",
     "mediatype": "show",
-    "imdb_id": "tt8111088",
-    "release_year": 2019
+    "imdb_id": "tt39380586",
+    "release_year": 2026
   },
   {
-    "id": 693,
+    "id": 60572,
+    "rank": 18,
+    "adult": 0,
+    "title": "Pokémon",
+    "mediatype": "show",
+    "imdb_id": "tt0168366",
+    "release_year": 1997
+  },
+  {
+    "id": 67178,
+    "rank": 19,
+    "adult": 0,
+    "title": "Marvel's The Punisher",
+    "mediatype": "show",
+    "imdb_id": "tt5675620",
+    "release_year": 2017
+  },
+  {
+    "id": 202555,
     "rank": 20,
     "adult": 0,
-    "title": "Desperate Housewives",
+    "title": "Daredevil: Born Again",
     "mediatype": "show",
-    "imdb_id": "tt0410975",
-    "release_year": 2004
+    "imdb_id": "tt18923754",
+    "release_year": 2025
   }
 ]
