@@ -9,13 +9,13 @@
     "release_year": 2025
   },
   {
-    "id": 303630,
+    "id": 14658,
     "rank": 2,
     "adult": 0,
-    "title": "Cupertino",
+    "title": "Survivor",
     "mediatype": "show",
-    "imdb_id": "tt33270224",
-    "release_year": 2026
+    "imdb_id": "tt0239195",
+    "release_year": 2000
   },
   {
     "id": 117488,
@@ -27,8 +27,17 @@
     "release_year": 2021
   },
   {
-    "id": 259909,
+    "id": 303630,
     "rank": 4,
+    "adult": 0,
+    "title": "Cupertino",
+    "mediatype": "show",
+    "imdb_id": "tt33270224",
+    "release_year": 2026
+  },
+  {
+    "id": 259909,
+    "rank": 5,
     "adult": 0,
     "title": "Dexter: Resurrection",
     "mediatype": "show",
@@ -37,7 +46,7 @@
   },
   {
     "id": 153312,
-    "rank": 5,
+    "rank": 6,
     "adult": 0,
     "title": "Tulsa King",
     "mediatype": "show",
@@ -46,7 +55,7 @@
   },
   {
     "id": 289560,
-    "rank": 6,
+    "rank": 7,
     "adult": 0,
     "title": "CIA",
     "mediatype": "show",
@@ -54,22 +63,13 @@
     "release_year": 2026
   },
   {
-    "id": 14658,
-    "rank": 7,
-    "adult": 0,
-    "title": "Survivor",
-    "mediatype": "show",
-    "imdb_id": "tt0239195",
-    "release_year": 2000
-  },
-  {
-    "id": 80748,
+    "id": 126027,
     "rank": 8,
     "adult": 0,
-    "title": "FBI",
+    "title": "Ghosts",
     "mediatype": "show",
-    "imdb_id": "tt7491982",
-    "release_year": 2018
+    "imdb_id": "tt11379026",
+    "release_year": 2021
   },
   {
     "id": 6357,
@@ -81,13 +81,13 @@
     "release_year": 1959
   },
   {
-    "id": 126027,
+    "id": 2190,
     "rank": 10,
     "adult": 0,
-    "title": "Ghosts",
+    "title": "South Park",
     "mediatype": "show",
-    "imdb_id": "tt11379026",
-    "release_year": 2021
+    "imdb_id": "tt0121955",
+    "release_year": 1997
   },
   {
     "id": 1920,
@@ -99,13 +99,13 @@
     "release_year": 1990
   },
   {
-    "id": 2190,
+    "id": 39269,
     "rank": 12,
     "adult": 0,
-    "title": "South Park",
+    "title": "Scandal",
     "mediatype": "show",
-    "imdb_id": "tt0121955",
-    "release_year": 1997
+    "imdb_id": "tt1837576",
+    "release_year": 2012
   },
   {
     "id": 113962,
@@ -117,13 +117,13 @@
     "release_year": 2023
   },
   {
-    "id": 1405,
+    "id": 80748,
     "rank": 14,
     "adult": 0,
-    "title": "Dexter",
+    "title": "FBI",
     "mediatype": "show",
-    "imdb_id": "tt0773262",
-    "release_year": 2006
+    "imdb_id": "tt7491982",
+    "release_year": 2018
   },
   {
     "id": 1972,
@@ -135,8 +135,17 @@
     "release_year": 2004
   },
   {
-    "id": 243875,
+    "id": 211288,
     "rank": 16,
+    "adult": 0,
+    "title": "Tracker",
+    "mediatype": "show",
+    "imdb_id": "tt13875494",
+    "release_year": 2024
+  },
+  {
+    "id": 243875,
+    "rank": 17,
     "adult": 0,
     "title": "Georgie & Mandy's First Marriage",
     "mediatype": "show",
@@ -144,22 +153,13 @@
     "release_year": 2024
   },
   {
-    "id": 114655,
-    "rank": 17,
-    "adult": 0,
-    "title": "The Curse",
-    "mediatype": "show",
-    "imdb_id": "tt13623608",
-    "release_year": 2023
-  },
-  {
-    "id": 290856,
+    "id": 1405,
     "rank": 18,
     "adult": 0,
-    "title": "Marshals",
+    "title": "Dexter",
     "mediatype": "show",
-    "imdb_id": "tt36849871",
-    "release_year": 2026
+    "imdb_id": "tt0773262",
+    "release_year": 2006
   },
   {
     "id": 62476,
@@ -171,12 +171,12 @@
     "release_year": 2015
   },
   {
-    "id": 58957,
+    "id": 157741,
     "rank": 20,
     "adult": 0,
-    "title": "Nathan for You",
+    "title": "Landman",
     "mediatype": "show",
-    "imdb_id": "tt2297757",
-    "release_year": 2013
+    "imdb_id": "tt14186672",
+    "release_year": 2024
   }
 ]
