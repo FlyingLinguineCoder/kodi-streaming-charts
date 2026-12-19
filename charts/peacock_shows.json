@@ -1,16 +1,7 @@
 [
   {
-    "id": 291074,
-    "rank": 1,
-    "adult": 0,
-    "title": "ted: the animated series",
-    "mediatype": "show",
-    "imdb_id": "tt36881756",
-    "release_year": 2026
-  },
-  {
     "id": 290826,
-    "rank": 2,
+    "rank": 1,
     "adult": 0,
     "title": "DIG",
     "mediatype": "show",
@@ -18,22 +9,31 @@
     "release_year": 2026
   },
   {
-    "id": 291334,
-    "rank": 3,
+    "id": 291074,
+    "rank": 2,
     "adult": 0,
-    "title": "The Fall and Rise of Reggie Dinkins",
+    "title": "ted: the animated series",
     "mediatype": "show",
-    "imdb_id": "tt36153709",
+    "imdb_id": "tt36881756",
     "release_year": 2026
   },
   {
     "id": 256711,
-    "rank": 4,
+    "rank": 3,
     "adult": 0,
     "title": "The Rainmaker",
     "mediatype": "show",
     "imdb_id": "tt6151526",
     "release_year": 2025
+  },
+  {
+    "id": 291334,
+    "rank": 4,
+    "adult": 0,
+    "title": "The Fall and Rise of Reggie Dinkins",
+    "mediatype": "show",
+    "imdb_id": "tt36153709",
+    "release_year": 2026
   },
   {
     "id": 249565,
@@ -45,22 +45,22 @@
     "release_year": 2026
   },
   {
-    "id": 1622,
-    "rank": 6,
-    "adult": 0,
-    "title": "Supernatural",
-    "mediatype": "show",
-    "imdb_id": "tt0460681",
-    "release_year": 2005
-  },
-  {
     "id": 1457,
-    "rank": 7,
+    "rank": 6,
     "adult": 0,
     "title": "Pride and Prejudice",
     "mediatype": "show",
     "imdb_id": "tt0112130",
     "release_year": 1995
+  },
+  {
+    "id": 65708,
+    "rank": 7,
+    "adult": 0,
+    "title": "Taboo",
+    "mediatype": "show",
+    "imdb_id": "tt3647998",
+    "release_year": 2017
   },
   {
     "id": 251941,
@@ -72,17 +72,8 @@
     "release_year": 2024
   },
   {
-    "id": 222766,
-    "rank": 9,
-    "adult": 0,
-    "title": "The Day of the Jackal",
-    "mediatype": "show",
-    "imdb_id": "tt24053860",
-    "release_year": 2024
-  },
-  {
     "id": 2316,
-    "rank": 10,
+    "rank": 9,
     "adult": 0,
     "title": "The Office",
     "mediatype": "show",
@@ -90,22 +81,31 @@
     "release_year": 2005
   },
   {
-    "id": 73586,
+    "id": 1622,
+    "rank": 10,
+    "adult": 0,
+    "title": "Supernatural",
+    "mediatype": "show",
+    "imdb_id": "tt0460681",
+    "release_year": 2005
+  },
+  {
+    "id": 222766,
     "rank": 11,
+    "adult": 0,
+    "title": "The Day of the Jackal",
+    "mediatype": "show",
+    "imdb_id": "tt24053860",
+    "release_year": 2024
+  },
+  {
+    "id": 73586,
+    "rank": 12,
     "adult": 0,
     "title": "Yellowstone",
     "mediatype": "show",
     "imdb_id": "tt4236770",
     "release_year": 2018
-  },
-  {
-    "id": 48891,
-    "rank": 12,
-    "adult": 0,
-    "title": "Brooklyn Nine-Nine",
-    "mediatype": "show",
-    "imdb_id": "tt2467372",
-    "release_year": 2013
   },
   {
     "id": 1667,
@@ -117,35 +117,17 @@
     "release_year": 1975
   },
   {
-    "id": 4414,
+    "id": 48891,
     "rank": 14,
     "adult": 0,
-    "title": "Highlander: The Series",
+    "title": "Brooklyn Nine-Nine",
     "mediatype": "show",
-    "imdb_id": "tt0103442",
-    "release_year": 1992
-  },
-  {
-    "id": 65708,
-    "rank": 15,
-    "adult": 0,
-    "title": "Taboo",
-    "mediatype": "show",
-    "imdb_id": "tt3647998",
-    "release_year": 2017
-  },
-  {
-    "id": 2734,
-    "rank": 16,
-    "adult": 0,
-    "title": "Law & Order: Special Victims Unit",
-    "mediatype": "show",
-    "imdb_id": "tt0203259",
-    "release_year": 1999
+    "imdb_id": "tt2467372",
+    "release_year": 2013
   },
   {
     "id": 201834,
-    "rank": 17,
+    "rank": 15,
     "adult": 0,
     "title": "ted",
     "mediatype": "show",
@@ -154,7 +136,7 @@
   },
   {
     "id": 8592,
-    "rank": 18,
+    "rank": 16,
     "adult": 0,
     "title": "Parks and Recreation",
     "mediatype": "show",
@@ -162,21 +144,39 @@
     "release_year": 2009
   },
   {
-    "id": 52,
-    "rank": 19,
+    "id": 49010,
+    "rank": 17,
     "adult": 0,
-    "title": "That '70s Show",
+    "title": "The Fall",
     "mediatype": "show",
-    "imdb_id": "tt0165598",
-    "release_year": 1998
+    "imdb_id": "tt2294189",
+    "release_year": 2013
   },
   {
-    "id": 1663,
+    "id": 41692,
+    "rank": 18,
+    "adult": 0,
+    "title": "Lonesome Dove",
+    "mediatype": "show",
+    "imdb_id": "tt0096639",
+    "release_year": 1989
+  },
+  {
+    "id": 43982,
+    "rank": 19,
+    "adult": 0,
+    "title": "Line of Duty",
+    "mediatype": "show",
+    "imdb_id": "tt2303687",
+    "release_year": 2012
+  },
+  {
+    "id": 18347,
     "rank": 20,
     "adult": 0,
-    "title": "The Six Million Dollar Man",
+    "title": "Community",
     "mediatype": "show",
-    "imdb_id": "tt0071054",
-    "release_year": 1974
+    "imdb_id": "tt1439629",
+    "release_year": 2009
   }
 ]
