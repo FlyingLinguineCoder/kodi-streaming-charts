@@ -27,17 +27,8 @@
     "release_year": 2000
   },
   {
-    "id": 273247,
-    "rank": 4,
-    "adult": 0,
-    "title": "The Lowdown",
-    "mediatype": "show",
-    "imdb_id": "tt31289994",
-    "release_year": 2025
-  },
-  {
     "id": 287238,
-    "rank": 5,
+    "rank": 4,
     "adult": 0,
     "title": "Furious",
     "mediatype": "show",
@@ -45,62 +36,17 @@
     "release_year": 2026
   },
   {
-    "id": 125935,
-    "rank": 6,
+    "id": 273247,
+    "rank": 5,
     "adult": 0,
-    "title": "Abbott Elementary",
+    "title": "The Lowdown",
     "mediatype": "show",
-    "imdb_id": "tt14218830",
-    "release_year": 2021
-  },
-  {
-    "id": 291084,
-    "rank": 7,
-    "adult": 0,
-    "title": "Best Medicine",
-    "mediatype": "show",
-    "imdb_id": "tt36885662",
-    "release_year": 2026
-  },
-  {
-    "id": 308762,
-    "rank": 8,
-    "adult": 0,
-    "title": "Crime in Progress",
-    "mediatype": "show",
-    "imdb_id": "tt39219780",
-    "release_year": 2026
-  },
-  {
-    "id": 1457,
-    "rank": 9,
-    "adult": 0,
-    "title": "Pride and Prejudice",
-    "mediatype": "show",
-    "imdb_id": "tt0112130",
-    "release_year": 1995
-  },
-  {
-    "id": 275139,
-    "rank": 10,
-    "adult": 0,
-    "title": "Phony",
-    "mediatype": "show",
-    "imdb_id": "tt21952924",
-    "release_year": 2026
-  },
-  {
-    "id": 5920,
-    "rank": 11,
-    "adult": 0,
-    "title": "The Mentalist",
-    "mediatype": "show",
-    "imdb_id": "tt1196946",
-    "release_year": 2008
+    "imdb_id": "tt31289994",
+    "release_year": 2025
   },
   {
     "id": 260458,
-    "rank": 12,
+    "rank": 6,
     "adult": 0,
     "title": "Adults",
     "mediatype": "show",
@@ -108,31 +54,84 @@
     "release_year": 2025
   },
   {
-    "id": 456,
-    "rank": 13,
+    "id": 1457,
+    "rank": 7,
     "adult": 0,
-    "title": "The Simpsons",
+    "title": "Pride and Prejudice",
     "mediatype": "show",
-    "imdb_id": "tt0096697",
-    "release_year": 1989
+    "imdb_id": "tt0112130",
+    "release_year": 1995
   },
   {
-    "id": 295778,
-    "rank": 14,
+    "id": 234430,
+    "rank": 8,
     "adult": 0,
-    "title": "Scrubs",
+    "title": "A Christmas Carol",
     "mediatype": "show",
-    "imdb_id": "tt40197357",
+    "imdb_id": "tt7686464"
+  },
+  {
+    "id": 275139,
+    "rank": 9,
+    "adult": 0,
+    "title": "Phony",
+    "mediatype": "show",
+    "imdb_id": "tt21952924",
     "release_year": 2026
   },
   {
+    "id": 291084,
+    "rank": 10,
+    "adult": 0,
+    "title": "Best Medicine",
+    "mediatype": "show",
+    "imdb_id": "tt36885662",
+    "release_year": 2026
+  },
+  {
+    "id": 79744,
+    "rank": 11,
+    "adult": 0,
+    "title": "The Rookie",
+    "mediatype": "show",
+    "imdb_id": "tt7587890",
+    "release_year": 2018
+  },
+  {
     "id": 815,
-    "rank": 15,
+    "rank": 12,
     "adult": 0,
     "title": "Peep Show",
     "mediatype": "show",
     "imdb_id": "tt0387764",
     "release_year": 2003
+  },
+  {
+    "id": 125935,
+    "rank": 13,
+    "adult": 0,
+    "title": "Abbott Elementary",
+    "mediatype": "show",
+    "imdb_id": "tt14218830",
+    "release_year": 2021
+  },
+  {
+    "id": 5920,
+    "rank": 14,
+    "adult": 0,
+    "title": "The Mentalist",
+    "mediatype": "show",
+    "imdb_id": "tt1196946",
+    "release_year": 2008
+  },
+  {
+    "id": 308762,
+    "rank": 15,
+    "adult": 0,
+    "title": "Crime in Progress",
+    "mediatype": "show",
+    "imdb_id": "tt39219780",
+    "release_year": 2026
   },
   {
     "id": 122066,
@@ -144,38 +143,39 @@
     "release_year": 2022
   },
   {
-    "id": 339503,
+    "id": 60622,
     "rank": 17,
     "adult": 0,
-    "title": "The Circle",
+    "title": "Fargo",
     "mediatype": "show",
-    "imdb_id": "tt49910378",
-    "release_year": 2026
+    "imdb_id": "tt2802850",
+    "release_year": 2014
   },
   {
-    "id": 39269,
+    "id": 136315,
     "rank": 18,
     "adult": 0,
-    "title": "Scandal",
+    "title": "The Bear",
     "mediatype": "show",
-    "imdb_id": "tt1837576",
-    "release_year": 2012
+    "imdb_id": "tt14452776",
+    "release_year": 2022
+  },
+  {
+    "id": 456,
+    "rank": 19,
+    "adult": 0,
+    "title": "The Simpsons",
+    "mediatype": "show",
+    "imdb_id": "tt0096697",
+    "release_year": 1989
   },
   {
     "id": 208921,
-    "rank": 19,
+    "rank": 20,
     "adult": 0,
     "title": "Rivals",
     "mediatype": "show",
     "imdb_id": "tt21906238",
     "release_year": 2024
-  },
-  {
-    "id": 234430,
-    "rank": 20,
-    "adult": 0,
-    "title": "A Christmas Carol",
-    "mediatype": "show",
-    "imdb_id": "tt7686464"
   }
 ]
