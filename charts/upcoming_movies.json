@@ -1,41 +1,5 @@
 [
   {
-    "id": 1403676,
-    "title": "April X",
-    "mediatype": "movie",
-    "premiere_date": "2026-12-18",
-    "services": [
-      "max"
-    ],
-    "source": "https://www.pubt.io/view/ADDAB118B827B76F7BD6389E4DB527462DF3265A",
-    "description": "When his twin sister April goes missing, Bax searches every corner of their futuristic, post-Soviet cityscape to find her, ultimately descending into madness.\n\nU.S. subscription premiere on HBO Max, December 18, 2026.",
-    "rank": 1
-  },
-  {
-    "id": 1227877,
-    "title": "I Love Boosters",
-    "mediatype": "movie",
-    "premiere_date": "2026-12-18",
-    "services": [
-      "hulu"
-    ],
-    "source": "https://press.hulu.com/schedule/december-2026/",
-    "description": "A group of shoplifters take aim at a cutthroat fashion maven by stealing from her stores and reselling them at a lower price — what they call 'fashion-forward philanthropy'.\n\nU.S. subscription premiere on Hulu, December 18, 2026.",
-    "rank": 2
-  },
-  {
-    "id": 940009,
-    "title": "Ray Gunn",
-    "mediatype": "movie",
-    "premiere_date": "2026-12-18",
-    "services": [
-      "netflix"
-    ],
-    "source": "https://whentostream.com/heres-whats-streaming-on-netflix-in-december-2026/",
-    "description": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.\n\nU.S. subscription premiere on Netflix, December 18, 2026.",
-    "rank": 3
-  },
-  {
     "id": 1827575,
     "title": "Untold: One Giant Upset",
     "mediatype": "movie",
@@ -45,7 +9,7 @@
     ],
     "source": "https://whentostream.com/heres-whats-streaming-on-netflix-in-december-2026/",
     "description": "The story of the greatest upset in Super Bowl history as the New York Giants defeated the undefeated New England Patriots in Super Bowl XLII.\n\nU.S. subscription premiere on Netflix, December 21, 2026.",
-    "rank": 4
+    "rank": 1
   },
   {
     "id": 1607127,
@@ -59,7 +23,7 @@
     "description": "Navy Seal Jake Harris must stop a team of mercenaries, led by his disillusioned former comrade, from disabling the US missile defense network.\n\nU.S. subscription premiere on Netflix, December 22, 2026.",
     "verification": "us-svod",
     "corroboration": "https://www.whats-on-netflix.com/news/one-last-shot-scott-adkins-netflix-release-date/",
-    "rank": 5
+    "rank": 2
   },
   {
     "id": 1284046,
@@ -71,7 +35,7 @@
     ],
     "source": "https://www.pubt.io/view/ADDAB118B827B76F7BD6389E4DB527462DF3265A",
     "description": "When a rogue squad of genetically engineered super soldiers break loose in the desert, a badass Army sniper must unleash hell to protect her young daughter.\n\nU.S. subscription premiere on HBO Max, December 22, 2026.",
-    "rank": 6
+    "rank": 3
   },
   {
     "id": 1457866,
@@ -83,7 +47,7 @@
     ],
     "source": "https://whentostream.com/heres-whats-streaming-on-netflix-in-december-2026/",
     "description": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and…\n\nU.S. subscription premiere on Netflix, December 23, 2026.",
-    "rank": 7
+    "rank": 4
   },
   {
     "id": 1124142,
@@ -95,7 +59,7 @@
     ],
     "source": "https://press.hulu.com/schedule/december-2026/",
     "description": "Deep within the backwoods of rural Oklahoma, charismatic and musically gifted Amziah King herds a bluegrass-playing band of misfits while overseeing the premier honey-making operation in town. When Amziah’s estranged foster daughter unexpectedly returns, Amziah leaps at the possibility to renew connection and create a family business. But the honey game is ruthless, and Amziah’s…\n\nU.S. subscription premiere on Hulu, December 27, 2026.",
-    "rank": 8
+    "rank": 5
   },
   {
     "id": 1766439,
@@ -107,7 +71,7 @@
     ],
     "source": "https://whentostream.com/heres-whats-streaming-on-netflix-in-december-2026/",
     "description": "Marine biologist Angela Ziltener spends years studying wild dolphins in Egypt's Red Sea, revealing their social relationships, remarkable behavior, and bonds with humans.\n\nU.S. subscription premiere on Netflix, December 28, 2026.",
-    "rank": 9
+    "rank": 6
   },
   {
     "id": 1226699,
@@ -121,7 +85,7 @@
     "description": "Two codependent best friends living paycheck to paycheck and bong rip to bong rip get caught in a case of mistaken identity that throws their lives into chaos.\n\nU.S. subscription premiere on Hulu, January 2, 2027.",
     "verification": "us-svod",
     "corroboration": "https://press.disneyplus.com/news/next-on-disney-plus-january-2027",
-    "rank": 10
+    "rank": 7
   },
   {
     "id": 1596318,
@@ -135,7 +99,7 @@
     "description": "A celebration of girlhood and the complexities that come with it, Cookie Queens is a coming-of-age story about the joys, pressures, and tensions woven into one of America’s most cherished rituals: Girl Scout Cookie season.\n\nU.S. subscription premiere on Paramount+, January 6, 2027.",
     "verification": "us-svod",
     "corroboration": "https://www.movieinsider.com/movies/january/2027/6",
-    "rank": 11
+    "rank": 8
   },
   {
     "id": 1506509,
@@ -149,7 +113,7 @@
     "description": "Naomi and Nick are a couple who are about to get married and live happily ever after except for one thing: They’ve fallen completely out of love. With the wedding rapidly approaching and its pressure mounting, they both resolve to secretly push the other into calling off the wedding using all means at their disposal…\n\nU.S. subscription premiere on Prime Video, January 6, 2027.",
     "verification": "us-svod",
     "corroboration": "https://www.galaxymovies.app/api/streaming-changes?provider=all",
-    "rank": 12
+    "rank": 9
   },
   {
     "id": 701244,
@@ -161,7 +125,7 @@
     ],
     "source": "https://www.netflix.com/tudum/articles/the-take-release-date-cast-news",
     "description": "A bank guard, a teller and a master thief play a deadly game of cons and double-crosses.\n\nU.S. subscription premiere on Netflix, January 15, 2027.",
-    "rank": 13
+    "rank": 10
   },
   {
     "id": 1058424,
@@ -175,7 +139,7 @@
     "description": "In the remote South Korean village of Hope Harbor, police chief Bum-seok and officer Sung-ae are called to investigate a mysterious creature wreaking havoc on the community. But all is not as it seems, and perceptions can be misleading. What begins as ignorance plants the seed of disaster, escalating through human conflict into a tragedy…\n\nU.S. subscription premiere on Hulu, January 22, 2027.",
     "verification": "us-svod",
     "corroboration": "https://press.disneyplus.com/news/next-on-disney-plus-january-2027",
-    "rank": 14
+    "rank": 11
   },
   {
     "id": 1401459,
@@ -189,7 +153,7 @@
     "description": "Following the deaths of Mihai's parents, Mihai and Lisbet Gheorghiu leave their life behind in Romania and move with their children to a remote village in Norway, hoping to rebuild their lives near Lisbet's family. There, they grow close to their neighbors, the Halbergs, whose warmth gives them hope for a fresh start. But the…\n\nU.S. subscription premiere on Hulu, January 29, 2027.",
     "verification": "us-svod",
     "corroboration": "https://press.disneyplus.com/news/next-on-disney-plus-january-2027",
-    "rank": 15
+    "rank": 12
   },
   {
     "id": 1485292,
@@ -201,6 +165,6 @@
     ],
     "source": "https://www.apple.com/tv-pr/news/2026/10/apple-original-films-unveils-title-and-release-date-for-first-ever-fully-authorized-fleetwood-mac-documentary-fleetwood-mac-the-chain/",
     "description": "Fleetwood Mac reflects on their fortuitous meeting in 1974 and the uncompromising 50-plus-year history that’s followed, from their record-breaking recordings and tours — including never-before-seen footage, exclusive new interviews, and archival interviews — through to today. Explore how the band's trials and tribulations, personal resilience, and musical dexterity combined to create songs that have not…\n\nU.S. subscription premiere on Apple TV+, January 29, 2027.",
-    "rank": 16
+    "rank": 13
   }
 ]
