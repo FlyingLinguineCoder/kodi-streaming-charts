@@ -1,101 +1,5 @@
 [
   {
-    "id": 340391,
-    "title": "Chiranjeevi's Megaverse",
-    "mediatype": "show",
-    "premiere_date": "2026-12-18",
-    "premiere_type": "series",
-    "season": 1,
-    "services": [
-      "netflix"
-    ],
-    "description": "Megastar Chiranjeevi hosts icons across generations for candid conversations, then rewinds with AI companion Siru to the stories behind the headlines.\n\nNew series listed for Netflix on December 18, 2026. Schedule from TVmaze; U.S. streaming availability not independently verified.",
-    "source": "https://www.tvmaze.com/episodes/3861904/chiranjeevis-megaverse-1x01-tba",
-    "verification": "tvmaze_schedule_us_unverified",
-    "imdb_id": "tt50276390",
-    "rank": 1
-  },
-  {
-    "id": 296244,
-    "title": "Frisco King",
-    "mediatype": "show",
-    "premiere_date": "2026-12-18",
-    "premiere_type": "series",
-    "season": 1,
-    "services": [
-      "paramount-plus"
-    ],
-    "description": "Frisco King follows seasoned New Orleans gangster Lee Washington as he lands in Frisco, Texas, and discovers a hustler's playground hidden beneath the polished surface of American suburbia. Recruiting an ambitious protégé, a loyal driver, and a growing network of eccentric partners, Lee transforms small hustles into big business. But, every new score raises the…\n\nNew series listed for Paramount+ on December 18, 2026. Schedule from TVmaze; U.S. streaming availability not independently verified.",
-    "source": "https://www.tvmaze.com/episodes/3789730/frisco-king-1x01-spend-a-night-in",
-    "verification": "tvmaze_schedule_us_unverified",
-    "imdb_id": "tt37196475",
-    "rank": 2
-  },
-  {
-    "id": 305520,
-    "title": "Living the Dream",
-    "mediatype": "show",
-    "premiere_date": "2026-12-18",
-    "premiere_type": "series",
-    "season": 1,
-    "services": [
-      "netflix"
-    ],
-    "description": "Following best friends Des and Ray, a pair of guys who think they should have made it by now, but are stuck working at a save-the-planet company called Ecofood. They must navigate awkward workplace romance, HR blunders, directives from the L.A. office and Ray's dad's disapproval.\n\nNew series listed for Netflix on December 18, 2026. Schedule from TVmaze; U.S. streaming availability not independently verified.",
-    "source": "https://www.tvmaze.com/episodes/3824935/living-the-dream-1x01-tba",
-    "verification": "tvmaze_schedule_us_unverified",
-    "imdb_id": "tt38935871",
-    "rank": 3
-  },
-  {
-    "id": 112922,
-    "title": "LOL: Si te ríes, pierdes",
-    "mediatype": "show",
-    "premiere_date": "2026-12-18",
-    "premiere_type": "season",
-    "season": 3,
-    "services": [
-      "amazon-prime-video"
-    ],
-    "description": "10 comedians face off for six hours in a row to keep a straight face, trying to make their opponents laugh.\n\nSeason 3 listed for Prime Video on December 18, 2026. Schedule from TVmaze; U.S. streaming availability not independently verified.",
-    "source": "https://www.tvmaze.com/episodes/3838792/lol-si-te-ries-pierdes-3x01-tba",
-    "verification": "tvmaze_schedule_us_unverified",
-    "imdb_id": "tt13189134",
-    "rank": 4
-  },
-  {
-    "id": 209504,
-    "title": "Maestro",
-    "mediatype": "show",
-    "premiere_date": "2026-12-18",
-    "premiere_type": "season",
-    "season": 4,
-    "services": [
-      "netflix"
-    ],
-    "description": "A musician goes to lead a festival on a scenic island, where he begins an unexpected romance and finds himself entwined in other people's problems.\n\nSeason 4 listed for Netflix on December 18, 2026. Schedule from TVmaze; U.S. streaming availability not independently verified.",
-    "source": "https://www.tvmaze.com/episodes/3861884/maestro-4x01-tba",
-    "verification": "tvmaze_schedule_us_unverified",
-    "imdb_id": "tt16447750",
-    "rank": 5
-  },
-  {
-    "id": 342511,
-    "title": "Raising The Cannons",
-    "mediatype": "show",
-    "premiere_date": "2026-12-18",
-    "premiere_type": "series",
-    "season": 1,
-    "services": [
-      "netflix"
-    ],
-    "description": "Nick Cannon is pulling back the curtain like never before. This series dives deep past the headlines and inside his intricate world: twelve kids, six different moms, a booming career and ongoing health battles. See how he navigates his wild, blended family with humor, vulnerability and a genuine commitment to the Cannon family name, with…\n\nNew series listed for Netflix on December 18, 2026. Schedule from TVmaze; U.S. streaming availability not independently verified.",
-    "source": "https://www.tvmaze.com/episodes/3824292/raising-the-cannons-1x01-episode-1",
-    "verification": "tvmaze_schedule_us_unverified",
-    "imdb_id": "tt43098190",
-    "rank": 6
-  },
-  {
     "id": 136342,
     "title": "Disney Twisted-Wonderland: The Animation",
     "mediatype": "show",
@@ -109,7 +13,7 @@
     "source": "https://www.tvmaze.com/episodes/3799919/disney-twisted-wonderland-the-animation-2x01-tba",
     "verification": "tvmaze_schedule_us_unverified",
     "imdb_id": "tt28306749",
-    "rank": 7
+    "rank": 1
   },
   {
     "id": 82596,
@@ -125,7 +29,7 @@
     "source": "https://www.tvmaze.com/episodes/3716058/emily-in-paris-6x01-tba",
     "verification": "tvmaze_schedule_us_unverified",
     "imdb_id": "tt8962124",
-    "rank": 8
+    "rank": 2
   },
   {
     "id": 224377,
@@ -141,7 +45,7 @@
     "source": "https://www.tvmaze.com/episodes/3581384/harry-potter-1x01-tba",
     "verification": "tvmaze_schedule_us_unverified",
     "imdb_id": "tt13918446",
-    "rank": 9
+    "rank": 3
   },
   {
     "id": 224021,
@@ -157,7 +61,7 @@
     "source": "https://www.tvmaze.com/episodes/3824191/aremorden-2x01-episode-1",
     "verification": "tvmaze_schedule_us_unverified",
     "imdb_id": "tt23664162",
-    "rank": 10
+    "rank": 4
   },
   {
     "id": 293691,
@@ -173,7 +77,7 @@
     "source": "https://www.tvmaze.com/episodes/3824314/one-night-in-idaho-the-college-murders-2x01-episode-1",
     "verification": "tvmaze_schedule_us_unverified",
     "imdb_id": "tt32810392",
-    "rank": 11
+    "rank": 5
   },
   {
     "id": 277010,
@@ -189,7 +93,7 @@
     "source": "https://www.tvmaze.com/episodes/3812053/the-later-daters-2x01-tba",
     "verification": "tvmaze_schedule_us_unverified",
     "imdb_id": "tt34599590",
-    "rank": 12
+    "rank": 6
   },
   {
     "id": 243200,
@@ -205,7 +109,7 @@
     "source": "https://www.tvmaze.com/episodes/3797246/animal-2x01-tba",
     "verification": "tvmaze_schedule_us_unverified",
     "imdb_id": "tt30817086",
-    "rank": 13
+    "rank": 7
   },
   {
     "id": 217745,
@@ -221,7 +125,7 @@
     "source": "https://www.tvmaze.com/episodes/3843096/lol-qui-rira-le-dernier-5x01-tba",
     "verification": "tvmaze_schedule_us_unverified",
     "imdb_id": "tt23058150",
-    "rank": 14
+    "rank": 8
   },
   {
     "id": 344580,
@@ -237,7 +141,7 @@
     "source": "https://www.tvmaze.com/episodes/3844364/mark-robers-schooled-1x01-episode-1",
     "verification": "tvmaze_schedule_us_unverified",
     "imdb_id": "tt37961042",
-    "rank": 15
+    "rank": 9
   },
   {
     "id": 249037,
@@ -253,7 +157,7 @@
     "source": "https://www.tvmaze.com/episodes/3778067/the-twin-1x01-episode-1",
     "verification": "tvmaze_schedule_us_unverified",
     "imdb_id": "tt30495117",
-    "rank": 16
+    "rank": 10
   },
   {
     "id": 286867,
@@ -269,7 +173,7 @@
     "source": "https://www.tvmaze.com/episodes/3841074/too-hot-to-handle-italia-2x01-tba",
     "verification": "tvmaze_schedule_us_unverified",
     "imdb_id": "tt36255016",
-    "rank": 17
+    "rank": 11
   },
   {
     "id": 4656,
@@ -285,7 +189,7 @@
     "source": "https://www.tvmaze.com/episodes/3803425/wwe-monday-night-raw-34x01-1754-frost-bank-center-in-san-antonio-tx",
     "verification": "tvmaze_schedule_us_unverified",
     "imdb_id": "tt0185103",
-    "rank": 18
+    "rank": 12
   },
   {
     "id": 245684,
@@ -301,7 +205,7 @@
     "source": "https://www.tvmaze.com/episodes/3855229/culinary-class-wars-3x01-episode-1",
     "verification": "tvmaze_schedule_us_unverified",
     "imdb_id": "tt33040785",
-    "rank": 19
+    "rank": 13
   },
   {
     "id": 248334,
@@ -317,7 +221,7 @@
     "source": "https://www.tvmaze.com/episodes/3833105/portraits-of-delusion-1x01-episode-1",
     "verification": "tvmaze_schedule_us_unverified",
     "imdb_id": "tt39028237",
-    "rank": 20
+    "rank": 14
   },
   {
     "id": 290825,
@@ -333,7 +237,7 @@
     "source": "https://www.tvmaze.com/episodes/3770752/the-wanted-man-1x01-tba",
     "verification": "tvmaze_schedule_us_unverified",
     "imdb_id": "tt36842987",
-    "rank": 21
+    "rank": 15
   },
   {
     "id": 307913,
@@ -349,7 +253,7 @@
     "source": "https://www.tvmaze.com/episodes/3823998/canada-shore-2x01-episode-1",
     "verification": "tvmaze_schedule_us_unverified",
     "imdb_id": "tt39093331",
-    "rank": 22
+    "rank": 16
   },
   {
     "id": 310295,
@@ -365,7 +269,7 @@
     "source": "https://www.tvmaze.com/episodes/3855538/poser-1x01-episode-1",
     "verification": "tvmaze_schedule_us_unverified",
     "imdb_id": "tt38556610",
-    "rank": 23
+    "rank": 17
   },
   {
     "id": 250307,
@@ -381,7 +285,7 @@
     "source": "https://www.tvmaze.com/episodes/3835089/the-pitt-3x01-tba",
     "verification": "tvmaze_schedule_us_unverified",
     "imdb_id": "tt31938062",
-    "rank": 24
+    "rank": 18
   },
   {
     "id": 321109,
@@ -397,7 +301,7 @@
     "source": "https://www.tvmaze.com/episodes/3855576/dads-house-1x01-episode-1",
     "verification": "tvmaze_schedule_us_unverified",
     "imdb_id": "tt42205480",
-    "rank": 25
+    "rank": 19
   },
   {
     "id": 341168,
@@ -413,7 +317,7 @@
     "source": "https://www.tvmaze.com/episodes/3805326/kaleb-off-the-farm-1x01-episode-1",
     "verification": "tvmaze_schedule_us_unverified",
     "imdb_id": "tt49932124",
-    "rank": 26
+    "rank": 20
   },
   {
     "id": 243214,
@@ -429,7 +333,7 @@
     "source": "https://www.tvmaze.com/episodes/3805146/criminal-1x01-episode-1",
     "verification": "tvmaze_schedule_us_unverified",
     "imdb_id": "tt27493572",
-    "rank": 27
+    "rank": 21
   },
   {
     "id": 138503,
@@ -445,7 +349,7 @@
     "source": "https://www.tvmaze.com/episodes/3784253/your-friendly-neighborhood-spider-man-2x01-tba",
     "verification": "tvmaze_schedule_us_unverified",
     "imdb_id": "tt16027074",
-    "rank": 28
+    "rank": 22
   },
   {
     "id": 108545,
@@ -461,7 +365,7 @@
     "source": "https://www.tvmaze.com/episodes/3823004/3-body-problem-2x01-tba",
     "verification": "tvmaze_schedule_us_unverified",
     "imdb_id": "tt13016388",
-    "rank": 29
+    "rank": 23
   },
   {
     "id": 342613,
@@ -477,7 +381,7 @@
     "source": "https://www.tvmaze.com/episodes/3824804/grown-ups-1x01-episode-1",
     "verification": "tvmaze_schedule_us_unverified",
     "imdb_id": "tt31806039",
-    "rank": 30
+    "rank": 24
   },
   {
     "id": 215943,
@@ -493,7 +397,7 @@
     "source": "https://www.tvmaze.com/episodes/3824015/the-traitors-6x01-tba",
     "verification": "tvmaze_schedule_us_unverified",
     "imdb_id": "tt15557874",
-    "rank": 31
+    "rank": 25
   },
   {
     "id": 97951,
@@ -509,7 +413,7 @@
     "source": "https://www.tvmaze.com/episodes/3793777/mayor-of-kingstown-5x01-episode-1",
     "verification": "tvmaze_schedule_us_unverified",
     "imdb_id": "tt11712058",
-    "rank": 32
+    "rank": 26
   },
   {
     "id": 4419,
@@ -525,7 +429,7 @@
     "source": "https://www.tvmaze.com/episodes/3826621/real-time-with-bill-maher-25x01-tba",
     "verification": "tvmaze_schedule_us_unverified",
     "imdb_id": "tt0350448",
-    "rank": 33
+    "rank": 27
   },
   {
     "id": 225180,
@@ -541,7 +445,7 @@
     "source": "https://www.tvmaze.com/episodes/3803675/blue-eye-samurai-2x01-episode-1",
     "verification": "tvmaze_schedule_us_unverified",
     "imdb_id": "tt13309742",
-    "rank": 34
+    "rank": 28
   },
   {
     "id": 114461,
@@ -557,7 +461,7 @@
     "source": "https://www.tvmaze.com/episodes/3700733/ahsoka-2x01-tba",
     "verification": "tvmaze_schedule_us_unverified",
     "imdb_id": "tt13622776",
-    "rank": 35
+    "rank": 29
   },
   {
     "id": 285887,
@@ -573,7 +477,7 @@
     "source": "https://www.tvmaze.com/episodes/3784606/bloodaxe-1x01-tba",
     "verification": "tvmaze_schedule_us_unverified",
     "imdb_id": "tt36048621",
-    "rank": 36
+    "rank": 30
   },
   {
     "id": 131013,
@@ -589,7 +493,7 @@
     "source": "https://www.tvmaze.com/episodes/3843042/the-ms-pat-show-6x01-tba",
     "verification": "tvmaze_schedule_us_unverified",
     "imdb_id": "tt5960322",
-    "rank": 37
+    "rank": 31
   },
   {
     "id": 117581,
@@ -605,7 +509,7 @@
     "source": "https://www.tvmaze.com/episodes/3286925/ginny-georgia-4x01-tba",
     "verification": "tvmaze_schedule_us_unverified",
     "imdb_id": "tt10813940",
-    "rank": 38
+    "rank": 32
   },
   {
     "id": 296114,
@@ -621,7 +525,7 @@
     "source": "https://www.tvmaze.com/episodes/3823983/los-secretos-de-la-cortesana-1x01-episodio-1",
     "verification": "tvmaze_schedule_us_unverified",
     "imdb_id": "tt37582710",
-    "rank": 39
+    "rank": 33
   },
   {
     "id": 215528,
@@ -637,7 +541,7 @@
     "source": "https://www.tvmaze.com/episodes/3684047/neuromancer-1x01-tba",
     "verification": "tvmaze_schedule_us_unverified",
     "imdb_id": "tt31512174",
-    "rank": 40
+    "rank": 34
   },
   {
     "id": 157950,
@@ -653,7 +557,7 @@
     "source": "https://www.tvmaze.com/episodes/3855689/ncis-sydney-4x01-leave-no-one-behind",
     "verification": "tvmaze_schedule_us_unverified",
     "imdb_id": "tt18258908",
-    "rank": 41
+    "rank": 35
   },
   {
     "id": 320582,
@@ -669,7 +573,23 @@
     "source": "https://www.tvmaze.com/episodes/3815269/shes-fine-1x01-episode-1",
     "verification": "tvmaze_schedule_us_unverified",
     "imdb_id": "tt42027157",
-    "rank": 42
+    "rank": 36
+  },
+  {
+    "id": 307534,
+    "title": "Free Bert",
+    "mediatype": "show",
+    "premiere_date": "2027-01-28",
+    "premiere_type": "season",
+    "season": 2,
+    "services": [
+      "netflix"
+    ],
+    "description": "A gloriously messy dad and his equally unfiltered family cause chaos when they try to fit in with the snobby families at their fancy new school.\n\nSeason 2 listed for Netflix on January 28, 2027. Schedule from TVmaze; U.S. streaming availability not independently verified.",
+    "source": "https://www.tvmaze.com/episodes/3868021/free-bert-2x01-episode-1",
+    "verification": "tvmaze_schedule_us_unverified",
+    "imdb_id": "tt37449205",
+    "rank": 37
   },
   {
     "id": 111474,
@@ -685,7 +605,7 @@
     "source": "https://www.tvmaze.com/episodes/3855033/gabbys-dollhouse-15x01-episode-1",
     "verification": "tvmaze_schedule_us_unverified",
     "imdb_id": "tt9165438",
-    "rank": 43
+    "rank": 38
   },
   {
     "id": 241709,
@@ -701,7 +621,7 @@
     "source": "https://www.tvmaze.com/episodes/3842999/the-one-piece-1x01-episode-1",
     "verification": "tvmaze_schedule_us_unverified",
     "imdb_id": "tt30476502",
-    "rank": 44
+    "rank": 39
   },
   {
     "id": 209130,
@@ -717,7 +637,7 @@
     "source": "https://www.tvmaze.com/episodes/3822820/slumberkins-2x01-episode-1",
     "verification": "tvmaze_schedule_us_unverified",
     "imdb_id": "tt21942724",
-    "rank": 45
+    "rank": 40
   },
   {
     "id": 271053,
@@ -733,7 +653,7 @@
     "source": "https://www.tvmaze.com/episodes/3842971/i-love-la-2x01-tba",
     "verification": "tvmaze_schedule_us_unverified",
     "imdb_id": "tt33362589",
-    "rank": 46
+    "rank": 41
   },
   {
     "id": 291377,
@@ -749,7 +669,7 @@
     "source": "https://www.tvmaze.com/episodes/3776950/barbershop-1x01-episode-1",
     "verification": "tvmaze_schedule_us_unverified",
     "imdb_id": "tt36939928",
-    "rank": 47
+    "rank": 42
   },
   {
     "id": 289549,
@@ -765,7 +685,7 @@
     "source": "https://www.tvmaze.com/episodes/3784422/prodigies-1x01-episode-1",
     "verification": "tvmaze_schedule_us_unverified",
     "imdb_id": "tt36501178",
-    "rank": 48
+    "rank": 43
   },
   {
     "id": 116799,
@@ -781,7 +701,7 @@
     "source": "https://www.tvmaze.com/episodes/3867373/the-lincoln-lawyer-5x01-episode-1",
     "verification": "tvmaze_schedule_us_unverified",
     "imdb_id": "tt13833978",
-    "rank": 49
+    "rank": 44
   },
   {
     "id": 303506,
@@ -797,7 +717,7 @@
     "source": "https://www.tvmaze.com/episodes/3857121/en-el-circulo-del-asesino-1x01-episodio-1",
     "verification": "tvmaze_schedule_us_unverified",
     "imdb_id": "tt38754060",
-    "rank": 50
+    "rank": 45
   },
   {
     "id": 274395,
@@ -813,7 +733,7 @@
     "source": "https://www.tvmaze.com/episodes/3784062/the-land-1x01-episode-1",
     "verification": "tvmaze_schedule_us_unverified",
     "imdb_id": "tt33998048",
-    "rank": 51
+    "rank": 46
   },
   {
     "id": 95557,
@@ -829,7 +749,7 @@
     "source": "https://www.tvmaze.com/episodes/3824818/invincible-5x01-episode-1",
     "verification": "tvmaze_schedule_us_unverified",
     "imdb_id": "tt6741278",
-    "rank": 52
+    "rank": 47
   },
   {
     "id": 310113,
@@ -845,7 +765,7 @@
     "source": "https://www.tvmaze.com/episodes/3824842/oswald-1x01-episode-1",
     "verification": "tvmaze_schedule_us_unverified",
     "imdb_id": "tt37350717",
-    "rank": 53
+    "rank": 48
   },
   {
     "id": 247619,
@@ -861,7 +781,7 @@
     "source": "https://www.tvmaze.com/episodes/3809931/overcompensating-2x01-epsiode-1",
     "verification": "tvmaze_schedule_us_unverified",
     "imdb_id": "tt23488694",
-    "rank": 54
+    "rank": 49
   },
   {
     "id": 289730,
@@ -877,7 +797,7 @@
     "source": "https://www.tvmaze.com/episodes/3810379/the-age-of-innocence-1x01-episode-1",
     "verification": "tvmaze_schedule_us_unverified",
     "imdb_id": "tt36634723",
-    "rank": 55
+    "rank": 50
   },
   {
     "id": 156933,
@@ -893,7 +813,7 @@
     "source": "https://www.tvmaze.com/episodes/3825190/presumed-innocent-2x01-tba",
     "verification": "tvmaze_schedule_us_unverified",
     "imdb_id": "tt17677860",
-    "rank": 56
+    "rank": 51
   },
   {
     "id": 224372,
@@ -909,7 +829,7 @@
     "source": "https://www.tvmaze.com/episodes/3857936/a-knight-of-the-seven-kingdoms-2x01-episode-1",
     "verification": "tvmaze_schedule_us_unverified",
     "imdb_id": "tt27497448",
-    "rank": 57
+    "rank": 52
   },
   {
     "id": 239826,
@@ -925,7 +845,7 @@
     "source": "https://www.tvmaze.com/episodes/3842975/ballard-2x01-episode-1",
     "verification": "tvmaze_schedule_us_unverified",
     "imdb_id": "tt26676904",
-    "rank": 58
+    "rank": 53
   },
   {
     "id": 239362,
@@ -941,7 +861,7 @@
     "source": "https://www.tvmaze.com/episodes/3855365/krank-berlin-2x01-episode-1",
     "verification": "tvmaze_schedule_us_unverified",
     "imdb_id": "tt28529513",
-    "rank": 59
+    "rank": 54
   },
   {
     "id": 259878,
@@ -957,7 +877,23 @@
     "source": "https://www.tvmaze.com/episodes/3849108/vought-rising-1x01-tba",
     "verification": "tvmaze_schedule_us_unverified",
     "imdb_id": "tt33041431",
-    "rank": 60
+    "rank": 55
+  },
+  {
+    "id": 215092,
+    "title": "Machos Alfa",
+    "mediatype": "show",
+    "premiere_date": "2027-03-05",
+    "premiere_type": "season",
+    "season": 6,
+    "services": [
+      "netflix"
+    ],
+    "description": "Pedro, Luis, Raúl and Santi are four friends who feel a bit lost in the new world of empowered women, each trying to adjust in their own haphazard way.\n\nSeason 6 listed for Netflix on March 5, 2027. Schedule from TVmaze; U.S. streaming availability not independently verified.",
+    "source": "https://www.tvmaze.com/episodes/3868011/machos-alfa-6x01-episode-1",
+    "verification": "tvmaze_schedule_us_unverified",
+    "imdb_id": "tt18482892",
+    "rank": 56
   },
   {
     "id": 247767,
@@ -973,7 +909,7 @@
     "source": "https://www.tvmaze.com/episodes/3842265/the-studio-2x01-tba",
     "verification": "tvmaze_schedule_us_unverified",
     "imdb_id": "tt23649128",
-    "rank": 61
+    "rank": 57
   },
   {
     "id": 219080,
@@ -989,7 +925,7 @@
     "source": "https://www.tvmaze.com/episodes/3821300/the-mighty-nein-2x01-tba",
     "verification": "tvmaze_schedule_us_unverified",
     "imdb_id": "tt26453092",
-    "rank": 62
+    "rank": 58
   },
   {
     "id": 311947,
@@ -1005,7 +941,7 @@
     "source": "https://www.tvmaze.com/episodes/3844133/kennedy-1x01-episode-1",
     "verification": "tvmaze_schedule_us_unverified",
     "imdb_id": "tt30292738",
-    "rank": 63
+    "rank": 59
   },
   {
     "id": 90282,
@@ -1021,7 +957,7 @@
     "source": "https://www.tvmaze.com/episodes/3844099/the-morning-show-5x01-episode-1",
     "verification": "tvmaze_schedule_us_unverified",
     "imdb_id": "tt7203552",
-    "rank": 64
+    "rank": 60
   },
   {
     "id": 336605,
@@ -1037,7 +973,7 @@
     "source": "https://www.tvmaze.com/episodes/3855312/gabbys-dollhouse-makers-and-bakers-holiday-2x01-episode-1",
     "verification": "tvmaze_schedule_us_unverified",
     "imdb_id": "tt43610460",
-    "rank": 65
+    "rank": 61
   },
   {
     "id": 291368,
@@ -1053,6 +989,6 @@
     "source": "https://www.tvmaze.com/episodes/3842139/wild-things-1x01-tba",
     "verification": "tvmaze_schedule_us_unverified",
     "imdb_id": "tt23099476",
-    "rank": 66
+    "rank": 62
   }
 ]
