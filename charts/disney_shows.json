@@ -45,13 +45,13 @@
     "release_year": 1989
   },
   {
-    "id": 198178,
+    "id": 82728,
     "rank": 6,
     "adult": 0,
-    "title": "Wonder Man",
+    "title": "Bluey",
     "mediatype": "show",
-    "imdb_id": "tt21066182",
-    "release_year": 2026
+    "imdb_id": "tt7678620",
+    "release_year": 2018
   },
   {
     "id": 1416,
@@ -63,22 +63,22 @@
     "release_year": 2005
   },
   {
-    "id": 82728,
+    "id": 75219,
     "rank": 8,
     "adult": 0,
-    "title": "Bluey",
+    "title": "9-1-1",
     "mediatype": "show",
-    "imdb_id": "tt7678620",
+    "imdb_id": "tt7235466",
     "release_year": 2018
   },
   {
-    "id": 65334,
+    "id": 208569,
     "rank": 9,
     "adult": 0,
-    "title": "Miraculous: Tales of Ladybug & Cat Noir",
+    "title": "Will Trent",
     "mediatype": "show",
-    "imdb_id": "tt2580046",
-    "release_year": 2015
+    "imdb_id": "tt17543592",
+    "release_year": 2023
   },
   {
     "id": 306567,
@@ -90,26 +90,8 @@
     "release_year": 2026
   },
   {
-    "id": 208569,
-    "rank": 11,
-    "adult": 0,
-    "title": "Will Trent",
-    "mediatype": "show",
-    "imdb_id": "tt17543592",
-    "release_year": 2023
-  },
-  {
-    "id": 75219,
-    "rank": 12,
-    "adult": 0,
-    "title": "9-1-1",
-    "mediatype": "show",
-    "imdb_id": "tt7235466",
-    "release_year": 2018
-  },
-  {
     "id": 693,
-    "rank": 13,
+    "rank": 11,
     "adult": 0,
     "title": "Desperate Housewives",
     "mediatype": "show",
@@ -118,7 +100,7 @@
   },
   {
     "id": 67178,
-    "rank": 14,
+    "rank": 12,
     "adult": 0,
     "title": "Marvel's The Punisher",
     "mediatype": "show",
@@ -126,8 +108,44 @@
     "release_year": 2017
   },
   {
-    "id": 1685,
+    "id": 65334,
+    "rank": 13,
+    "adult": 0,
+    "title": "Miraculous: Tales of Ladybug & Cat Noir",
+    "mediatype": "show",
+    "imdb_id": "tt2580046",
+    "release_year": 2015
+  },
+  {
+    "id": 198178,
+    "rank": 14,
+    "adult": 0,
+    "title": "Wonder Man",
+    "mediatype": "show",
+    "imdb_id": "tt21066182",
+    "release_year": 2026
+  },
+  {
+    "id": 1558,
     "rank": 15,
+    "adult": 0,
+    "title": "Home Improvement",
+    "mediatype": "show",
+    "imdb_id": "tt0101120",
+    "release_year": 1991
+  },
+  {
+    "id": 2004,
+    "rank": 16,
+    "adult": 0,
+    "title": "Malcolm in the Middle",
+    "mediatype": "show",
+    "imdb_id": "tt0212671",
+    "release_year": 2000
+  },
+  {
+    "id": 1685,
+    "rank": 17,
     "adult": 0,
     "title": "Project Runway",
     "mediatype": "show",
@@ -135,17 +153,17 @@
     "release_year": 2004
   },
   {
-    "id": 1678,
-    "rank": 16,
+    "id": 83867,
+    "rank": 18,
     "adult": 0,
-    "title": "The Golden Girls",
+    "title": "Andor",
     "mediatype": "show",
-    "imdb_id": "tt0088526",
-    "release_year": 1985
+    "imdb_id": "tt9253284",
+    "release_year": 2022
   },
   {
     "id": 4556,
-    "rank": 17,
+    "rank": 19,
     "adult": 0,
     "title": "Scrubs",
     "mediatype": "show",
@@ -153,30 +171,12 @@
     "release_year": 2001
   },
   {
-    "id": 155631,
-    "rank": 18,
-    "adult": 0,
-    "title": "The Santa Clauses",
-    "mediatype": "show",
-    "imdb_id": "tt17047510",
-    "release_year": 2022
-  },
-  {
     "id": 138502,
-    "rank": 19,
+    "rank": 20,
     "adult": 0,
     "title": "X-Men '97",
     "mediatype": "show",
     "imdb_id": "tt16026746",
-    "release_year": 2024
-  },
-  {
-    "id": 138501,
-    "rank": 20,
-    "adult": 0,
-    "title": "Agatha All Along",
-    "mediatype": "show",
-    "imdb_id": "tt15571732",
     "release_year": 2024
   }
 ]

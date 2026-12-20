@@ -63,22 +63,22 @@
     "release_year": 2004
   },
   {
-    "id": 13673,
-    "rank": 8,
-    "adult": 0,
-    "title": "Christmas with the Kranks",
-    "mediatype": "movie",
-    "imdb_id": "tt0388419",
-    "release_year": 2004
-  },
-  {
     "id": 927,
-    "rank": 9,
+    "rank": 8,
     "adult": 0,
     "title": "Gremlins",
     "mediatype": "movie",
     "imdb_id": "tt0087363",
     "release_year": 1984
+  },
+  {
+    "id": 13673,
+    "rank": 9,
+    "adult": 0,
+    "title": "Christmas with the Kranks",
+    "mediatype": "movie",
+    "imdb_id": "tt0388419",
+    "release_year": 2004
   },
   {
     "id": 1101383,
@@ -126,17 +126,8 @@
     "release_year": 1940
   },
   {
-    "id": 1302904,
-    "rank": 15,
-    "adult": 0,
-    "title": "Practical Magic 2",
-    "mediatype": "movie",
-    "imdb_id": "tt32588798",
-    "release_year": 2026
-  },
-  {
     "id": 1329016,
-    "rank": 16,
+    "rank": 15,
     "adult": 0,
     "title": "Tony",
     "mediatype": "movie",
@@ -145,7 +136,7 @@
   },
   {
     "id": 671,
-    "rank": 17,
+    "rank": 16,
     "adult": 0,
     "title": "Harry Potter and the Philosopher's Stone",
     "mediatype": "movie",
@@ -153,22 +144,31 @@
     "release_year": 2001
   },
   {
-    "id": 1366,
-    "rank": 18,
-    "adult": 0,
-    "title": "Rocky",
-    "mediatype": "movie",
-    "imdb_id": "tt0075148",
-    "release_year": 1976
-  },
-  {
     "id": 120,
-    "rank": 19,
+    "rank": 17,
     "adult": 0,
     "title": "The Lord of the Rings: The Fellowship of the Ring",
     "mediatype": "movie",
     "imdb_id": "tt0120737",
     "release_year": 2001
+  },
+  {
+    "id": 1302904,
+    "rank": 18,
+    "adult": 0,
+    "title": "Practical Magic 2",
+    "mediatype": "movie",
+    "imdb_id": "tt32588798",
+    "release_year": 2026
+  },
+  {
+    "id": 1366,
+    "rank": 19,
+    "adult": 0,
+    "title": "Rocky",
+    "mediatype": "movie",
+    "imdb_id": "tt0075148",
+    "release_year": 1976
   },
   {
     "id": 1325734,

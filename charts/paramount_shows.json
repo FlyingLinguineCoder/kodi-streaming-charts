@@ -9,8 +9,17 @@
     "release_year": 2026
   },
   {
-    "id": 117488,
+    "id": 259909,
     "rank": 2,
+    "adult": 0,
+    "title": "Dexter: Resurrection",
+    "mediatype": "show",
+    "imdb_id": "tt33043892",
+    "release_year": 2025
+  },
+  {
+    "id": 117488,
+    "rank": 3,
     "adult": 0,
     "title": "Yellowjackets",
     "mediatype": "show",
@@ -19,21 +28,12 @@
   },
   {
     "id": 153312,
-    "rank": 3,
+    "rank": 4,
     "adult": 0,
     "title": "Tulsa King",
     "mediatype": "show",
     "imdb_id": "tt16358384",
     "release_year": 2022
-  },
-  {
-    "id": 259909,
-    "rank": 4,
-    "adult": 0,
-    "title": "Dexter: Resurrection",
-    "mediatype": "show",
-    "imdb_id": "tt33043892",
-    "release_year": 2025
   },
   {
     "id": 247718,
@@ -63,13 +63,13 @@
     "release_year": 2026
   },
   {
-    "id": 3475,
+    "id": 6357,
     "rank": 8,
     "adult": 0,
-    "title": "The L Word",
+    "title": "The Twilight Zone",
     "mediatype": "show",
-    "imdb_id": "tt0330251",
-    "release_year": 2004
+    "imdb_id": "tt0052520",
+    "release_year": 1959
   },
   {
     "id": 284736,
@@ -90,13 +90,13 @@
     "release_year": 2000
   },
   {
-    "id": 6357,
+    "id": 202297,
     "rank": 11,
     "adult": 0,
-    "title": "The Twilight Zone",
+    "title": "Fire Country",
     "mediatype": "show",
-    "imdb_id": "tt0052520",
-    "release_year": 1959
+    "imdb_id": "tt16098700",
+    "release_year": 2022
   },
   {
     "id": 2190,
@@ -108,8 +108,17 @@
     "release_year": 1997
   },
   {
-    "id": 126027,
+    "id": 113962,
     "rank": 13,
+    "adult": 0,
+    "title": "Lioness",
+    "mediatype": "show",
+    "imdb_id": "tt13111078",
+    "release_year": 2023
+  },
+  {
+    "id": 126027,
+    "rank": 14,
     "adult": 0,
     "title": "Ghosts",
     "mediatype": "show",
@@ -117,17 +126,35 @@
     "release_year": 2021
   },
   {
-    "id": 202297,
-    "rank": 14,
+    "id": 1920,
+    "rank": 15,
     "adult": 0,
-    "title": "Fire Country",
+    "title": "Twin Peaks",
     "mediatype": "show",
-    "imdb_id": "tt16098700",
-    "release_year": 2022
+    "imdb_id": "tt0098936",
+    "release_year": 1990
+  },
+  {
+    "id": 157741,
+    "rank": 16,
+    "adult": 0,
+    "title": "Landman",
+    "mediatype": "show",
+    "imdb_id": "tt14186672",
+    "release_year": 2024
+  },
+  {
+    "id": 1405,
+    "rank": 17,
+    "adult": 0,
+    "title": "Dexter",
+    "mediatype": "show",
+    "imdb_id": "tt0773262",
+    "release_year": 2006
   },
   {
     "id": 1972,
-    "rank": 15,
+    "rank": 18,
     "adult": 0,
     "title": "Battlestar Galactica",
     "mediatype": "show",
@@ -136,7 +163,7 @@
   },
   {
     "id": 58957,
-    "rank": 16,
+    "rank": 19,
     "adult": 0,
     "title": "Nathan for You",
     "mediatype": "show",
@@ -144,39 +171,12 @@
     "release_year": 2013
   },
   {
-    "id": 1920,
-    "rank": 17,
-    "adult": 0,
-    "title": "Twin Peaks",
-    "mediatype": "show",
-    "imdb_id": "tt0098936",
-    "release_year": 1990
-  },
-  {
-    "id": 113962,
-    "rank": 18,
-    "adult": 0,
-    "title": "Lioness",
-    "mediatype": "show",
-    "imdb_id": "tt13111078",
-    "release_year": 2023
-  },
-  {
-    "id": 157741,
-    "rank": 19,
-    "adult": 0,
-    "title": "Landman",
-    "mediatype": "show",
-    "imdb_id": "tt14186672",
-    "release_year": 2024
-  },
-  {
-    "id": 211288,
+    "id": 334470,
     "rank": 20,
     "adult": 0,
-    "title": "Tracker",
+    "title": "It Gets Worse",
     "mediatype": "show",
-    "imdb_id": "tt13875494",
-    "release_year": 2024
+    "imdb_id": "tt35926686",
+    "release_year": 2026
   }
 ]

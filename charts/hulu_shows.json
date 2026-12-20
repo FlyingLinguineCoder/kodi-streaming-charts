@@ -44,22 +44,22 @@
     "imdb_id": "tt7686464"
   },
   {
-    "id": 287238,
-    "rank": 6,
-    "adult": 0,
-    "title": "Furious",
-    "mediatype": "show",
-    "imdb_id": "tt36303968",
-    "release_year": 2026
-  },
-  {
     "id": 46533,
-    "rank": 7,
+    "rank": 6,
     "adult": 0,
     "title": "The Americans",
     "mediatype": "show",
     "imdb_id": "tt2149175",
     "release_year": 2013
+  },
+  {
+    "id": 287238,
+    "rank": 7,
+    "adult": 0,
+    "title": "Furious",
+    "mediatype": "show",
+    "imdb_id": "tt36303968",
+    "release_year": 2026
   },
   {
     "id": 14658,
@@ -71,26 +71,8 @@
     "release_year": 2000
   },
   {
-    "id": 815,
-    "rank": 9,
-    "adult": 0,
-    "title": "Peep Show",
-    "mediatype": "show",
-    "imdb_id": "tt0387764",
-    "release_year": 2003
-  },
-  {
-    "id": 260458,
-    "rank": 10,
-    "adult": 0,
-    "title": "Adults",
-    "mediatype": "show",
-    "imdb_id": "tt33049767",
-    "release_year": 2025
-  },
-  {
     "id": 291084,
-    "rank": 11,
+    "rank": 9,
     "adult": 0,
     "title": "Best Medicine",
     "mediatype": "show",
@@ -98,17 +80,26 @@
     "release_year": 2026
   },
   {
-    "id": 308762,
-    "rank": 12,
+    "id": 125935,
+    "rank": 10,
     "adult": 0,
-    "title": "Crime in Progress",
+    "title": "Abbott Elementary",
     "mediatype": "show",
-    "imdb_id": "tt39219780",
-    "release_year": 2026
+    "imdb_id": "tt14218830",
+    "release_year": 2021
+  },
+  {
+    "id": 260458,
+    "rank": 11,
+    "adult": 0,
+    "title": "Adults",
+    "mediatype": "show",
+    "imdb_id": "tt33049767",
+    "release_year": 2025
   },
   {
     "id": 5920,
-    "rank": 13,
+    "rank": 12,
     "adult": 0,
     "title": "The Mentalist",
     "mediatype": "show",
@@ -116,22 +107,31 @@
     "release_year": 2008
   },
   {
-    "id": 136315,
+    "id": 815,
+    "rank": 13,
+    "adult": 0,
+    "title": "Peep Show",
+    "mediatype": "show",
+    "imdb_id": "tt0387764",
+    "release_year": 2003
+  },
+  {
+    "id": 308762,
     "rank": 14,
+    "adult": 0,
+    "title": "Crime in Progress",
+    "mediatype": "show",
+    "imdb_id": "tt39219780",
+    "release_year": 2026
+  },
+  {
+    "id": 136315,
+    "rank": 15,
     "adult": 0,
     "title": "The Bear",
     "mediatype": "show",
     "imdb_id": "tt14452776",
     "release_year": 2022
-  },
-  {
-    "id": 125935,
-    "rank": 15,
-    "adult": 0,
-    "title": "Abbott Elementary",
-    "mediatype": "show",
-    "imdb_id": "tt14218830",
-    "release_year": 2021
   },
   {
     "id": 1457,
@@ -143,8 +143,17 @@
     "release_year": 1995
   },
   {
-    "id": 208921,
+    "id": 79744,
     "rank": 17,
+    "adult": 0,
+    "title": "The Rookie",
+    "mediatype": "show",
+    "imdb_id": "tt7587890",
+    "release_year": 2018
+  },
+  {
+    "id": 208921,
+    "rank": 18,
     "adult": 0,
     "title": "Rivals",
     "mediatype": "show",
@@ -152,30 +161,12 @@
     "release_year": 2024
   },
   {
-    "id": 122066,
-    "rank": 18,
-    "adult": 0,
-    "title": "The Dropout",
-    "mediatype": "show",
-    "imdb_id": "tt10166622",
-    "release_year": 2022
-  },
-  {
-    "id": 275139,
+    "id": 220542,
     "rank": 19,
     "adult": 0,
-    "title": "Phony",
+    "title": "The Apothecary Diaries",
     "mediatype": "show",
-    "imdb_id": "tt21952924",
-    "release_year": 2026
-  },
-  {
-    "id": 60622,
-    "rank": 20,
-    "adult": 0,
-    "title": "Fargo",
-    "mediatype": "show",
-    "imdb_id": "tt2802850",
-    "release_year": 2014
+    "imdb_id": "tt26743760",
+    "release_year": 2023
   }
 ]
