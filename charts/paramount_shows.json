@@ -9,22 +9,22 @@
     "release_year": 2026
   },
   {
-    "id": 117488,
+    "id": 247718,
     "rank": 2,
+    "adult": 0,
+    "title": "MobLand",
+    "mediatype": "show",
+    "imdb_id": "tt31510819",
+    "release_year": 2025
+  },
+  {
+    "id": 117488,
+    "rank": 3,
     "adult": 0,
     "title": "Yellowjackets",
     "mediatype": "show",
     "imdb_id": "tt11041332",
     "release_year": 2021
-  },
-  {
-    "id": 259909,
-    "rank": 3,
-    "adult": 0,
-    "title": "Dexter: Resurrection",
-    "mediatype": "show",
-    "imdb_id": "tt33043892",
-    "release_year": 2025
   },
   {
     "id": 153312,
@@ -36,12 +36,12 @@
     "release_year": 2022
   },
   {
-    "id": 247718,
+    "id": 259909,
     "rank": 5,
     "adult": 0,
-    "title": "MobLand",
+    "title": "Dexter: Resurrection",
     "mediatype": "show",
-    "imdb_id": "tt31510819",
+    "imdb_id": "tt33043892",
     "release_year": 2025
   },
   {
@@ -81,17 +81,8 @@
     "release_year": 2021
   },
   {
-    "id": 2190,
-    "rank": 10,
-    "adult": 0,
-    "title": "South Park",
-    "mediatype": "show",
-    "imdb_id": "tt0121955",
-    "release_year": 1997
-  },
-  {
     "id": 1405,
-    "rank": 11,
+    "rank": 10,
     "adult": 0,
     "title": "Dexter",
     "mediatype": "show",
@@ -99,53 +90,17 @@
     "release_year": 2006
   },
   {
-    "id": 202297,
-    "rank": 12,
+    "id": 2190,
+    "rank": 11,
     "adult": 0,
-    "title": "Fire Country",
+    "title": "South Park",
     "mediatype": "show",
-    "imdb_id": "tt16098700",
-    "release_year": 2022
-  },
-  {
-    "id": 14658,
-    "rank": 13,
-    "adult": 0,
-    "title": "Survivor",
-    "mediatype": "show",
-    "imdb_id": "tt0239195",
-    "release_year": 2000
-  },
-  {
-    "id": 1920,
-    "rank": 14,
-    "adult": 0,
-    "title": "Twin Peaks",
-    "mediatype": "show",
-    "imdb_id": "tt0098936",
-    "release_year": 1990
-  },
-  {
-    "id": 211288,
-    "rank": 15,
-    "adult": 0,
-    "title": "Tracker",
-    "mediatype": "show",
-    "imdb_id": "tt13875494",
-    "release_year": 2024
-  },
-  {
-    "id": 284736,
-    "rank": 16,
-    "adult": 0,
-    "title": "Boston Blue",
-    "mediatype": "show",
-    "imdb_id": "tt35826715",
-    "release_year": 2025
+    "imdb_id": "tt0121955",
+    "release_year": 1997
   },
   {
     "id": 113962,
-    "rank": 17,
+    "rank": 12,
     "adult": 0,
     "title": "Lioness",
     "mediatype": "show",
@@ -153,8 +108,62 @@
     "release_year": 2023
   },
   {
-    "id": 1972,
+    "id": 284736,
+    "rank": 13,
+    "adult": 0,
+    "title": "Boston Blue",
+    "mediatype": "show",
+    "imdb_id": "tt35826715",
+    "release_year": 2025
+  },
+  {
+    "id": 202297,
+    "rank": 14,
+    "adult": 0,
+    "title": "Fire Country",
+    "mediatype": "show",
+    "imdb_id": "tt16098700",
+    "release_year": 2022
+  },
+  {
+    "id": 1920,
+    "rank": 15,
+    "adult": 0,
+    "title": "Twin Peaks",
+    "mediatype": "show",
+    "imdb_id": "tt0098936",
+    "release_year": 1990
+  },
+  {
+    "id": 14658,
+    "rank": 16,
+    "adult": 0,
+    "title": "Survivor",
+    "mediatype": "show",
+    "imdb_id": "tt0239195",
+    "release_year": 2000
+  },
+  {
+    "id": 335481,
+    "rank": 17,
+    "adult": 0,
+    "title": "A Course Called Ireland",
+    "mediatype": "show",
+    "imdb_id": "tt46269844",
+    "release_year": 2026
+  },
+  {
+    "id": 211288,
     "rank": 18,
+    "adult": 0,
+    "title": "Tracker",
+    "mediatype": "show",
+    "imdb_id": "tt13875494",
+    "release_year": 2024
+  },
+  {
+    "id": 1972,
+    "rank": 19,
     "adult": 0,
     "title": "Battlestar Galactica",
     "mediatype": "show",
@@ -162,21 +171,12 @@
     "release_year": 2004
   },
   {
-    "id": 157741,
-    "rank": 19,
-    "adult": 0,
-    "title": "Landman",
-    "mediatype": "show",
-    "imdb_id": "tt14186672",
-    "release_year": 2024
-  },
-  {
-    "id": 226285,
+    "id": 289560,
     "rank": 20,
     "adult": 0,
-    "title": "Elsbeth",
+    "title": "CIA",
     "mediatype": "show",
-    "imdb_id": "tt26591110",
-    "release_year": 2024
+    "imdb_id": "tt35515227",
+    "release_year": 2026
   }
 ]
