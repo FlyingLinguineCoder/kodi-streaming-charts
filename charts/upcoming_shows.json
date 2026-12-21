@@ -990,5 +990,21 @@
     "verification": "tvmaze_schedule_us_unverified",
     "imdb_id": "tt23099476",
     "rank": 62
+  },
+  {
+    "id": 256322,
+    "title": "Motel Transylvania",
+    "mediatype": "show",
+    "premiere_date": "2027-04-20",
+    "premiere_type": "series",
+    "season": 1,
+    "services": [
+      "netflix"
+    ],
+    "description": "New series listed for Netflix on April 20, 2027. Schedule from TVmaze; U.S. streaming availability not independently verified.",
+    "source": "https://www.tvmaze.com/episodes/3855223/motel-transylvania-1x01-episode-1",
+    "verification": "tvmaze_schedule_us_unverified",
+    "imdb_id": "tt32560827",
+    "rank": 63
   }
 ]
