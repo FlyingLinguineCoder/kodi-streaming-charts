@@ -1,9 +1,9 @@
 {
-  "generated_at_utc": "2026-12-20T19:23:57.911106+00:00",
+  "generated_at_utc": "2026-12-21T10:51:52.401352+00:00",
   "purpose": "Diagnostic only; no Kodi widget generated",
   "window": {
-    "start": "2026-12-20",
-    "end": "2027-03-20"
+    "start": "2026-12-21",
+    "end": "2027-03-21"
   },
   "limitations": "Calendar labels nominate candidates, not confirmed premieres. Release years do not prove first-ever subscription availability. An untyped premiere, season bundle, or season arrival without a premiere label requires review. Month-only listings are omitted. Movie review records identify films to check for a first U.S. subscription release. Audit-only dates lack a matching calendar entry.",
   "sources": [
@@ -11,7 +11,7 @@
       "url": "https://press.disneyplus.com/news/next-on-disney-plus-december-2026",
       "status": "parsed",
       "text_blocks": 289,
-      "upcoming_dated_entries": 59,
+      "upcoming_dated_entries": 57,
       "movie_candidates": 3,
       "series_premiere_candidates": 7,
       "new_season_candidates": 0
@@ -37,29 +37,6 @@
     }
   ],
   "results": [
-    {
-      "date": "2026-12-20",
-      "services": [
-        "hulu"
-      ],
-      "title": "The Mess Around with Hannah and Lamorne – New Podcast Episode",
-      "release_year": null,
-      "classification": "excluded_podcast",
-      "confidence": "low",
-      "source": "https://press.disneyplus.com/news/next-on-disney-plus-december-2026"
-    },
-    {
-      "date": "2026-12-20",
-      "services": [
-        "disney-plus",
-        "hulu"
-      ],
-      "title": "We’re Here to Help – New Podcast Episode",
-      "release_year": null,
-      "classification": "excluded_podcast",
-      "confidence": "low",
-      "source": "https://press.disneyplus.com/news/next-on-disney-plus-december-2026"
-    },
     {
       "date": "2026-12-21",
       "services": [
@@ -3461,7 +3438,7 @@
   ],
   "movie_review": {
     "audit_status": "available",
-    "audit_generated_at_utc": "2026-12-20T09:33:08.712138+00:00",
+    "audit_generated_at_utc": "2026-12-20T19:24:14.907101+00:00",
     "candidates": []
   }
 }

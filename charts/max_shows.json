@@ -18,13 +18,13 @@
     "release_year": 2017
   },
   {
-    "id": 250307,
+    "id": 303630,
     "rank": 3,
     "adult": 0,
-    "title": "The Pitt",
+    "title": "Cupertino",
     "mediatype": "show",
-    "imdb_id": "tt31938062",
-    "release_year": 2025
+    "imdb_id": "tt33270224",
+    "release_year": 2026
   },
   {
     "id": 125935,
@@ -45,26 +45,17 @@
     "release_year": 1997
   },
   {
-    "id": 273801,
+    "id": 250307,
     "rank": 6,
     "adult": 0,
-    "title": "It's Florida, Man.",
+    "title": "The Pitt",
     "mediatype": "show",
-    "imdb_id": "tt33745056",
-    "release_year": 2024
-  },
-  {
-    "id": 58957,
-    "rank": 7,
-    "adult": 0,
-    "title": "Nathan for You",
-    "mediatype": "show",
-    "imdb_id": "tt2297757",
-    "release_year": 2013
+    "imdb_id": "tt31938062",
+    "release_year": 2025
   },
   {
     "id": 1668,
-    "rank": 8,
+    "rank": 7,
     "adult": 0,
     "title": "Friends",
     "mediatype": "show",
@@ -72,17 +63,17 @@
     "release_year": 1994
   },
   {
-    "id": 1399,
-    "rank": 9,
+    "id": 46648,
+    "rank": 8,
     "adult": 0,
-    "title": "Game of Thrones",
+    "title": "True Detective",
     "mediatype": "show",
-    "imdb_id": "tt0944947",
-    "release_year": 2011
+    "imdb_id": "tt2356777",
+    "release_year": 2014
   },
   {
     "id": 1104,
-    "rank": 10,
+    "rank": 9,
     "adult": 0,
     "title": "Mad Men",
     "mediatype": "show",
@@ -90,35 +81,26 @@
     "release_year": 2007
   },
   {
-    "id": 688,
-    "rank": 11,
+    "id": 273801,
+    "rank": 10,
     "adult": 0,
-    "title": "The West Wing",
+    "title": "It's Florida, Man.",
     "mediatype": "show",
-    "imdb_id": "tt0200276",
-    "release_year": 1999
-  },
-  {
-    "id": 90228,
-    "rank": 12,
-    "adult": 0,
-    "title": "Dune: Prophecy",
-    "mediatype": "show",
-    "imdb_id": "tt10466872",
+    "imdb_id": "tt33745056",
     "release_year": 2024
   },
   {
-    "id": 206828,
-    "rank": 13,
+    "id": 4613,
+    "rank": 11,
     "adult": 0,
-    "title": "DTF St. Louis",
+    "title": "Band of Brothers",
     "mediatype": "show",
-    "imdb_id": "tt34385331",
-    "release_year": 2026
+    "imdb_id": "tt0185906",
+    "release_year": 2001
   },
   {
     "id": 243875,
-    "rank": 14,
+    "rank": 12,
     "adult": 0,
     "title": "Georgie & Mandy's First Marriage",
     "mediatype": "show",
@@ -126,22 +108,40 @@
     "release_year": 2024
   },
   {
-    "id": 95350,
+    "id": 61662,
+    "rank": 13,
+    "adult": 0,
+    "title": "Schitt's Creek",
+    "mediatype": "show",
+    "imdb_id": "tt3526078",
+    "release_year": 2015
+  },
+  {
+    "id": 298852,
+    "rank": 14,
+    "adult": 0,
+    "title": "WAR",
+    "mediatype": "show",
+    "imdb_id": "tt37972251",
+    "release_year": 2026
+  },
+  {
+    "id": 58957,
     "rank": 15,
+    "adult": 0,
+    "title": "Nathan for You",
+    "mediatype": "show",
+    "imdb_id": "tt2297757",
+    "release_year": 2013
+  },
+  {
+    "id": 95350,
+    "rank": 16,
     "adult": 0,
     "title": "Lanterns",
     "mediatype": "show",
     "imdb_id": "tt26545992",
     "release_year": 2026
-  },
-  {
-    "id": 46648,
-    "rank": 16,
-    "adult": 0,
-    "title": "True Detective",
-    "mediatype": "show",
-    "imdb_id": "tt2356777",
-    "release_year": 2014
   },
   {
     "id": 1418,
@@ -153,30 +153,30 @@
     "release_year": 2007
   },
   {
-    "id": 298852,
+    "id": 1399,
     "rank": 18,
     "adult": 0,
-    "title": "WAR",
+    "title": "Game of Thrones",
     "mediatype": "show",
-    "imdb_id": "tt37972251",
-    "release_year": 2026
+    "imdb_id": "tt0944947",
+    "release_year": 2011
   },
   {
-    "id": 4613,
+    "id": 90972,
     "rank": 19,
     "adult": 0,
-    "title": "Band of Brothers",
+    "title": "Station Eleven",
     "mediatype": "show",
-    "imdb_id": "tt0185906",
-    "release_year": 2001
+    "imdb_id": "tt10574236",
+    "release_year": 2021
   },
   {
-    "id": 124101,
+    "id": 688,
     "rank": 20,
     "adult": 0,
-    "title": "Hacks",
+    "title": "The West Wing",
     "mediatype": "show",
-    "imdb_id": "tt11815682",
-    "release_year": 2021
+    "imdb_id": "tt0200276",
+    "release_year": 1999
   }
 ]
