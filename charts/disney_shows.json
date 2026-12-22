@@ -1,21 +1,21 @@
 [
   {
-    "id": 456,
-    "rank": 1,
-    "adult": 0,
-    "title": "The Simpsons",
-    "mediatype": "show",
-    "imdb_id": "tt0096697",
-    "release_year": 1989
-  },
-  {
     "id": 213375,
-    "rank": 2,
+    "rank": 1,
     "adult": 0,
     "title": "VisionQuest",
     "mediatype": "show",
     "imdb_id": "tt23112594",
     "release_year": 2026
+  },
+  {
+    "id": 456,
+    "rank": 2,
+    "adult": 0,
+    "title": "The Simpsons",
+    "mediatype": "show",
+    "imdb_id": "tt0096697",
+    "release_year": 1989
   },
   {
     "id": 84958,
@@ -27,22 +27,22 @@
     "release_year": 2021
   },
   {
-    "id": 136315,
-    "rank": 4,
-    "adult": 0,
-    "title": "The Bear",
-    "mediatype": "show",
-    "imdb_id": "tt14452776",
-    "release_year": 2022
-  },
-  {
     "id": 60572,
-    "rank": 5,
+    "rank": 4,
     "adult": 0,
     "title": "Pokémon",
     "mediatype": "show",
     "imdb_id": "tt0168366",
     "release_year": 1997
+  },
+  {
+    "id": 136315,
+    "rank": 5,
+    "adult": 0,
+    "title": "The Bear",
+    "mediatype": "show",
+    "imdb_id": "tt14452776",
+    "release_year": 2022
   },
   {
     "id": 83867,
@@ -63,17 +63,8 @@
     "release_year": 2004
   },
   {
-    "id": 1416,
-    "rank": 8,
-    "adult": 0,
-    "title": "Grey's Anatomy",
-    "mediatype": "show",
-    "imdb_id": "tt0413573",
-    "release_year": 2005
-  },
-  {
     "id": 138502,
-    "rank": 9,
+    "rank": 8,
     "adult": 0,
     "title": "X-Men '97",
     "mediatype": "show",
@@ -81,17 +72,8 @@
     "release_year": 2024
   },
   {
-    "id": 1678,
-    "rank": 10,
-    "adult": 0,
-    "title": "The Golden Girls",
-    "mediatype": "show",
-    "imdb_id": "tt0088526",
-    "release_year": 1985
-  },
-  {
     "id": 75219,
-    "rank": 11,
+    "rank": 9,
     "adult": 0,
     "title": "9-1-1",
     "mediatype": "show",
@@ -99,22 +81,40 @@
     "release_year": 2018
   },
   {
-    "id": 88329,
-    "rank": 12,
-    "adult": 0,
-    "title": "Hawkeye",
-    "mediatype": "show",
-    "imdb_id": "tt10160804",
-    "release_year": 2021
-  },
-  {
     "id": 72705,
-    "rank": 13,
+    "rank": 10,
     "adult": 0,
     "title": "Marvel's Spider-Man",
     "mediatype": "show",
     "imdb_id": "tt6135682",
     "release_year": 2017
+  },
+  {
+    "id": 82728,
+    "rank": 11,
+    "adult": 0,
+    "title": "Bluey",
+    "mediatype": "show",
+    "imdb_id": "tt7678620",
+    "release_year": 2018
+  },
+  {
+    "id": 1416,
+    "rank": 12,
+    "adult": 0,
+    "title": "Grey's Anatomy",
+    "mediatype": "show",
+    "imdb_id": "tt0413573",
+    "release_year": 2005
+  },
+  {
+    "id": 61617,
+    "rank": 13,
+    "adult": 0,
+    "title": "Over the Garden Wall",
+    "mediatype": "show",
+    "imdb_id": "tt3718778",
+    "release_year": 2014
   },
   {
     "id": 208569,
@@ -126,8 +126,26 @@
     "release_year": 2023
   },
   {
-    "id": 202555,
+    "id": 88329,
     "rank": 15,
+    "adult": 0,
+    "title": "Hawkeye",
+    "mediatype": "show",
+    "imdb_id": "tt10160804",
+    "release_year": 2021
+  },
+  {
+    "id": 1678,
+    "rank": 16,
+    "adult": 0,
+    "title": "The Golden Girls",
+    "mediatype": "show",
+    "imdb_id": "tt0088526",
+    "release_year": 1985
+  },
+  {
+    "id": 202555,
+    "rank": 17,
     "adult": 0,
     "title": "Daredevil: Born Again",
     "mediatype": "show",
@@ -135,48 +153,30 @@
     "release_year": 2025
   },
   {
-    "id": 61889,
-    "rank": 16,
+    "id": 4556,
+    "rank": 18,
     "adult": 0,
-    "title": "Marvel's Daredevil",
+    "title": "Scrubs",
     "mediatype": "show",
-    "imdb_id": "tt3322312",
-    "release_year": 2015
+    "imdb_id": "tt0285403",
+    "release_year": 2001
+  },
+  {
+    "id": 67178,
+    "rank": 19,
+    "adult": 0,
+    "title": "Marvel's The Punisher",
+    "mediatype": "show",
+    "imdb_id": "tt5675620",
+    "release_year": 2017
   },
   {
     "id": 1508,
-    "rank": 17,
+    "rank": 20,
     "adult": 0,
     "title": "Dancing with the Stars",
     "mediatype": "show",
     "imdb_id": "tt0463398",
     "release_year": 2005
-  },
-  {
-    "id": 82728,
-    "rank": 18,
-    "adult": 0,
-    "title": "Bluey",
-    "mediatype": "show",
-    "imdb_id": "tt7678620",
-    "release_year": 2018
-  },
-  {
-    "id": 61617,
-    "rank": 19,
-    "adult": 0,
-    "title": "Over the Garden Wall",
-    "mediatype": "show",
-    "imdb_id": "tt3718778",
-    "release_year": 2014
-  },
-  {
-    "id": 68786,
-    "rank": 20,
-    "adult": 0,
-    "title": "Hirugao: Love Affairs in the Afternoon",
-    "mediatype": "show",
-    "imdb_id": "tt3775200",
-    "release_year": 2014
   }
 ]
