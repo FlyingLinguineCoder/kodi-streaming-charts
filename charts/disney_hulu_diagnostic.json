@@ -1,9 +1,9 @@
 {
-  "generated_at_utc": "2026-12-21T22:40:05.864553+00:00",
+  "generated_at_utc": "2026-12-22T10:28:26.967186+00:00",
   "purpose": "Diagnostic only; no Kodi widget generated",
   "window": {
-    "start": "2026-12-21",
-    "end": "2027-03-21"
+    "start": "2026-12-22",
+    "end": "2027-03-22"
   },
   "limitations": "Calendar labels nominate candidates, not confirmed premieres. Release years do not prove first-ever subscription availability. An untyped premiere, season bundle, or season arrival without a premiere label requires review. Month-only listings are omitted. Movie review records identify films to check for a first U.S. subscription release. Audit-only dates lack a matching calendar entry.",
   "sources": [
@@ -11,9 +11,9 @@
       "url": "https://press.disneyplus.com/news/next-on-disney-plus-december-2026",
       "status": "parsed",
       "text_blocks": 289,
-      "upcoming_dated_entries": 57,
+      "upcoming_dated_entries": 45,
       "movie_candidates": 3,
-      "series_premiere_candidates": 7,
+      "series_premiere_candidates": 3,
       "new_season_candidates": 0
     },
     {
@@ -37,141 +37,6 @@
     }
   ],
   "results": [
-    {
-      "date": "2026-12-21",
-      "services": [
-        "disney-plus"
-      ],
-      "title": "Beach Boys (Season 1) – Premiere",
-      "release_year": null,
-      "classification": "series_premiere_candidate",
-      "confidence": "medium",
-      "source": "https://press.disneyplus.com/news/next-on-disney-plus-december-2026"
-    },
-    {
-      "date": "2026-12-21",
-      "services": [
-        "hulu"
-      ],
-      "title": "Desperately Devoted – New Podcast Episode",
-      "release_year": null,
-      "classification": "excluded_podcast",
-      "confidence": "low",
-      "source": "https://press.disneyplus.com/news/next-on-disney-plus-december-2026"
-    },
-    {
-      "date": "2026-12-21",
-      "services": [
-        "disney-plus",
-        "hulu"
-      ],
-      "title": "Emergency Room 24 Hours (Seasons 1-5) – Premiere – All Episodes Streaming",
-      "release_year": null,
-      "classification": "tv_arrival_manual_review",
-      "confidence": "low",
-      "source": "https://press.disneyplus.com/news/next-on-disney-plus-december-2026"
-    },
-    {
-      "date": "2026-12-21",
-      "services": [
-        "disney-plus"
-      ],
-      "title": "Galileo (Seasons 1-2) – Premiere",
-      "release_year": null,
-      "classification": "tv_arrival_manual_review",
-      "confidence": "low",
-      "source": "https://press.disneyplus.com/news/next-on-disney-plus-december-2026"
-    },
-    {
-      "date": "2026-12-21",
-      "services": [
-        "disney-plus",
-        "hulu"
-      ],
-      "title": "Handsome – New Podcast Episode",
-      "release_year": null,
-      "classification": "excluded_podcast",
-      "confidence": "low",
-      "source": "https://press.disneyplus.com/news/next-on-disney-plus-december-2026"
-    },
-    {
-      "date": "2026-12-21",
-      "services": [
-        "disney-plus"
-      ],
-      "title": "Hirugao: Love Affairs in the Afternoon (Season 1)",
-      "release_year": null,
-      "classification": "tv_arrival_manual_review",
-      "confidence": "low",
-      "source": "https://press.disneyplus.com/news/next-on-disney-plus-december-2026"
-    },
-    {
-      "date": "2026-12-21",
-      "services": [
-        "disney-plus"
-      ],
-      "title": "Long Vacation (Season 1) – Premiere",
-      "release_year": null,
-      "classification": "series_premiere_candidate",
-      "confidence": "medium",
-      "source": "https://press.disneyplus.com/news/next-on-disney-plus-december-2026"
-    },
-    {
-      "date": "2026-12-21",
-      "services": [
-        "disney-plus",
-        "hulu"
-      ],
-      "title": "Mother Knows Murder with Niecy Nash-Betts and Dia La Ren – New Podcast Episode",
-      "release_year": null,
-      "classification": "excluded_podcast",
-      "confidence": "low",
-      "source": "https://press.disneyplus.com/news/next-on-disney-plus-december-2026"
-    },
-    {
-      "date": "2026-12-21",
-      "services": [
-        "disney-plus"
-      ],
-      "title": "Pod Meets World – New Podcast Episode",
-      "release_year": null,
-      "classification": "excluded_podcast",
-      "confidence": "low",
-      "source": "https://press.disneyplus.com/news/next-on-disney-plus-december-2026"
-    },
-    {
-      "date": "2026-12-21",
-      "services": [
-        "hulu"
-      ],
-      "title": "That Was Us – New Podcast Episode",
-      "release_year": null,
-      "classification": "excluded_podcast",
-      "confidence": "low",
-      "source": "https://press.disneyplus.com/news/next-on-disney-plus-december-2026"
-    },
-    {
-      "date": "2026-12-21",
-      "services": [
-        "disney-plus"
-      ],
-      "title": "The Confidence Man (Season 1) – Premiere",
-      "release_year": null,
-      "classification": "series_premiere_candidate",
-      "confidence": "medium",
-      "source": "https://press.disneyplus.com/news/next-on-disney-plus-december-2026"
-    },
-    {
-      "date": "2026-12-21",
-      "services": [
-        "disney-plus"
-      ],
-      "title": "Yamato Nadeshiko (Season 1) – Premiere",
-      "release_year": null,
-      "classification": "series_premiere_candidate",
-      "confidence": "medium",
-      "source": "https://press.disneyplus.com/news/next-on-disney-plus-december-2026"
-    },
     {
       "date": "2026-12-22",
       "services": [
@@ -3438,7 +3303,7 @@
   ],
   "movie_review": {
     "audit_status": "available",
-    "audit_generated_at_utc": "2026-12-21T10:52:09.870994+00:00",
+    "audit_generated_at_utc": "2026-12-21T22:40:40.413776+00:00",
     "candidates": []
   }
 }
