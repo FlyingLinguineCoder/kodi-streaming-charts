@@ -1,39 +1,14 @@
 {
-  "generated_at_utc": "2026-12-22T20:53:27.305382+00:00",
+  "generated_at_utc": "2026-12-23T10:24:30.789482+00:00",
   "purpose": "Diagnostic audit only; no verified Kodi widget",
   "source": "Powered by Galaxy Movies - https://www.galaxymovies.app",
   "metadata_source": "MDBList",
   "metadata_configured": true,
   "limitations": "MDBList watch_providers are not proof of past availability; announced dates may change; change-feed history begins when this workflow was installed. No complete historical subscription catalog is available, so no candidate is confirmed as a premiere.",
   "counts": {
-    "potential_premiere_unverified": 6
+    "potential_premiere_unverified": 5
   },
   "candidates": [
-    {
-      "tmdb_id": 1457866,
-      "media_type": "movie",
-      "title": "The Further Mis-Adventures of Cliff Booth",
-      "streaming_dates": {
-        "netflix": "2026-12-23"
-      },
-      "earliest_streaming_date": "2026-12-23",
-      "observed_previous_services": [],
-      "earlier_announced_arrivals": {},
-      "metadata": {
-        "type": "movie",
-        "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
-        "year": 2026,
-        "released": "2026-11-25",
-        "released_digital": "2026-12-23",
-        "runtime": 141
-      },
-      "mdblist_watch_providers": [],
-      "other_watch_providers": [],
-      "status": "potential_premiere_unverified",
-      "reasons": [
-        "No transfer evidence found in incomplete sources; not verified"
-      ]
-    },
     {
       "tmdb_id": 1395907,
       "media_type": "movie",
