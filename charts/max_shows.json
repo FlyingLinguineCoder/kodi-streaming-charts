@@ -18,22 +18,22 @@
     "release_year": 2026
   },
   {
-    "id": 72748,
-    "rank": 3,
-    "adult": 0,
-    "title": "Strike",
-    "mediatype": "show",
-    "imdb_id": "tt4276618",
-    "release_year": 2017
-  },
-  {
     "id": 250307,
-    "rank": 4,
+    "rank": 3,
     "adult": 0,
     "title": "The Pitt",
     "mediatype": "show",
     "imdb_id": "tt31938062",
     "release_year": 2025
+  },
+  {
+    "id": 72748,
+    "rank": 4,
+    "adult": 0,
+    "title": "Strike",
+    "mediatype": "show",
+    "imdb_id": "tt4276618",
+    "release_year": 2017
   },
   {
     "id": 2190,
@@ -45,22 +45,22 @@
     "release_year": 1997
   },
   {
-    "id": 125935,
-    "rank": 6,
-    "adult": 0,
-    "title": "Abbott Elementary",
-    "mediatype": "show",
-    "imdb_id": "tt14218830",
-    "release_year": 2021
-  },
-  {
     "id": 1104,
-    "rank": 7,
+    "rank": 6,
     "adult": 0,
     "title": "Mad Men",
     "mediatype": "show",
     "imdb_id": "tt0804503",
     "release_year": 2007
+  },
+  {
+    "id": 125935,
+    "rank": 7,
+    "adult": 0,
+    "title": "Abbott Elementary",
+    "mediatype": "show",
+    "imdb_id": "tt14218830",
+    "release_year": 2021
   },
   {
     "id": 61662,
@@ -72,13 +72,13 @@
     "release_year": 2015
   },
   {
-    "id": 90228,
+    "id": 58957,
     "rank": 9,
     "adult": 0,
-    "title": "Dune: Prophecy",
+    "title": "Nathan for You",
     "mediatype": "show",
-    "imdb_id": "tt10466872",
-    "release_year": 2024
+    "imdb_id": "tt2297757",
+    "release_year": 2013
   },
   {
     "id": 1668,
@@ -90,21 +90,21 @@
     "release_year": 1994
   },
   {
-    "id": 58957,
-    "rank": 11,
-    "adult": 0,
-    "title": "Nathan for You",
-    "mediatype": "show",
-    "imdb_id": "tt2297757",
-    "release_year": 2013
-  },
-  {
     "id": 206828,
-    "rank": 12,
+    "rank": 11,
     "adult": 0,
     "title": "DTF St. Louis",
     "mediatype": "show",
     "imdb_id": "tt34385331",
+    "release_year": 2026
+  },
+  {
+    "id": 95350,
+    "rank": 12,
+    "adult": 0,
+    "title": "Lanterns",
+    "mediatype": "show",
+    "imdb_id": "tt26545992",
     "release_year": 2026
   },
   {
@@ -117,31 +117,31 @@
     "release_year": 2026
   },
   {
-    "id": 95350,
+    "id": 90228,
     "rank": 14,
     "adult": 0,
-    "title": "Lanterns",
+    "title": "Dune: Prophecy",
     "mediatype": "show",
-    "imdb_id": "tt26545992",
-    "release_year": 2026
+    "imdb_id": "tt10466872",
+    "release_year": 2024
+  },
+  {
+    "id": 1399,
+    "rank": 15,
+    "adult": 0,
+    "title": "Game of Thrones",
+    "mediatype": "show",
+    "imdb_id": "tt0944947",
+    "release_year": 2011
   },
   {
     "id": 1398,
-    "rank": 15,
+    "rank": 16,
     "adult": 0,
     "title": "The Sopranos",
     "mediatype": "show",
     "imdb_id": "tt0141842",
     "release_year": 1999
-  },
-  {
-    "id": 341164,
-    "rank": 16,
-    "adult": 0,
-    "title": "OOBAH: Scams for a Better Tomorrow",
-    "mediatype": "show",
-    "imdb_id": "tt50688819",
-    "release_year": 2026
   },
   {
     "id": 1438,
@@ -153,17 +153,8 @@
     "release_year": 2002
   },
   {
-    "id": 1399,
-    "rank": 18,
-    "adult": 0,
-    "title": "Game of Thrones",
-    "mediatype": "show",
-    "imdb_id": "tt0944947",
-    "release_year": 2011
-  },
-  {
     "id": 688,
-    "rank": 19,
+    "rank": 18,
     "adult": 0,
     "title": "The West Wing",
     "mediatype": "show",
@@ -171,12 +162,21 @@
     "release_year": 1999
   },
   {
-    "id": 342304,
+    "id": 301507,
+    "rank": 19,
+    "adult": 0,
+    "title": "Heated Rivalry",
+    "mediatype": "show",
+    "imdb_id": "tt35495073",
+    "release_year": 2025
+  },
+  {
+    "id": 1418,
     "rank": 20,
     "adult": 0,
-    "title": "90 Day: Florida",
+    "title": "The Big Bang Theory",
     "mediatype": "show",
-    "imdb_id": "tt50931130",
-    "release_year": 2026
+    "imdb_id": "tt0898266",
+    "release_year": 2007
   }
 ]
