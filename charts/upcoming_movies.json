@@ -32,7 +32,7 @@
       "netflix"
     ],
     "source": "https://whentostream.com/heres-whats-streaming-on-netflix-in-december-2026/",
-    "description": "Marine biologist Angela Ziltener spends years studying wild dolphins in Egypt's Red Sea, revealing their social relationships, remarkable behavior, and bonds with humans.\n\nU.S. subscription premiere on Netflix, December 28, 2026.",
+    "description": "Swiss marine biologist Angela Ziltener has been diving with wild dolphins in the Red Sea for over 15 years. What began as a scientific study evolved into a deeply personal journey. As she found herself becoming increasingly immersed in the world of dolphins, Angela was confronted with a more profound question: Who was actually observing…\n\nU.S. subscription premiere on Netflix, December 28, 2026.",
     "rank": 3
   },
   {
@@ -72,7 +72,7 @@
       "amazon-prime-video"
     ],
     "source": "https://whentostream.com/you-deserve-each-other-2027/",
-    "description": "U.S. subscription premiere on Prime Video, January 6, 2027.",
+    "description": "Naomi and Nick are a couple who are about to get married and live happily ever after except for one thing: They’ve fallen completely out of love. With the wedding rapidly approaching and its pressure mounting, they both resolve to secretly push the other into calling off the wedding using all means at their disposal…\n\nU.S. subscription premiere on Prime Video, January 6, 2027.",
     "verification": "us-svod",
     "corroboration": "https://www.galaxymovies.app/api/streaming-changes?provider=all",
     "rank": 6
@@ -126,7 +126,35 @@
       "apple-tv"
     ],
     "source": "https://www.apple.com/tv-pr/news/2026/10/apple-original-films-unveils-title-and-release-date-for-first-ever-fully-authorized-fleetwood-mac-documentary-fleetwood-mac-the-chain/",
-    "description": "U.S. subscription premiere on Apple TV+, January 29, 2027.",
+    "description": "Fleetwood Mac reflects on their fortuitous meeting in 1974 and the uncompromising 50-plus-year history that’s followed, from their record-breaking recordings and tours — including never-before-seen footage, exclusive new interviews, and archival interviews — through to today. Explore how the band's trials and tribulations, personal resilience, and musical dexterity combined to create songs that have not…\n\nU.S. subscription premiere on Apple TV+, January 29, 2027.",
     "rank": 10
+  },
+  {
+    "id": 1422011,
+    "title": "It Ends",
+    "mediatype": "movie",
+    "premiere_date": "2027-01-29",
+    "services": [
+      "hulu"
+    ],
+    "source": "https://whentostream.com/it-ends-2025/",
+    "description": "A group of recent grads head out on a late night drive for grub, hoping to enjoy one final hangout before their paths diverge. Instead, they accidentally turn onto a never-ending, two-lane hellscape surrounded by untold horrors and cosmic forces beyond their understanding. Cramped together inside a Jeep Cherokee and with the miles stretching infinitely…\n\nU.S. subscription premiere on Hulu, January 29, 2027.",
+    "verification": "us-svod",
+    "corroboration": "https://www.movieinsider.com/movies/january/2027/29",
+    "rank": 11
+  },
+  {
+    "id": 1375441,
+    "title": "Primetime",
+    "mediatype": "movie",
+    "premiere_date": "2027-01-29",
+    "services": [
+      "max"
+    ],
+    "source": "https://whentostream.com/primetime-2026/",
+    "description": "In 2006, To Catch a Predator host Chris Hansen sets out to make television history. When a high stakes operation goes fatally wrong, his veneered dream of fame curdles into a nightmare of performative justice.\n\nU.S. subscription premiere on HBO Max, January 29, 2027.",
+    "verification": "us-svod",
+    "corroboration": "https://www.movieinsider.com/movies/january/2027/29",
+    "rank": 12
   }
 ]
