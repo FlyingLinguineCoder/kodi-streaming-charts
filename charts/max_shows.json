@@ -45,17 +45,8 @@
     "release_year": 1997
   },
   {
-    "id": 1104,
-    "rank": 6,
-    "adult": 0,
-    "title": "Mad Men",
-    "mediatype": "show",
-    "imdb_id": "tt0804503",
-    "release_year": 2007
-  },
-  {
     "id": 125935,
-    "rank": 7,
+    "rank": 6,
     "adult": 0,
     "title": "Abbott Elementary",
     "mediatype": "show",
@@ -63,31 +54,40 @@
     "release_year": 2021
   },
   {
-    "id": 1668,
+    "id": 1104,
+    "rank": 7,
+    "adult": 0,
+    "title": "Mad Men",
+    "mediatype": "show",
+    "imdb_id": "tt0804503",
+    "release_year": 2007
+  },
+  {
+    "id": 61662,
     "rank": 8,
+    "adult": 0,
+    "title": "Schitt's Creek",
+    "mediatype": "show",
+    "imdb_id": "tt3526078",
+    "release_year": 2015
+  },
+  {
+    "id": 90228,
+    "rank": 9,
+    "adult": 0,
+    "title": "Dune: Prophecy",
+    "mediatype": "show",
+    "imdb_id": "tt10466872",
+    "release_year": 2024
+  },
+  {
+    "id": 1668,
+    "rank": 10,
     "adult": 0,
     "title": "Friends",
     "mediatype": "show",
     "imdb_id": "tt0108778",
     "release_year": 1994
-  },
-  {
-    "id": 688,
-    "rank": 9,
-    "adult": 0,
-    "title": "The West Wing",
-    "mediatype": "show",
-    "imdb_id": "tt0200276",
-    "release_year": 1999
-  },
-  {
-    "id": 95350,
-    "rank": 10,
-    "adult": 0,
-    "title": "Lanterns",
-    "mediatype": "show",
-    "imdb_id": "tt26545992",
-    "release_year": 2026
   },
   {
     "id": 58957,
@@ -99,44 +99,35 @@
     "release_year": 2013
   },
   {
-    "id": 1438,
+    "id": 206828,
     "rank": 12,
     "adult": 0,
-    "title": "The Wire",
+    "title": "DTF St. Louis",
     "mediatype": "show",
-    "imdb_id": "tt0306414",
-    "release_year": 2002
-  },
-  {
-    "id": 341164,
-    "rank": 13,
-    "adult": 0,
-    "title": "OOBAH: Scams for a Better Tomorrow",
-    "mediatype": "show",
-    "imdb_id": "tt50688819",
+    "imdb_id": "tt34385331",
     "release_year": 2026
   },
   {
-    "id": 46648,
-    "rank": 14,
+    "id": 298852,
+    "rank": 13,
     "adult": 0,
-    "title": "True Detective",
+    "title": "WAR",
     "mediatype": "show",
-    "imdb_id": "tt2356777",
-    "release_year": 2014
+    "imdb_id": "tt37972251",
+    "release_year": 2026
   },
   {
-    "id": 61662,
-    "rank": 15,
+    "id": 95350,
+    "rank": 14,
     "adult": 0,
-    "title": "Schitt's Creek",
+    "title": "Lanterns",
     "mediatype": "show",
-    "imdb_id": "tt3526078",
-    "release_year": 2015
+    "imdb_id": "tt26545992",
+    "release_year": 2026
   },
   {
     "id": 1398,
-    "rank": 16,
+    "rank": 15,
     "adult": 0,
     "title": "The Sopranos",
     "mediatype": "show",
@@ -144,13 +135,22 @@
     "release_year": 1999
   },
   {
-    "id": 243875,
+    "id": 341164,
+    "rank": 16,
+    "adult": 0,
+    "title": "OOBAH: Scams for a Better Tomorrow",
+    "mediatype": "show",
+    "imdb_id": "tt50688819",
+    "release_year": 2026
+  },
+  {
+    "id": 1438,
     "rank": 17,
     "adult": 0,
-    "title": "Georgie & Mandy's First Marriage",
+    "title": "The Wire",
     "mediatype": "show",
-    "imdb_id": "tt31589662",
-    "release_year": 2024
+    "imdb_id": "tt0306414",
+    "release_year": 2002
   },
   {
     "id": 1399,
@@ -162,21 +162,21 @@
     "release_year": 2011
   },
   {
-    "id": 204284,
+    "id": 688,
     "rank": 19,
     "adult": 0,
-    "title": "The Rehearsal",
+    "title": "The West Wing",
     "mediatype": "show",
-    "imdb_id": "tt10802170",
-    "release_year": 2022
+    "imdb_id": "tt0200276",
+    "release_year": 1999
   },
   {
-    "id": 298852,
+    "id": 342304,
     "rank": 20,
     "adult": 0,
-    "title": "WAR",
+    "title": "90 Day: Florida",
     "mediatype": "show",
-    "imdb_id": "tt37972251",
+    "imdb_id": "tt50931130",
     "release_year": 2026
   }
 ]

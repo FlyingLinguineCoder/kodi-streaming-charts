@@ -9,26 +9,8 @@
     "release_year": 2021
   },
   {
-    "id": 103540,
-    "rank": 2,
-    "adult": 0,
-    "title": "Percy Jackson and the Olympians",
-    "mediatype": "show",
-    "imdb_id": "tt12324366",
-    "release_year": 2023
-  },
-  {
-    "id": 287238,
-    "rank": 3,
-    "adult": 0,
-    "title": "Furious",
-    "mediatype": "show",
-    "imdb_id": "tt36303968",
-    "release_year": 2026
-  },
-  {
     "id": 234430,
-    "rank": 4,
+    "rank": 2,
     "adult": 0,
     "title": "A Christmas Carol",
     "mediatype": "show",
@@ -36,7 +18,7 @@
   },
   {
     "id": 273247,
-    "rank": 5,
+    "rank": 3,
     "adult": 0,
     "title": "The Lowdown",
     "mediatype": "show",
@@ -44,35 +26,26 @@
     "release_year": 2025
   },
   {
-    "id": 214162,
-    "rank": 6,
+    "id": 287238,
+    "rank": 4,
     "adult": 0,
-    "title": "Animal Control",
+    "title": "Furious",
     "mediatype": "show",
-    "imdb_id": "tt21376524",
+    "imdb_id": "tt36303968",
+    "release_year": 2026
+  },
+  {
+    "id": 103540,
+    "rank": 5,
+    "adult": 0,
+    "title": "Percy Jackson and the Olympians",
+    "mediatype": "show",
+    "imdb_id": "tt12324366",
     "release_year": 2023
   },
   {
-    "id": 456,
-    "rank": 7,
-    "adult": 0,
-    "title": "The Simpsons",
-    "mediatype": "show",
-    "imdb_id": "tt0096697",
-    "release_year": 1989
-  },
-  {
-    "id": 1457,
-    "rank": 8,
-    "adult": 0,
-    "title": "Pride and Prejudice",
-    "mediatype": "show",
-    "imdb_id": "tt0112130",
-    "release_year": 1995
-  },
-  {
     "id": 5920,
-    "rank": 9,
+    "rank": 6,
     "adult": 0,
     "title": "The Mentalist",
     "mediatype": "show",
@@ -80,62 +53,8 @@
     "release_year": 2008
   },
   {
-    "id": 14658,
-    "rank": 10,
-    "adult": 0,
-    "title": "Survivor",
-    "mediatype": "show",
-    "imdb_id": "tt0239195",
-    "release_year": 2000
-  },
-  {
-    "id": 260458,
-    "rank": 11,
-    "adult": 0,
-    "title": "Adults",
-    "mediatype": "show",
-    "imdb_id": "tt33049767",
-    "release_year": 2025
-  },
-  {
-    "id": 79744,
-    "rank": 12,
-    "adult": 0,
-    "title": "The Rookie",
-    "mediatype": "show",
-    "imdb_id": "tt7587890",
-    "release_year": 2018
-  },
-  {
-    "id": 4087,
-    "rank": 13,
-    "adult": 0,
-    "title": "The X-Files",
-    "mediatype": "show",
-    "imdb_id": "tt0106179",
-    "release_year": 1993
-  },
-  {
-    "id": 815,
-    "rank": 14,
-    "adult": 0,
-    "title": "Peep Show",
-    "mediatype": "show",
-    "imdb_id": "tt0387764",
-    "release_year": 2003
-  },
-  {
-    "id": 125935,
-    "rank": 15,
-    "adult": 0,
-    "title": "Abbott Elementary",
-    "mediatype": "show",
-    "imdb_id": "tt14218830",
-    "release_year": 2021
-  },
-  {
     "id": 291084,
-    "rank": 16,
+    "rank": 7,
     "adult": 0,
     "title": "Best Medicine",
     "mediatype": "show",
@@ -143,17 +62,80 @@
     "release_year": 2026
   },
   {
-    "id": 245927,
-    "rank": 17,
+    "id": 815,
+    "rank": 8,
     "adult": 0,
-    "title": "Paradise",
+    "title": "Peep Show",
     "mediatype": "show",
-    "imdb_id": "tt27444205",
-    "release_year": 2025
+    "imdb_id": "tt0387764",
+    "release_year": 2003
+  },
+  {
+    "id": 214162,
+    "rank": 9,
+    "adult": 0,
+    "title": "Animal Control",
+    "mediatype": "show",
+    "imdb_id": "tt21376524",
+    "release_year": 2023
+  },
+  {
+    "id": 4087,
+    "rank": 10,
+    "adult": 0,
+    "title": "The X-Files",
+    "mediatype": "show",
+    "imdb_id": "tt0106179",
+    "release_year": 1993
+  },
+  {
+    "id": 125935,
+    "rank": 11,
+    "adult": 0,
+    "title": "Abbott Elementary",
+    "mediatype": "show",
+    "imdb_id": "tt14218830",
+    "release_year": 2021
+  },
+  {
+    "id": 14658,
+    "rank": 12,
+    "adult": 0,
+    "title": "Survivor",
+    "mediatype": "show",
+    "imdb_id": "tt0239195",
+    "release_year": 2000
+  },
+  {
+    "id": 79744,
+    "rank": 13,
+    "adult": 0,
+    "title": "The Rookie",
+    "mediatype": "show",
+    "imdb_id": "tt7587890",
+    "release_year": 2018
+  },
+  {
+    "id": 46533,
+    "rank": 14,
+    "adult": 0,
+    "title": "The Americans",
+    "mediatype": "show",
+    "imdb_id": "tt2149175",
+    "release_year": 2013
+  },
+  {
+    "id": 456,
+    "rank": 15,
+    "adult": 0,
+    "title": "The Simpsons",
+    "mediatype": "show",
+    "imdb_id": "tt0096697",
+    "release_year": 1989
   },
   {
     "id": 60622,
-    "rank": 18,
+    "rank": 16,
     "adult": 0,
     "title": "Fargo",
     "mediatype": "show",
@@ -161,21 +143,39 @@
     "release_year": 2014
   },
   {
-    "id": 141,
-    "rank": 19,
+    "id": 61662,
+    "rank": 17,
     "adult": 0,
-    "title": "Cheers",
+    "title": "Schitt's Creek",
     "mediatype": "show",
-    "imdb_id": "tt0083399",
-    "release_year": 1982
+    "imdb_id": "tt3526078",
+    "release_year": 2015
   },
   {
-    "id": 208921,
+    "id": 245927,
+    "rank": 18,
+    "adult": 0,
+    "title": "Paradise",
+    "mediatype": "show",
+    "imdb_id": "tt27444205",
+    "release_year": 2025
+  },
+  {
+    "id": 308762,
+    "rank": 19,
+    "adult": 0,
+    "title": "Crime in Progress",
+    "mediatype": "show",
+    "imdb_id": "tt39219780",
+    "release_year": 2026
+  },
+  {
+    "id": 136315,
     "rank": 20,
     "adult": 0,
-    "title": "Rivals",
+    "title": "The Bear",
     "mediatype": "show",
-    "imdb_id": "tt21906238",
-    "release_year": 2024
+    "imdb_id": "tt14452776",
+    "release_year": 2022
   }
 ]
