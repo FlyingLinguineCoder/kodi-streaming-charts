@@ -1,9 +1,9 @@
 {
-  "generated_at_utc": "2026-12-23T20:46:05.292396+00:00",
+  "generated_at_utc": "2026-12-24T10:39:31.688326+00:00",
   "purpose": "Diagnostic only; no Kodi widget generated",
   "window": {
-    "start": "2026-12-23",
-    "end": "2027-03-23"
+    "start": "2026-12-24",
+    "end": "2027-03-24"
   },
   "limitations": "Calendar labels nominate candidates, not confirmed premieres. Release years do not prove first-ever subscription availability. An untyped premiere, season bundle, or season arrival without a premiere label requires review. Month-only listings are omitted. Movie review records identify films to check for a first U.S. subscription release. Audit-only dates lack a matching calendar entry.",
   "sources": [
@@ -11,9 +11,9 @@
       "url": "https://press.disneyplus.com/news/next-on-disney-plus-december-2026",
       "status": "parsed",
       "text_blocks": 289,
-      "upcoming_dated_entries": 34,
+      "upcoming_dated_entries": 33,
       "movie_candidates": 3,
-      "series_premiere_candidates": 3,
+      "series_premiere_candidates": 2,
       "new_season_candidates": 0
     },
     {
@@ -37,18 +37,6 @@
     }
   ],
   "results": [
-    {
-      "date": "2026-12-23",
-      "services": [
-        "disney-plus",
-        "hulu"
-      ],
-      "title": "Disney Twisted-Wonderland: The Animation - Episode of Savanaclaw (Season 1) (Disney+ Original) – Premiere",
-      "release_year": null,
-      "classification": "series_premiere_candidate",
-      "confidence": "medium",
-      "source": "https://press.disneyplus.com/news/next-on-disney-plus-december-2026"
-    },
     {
       "date": "2026-12-24",
       "services": [
@@ -3175,7 +3163,7 @@
   ],
   "movie_review": {
     "audit_status": "available",
-    "audit_generated_at_utc": "2026-12-23T10:24:30.789482+00:00",
+    "audit_generated_at_utc": "2026-12-23T20:46:23.530620+00:00",
     "candidates": []
   }
 }

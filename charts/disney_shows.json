@@ -36,13 +36,13 @@
     "release_year": 2022
   },
   {
-    "id": 60572,
+    "id": 75219,
     "rank": 5,
     "adult": 0,
-    "title": "Pokémon",
+    "title": "9-1-1",
     "mediatype": "show",
-    "imdb_id": "tt0168366",
-    "release_year": 1997
+    "imdb_id": "tt7235466",
+    "release_year": 2018
   },
   {
     "id": 1416,
@@ -54,35 +54,17 @@
     "release_year": 2005
   },
   {
-    "id": 75219,
+    "id": 60572,
     "rank": 7,
     "adult": 0,
-    "title": "9-1-1",
+    "title": "Pokémon",
     "mediatype": "show",
-    "imdb_id": "tt7235466",
-    "release_year": 2018
-  },
-  {
-    "id": 693,
-    "rank": 8,
-    "adult": 0,
-    "title": "Desperate Housewives",
-    "mediatype": "show",
-    "imdb_id": "tt0410975",
-    "release_year": 2004
-  },
-  {
-    "id": 208569,
-    "rank": 9,
-    "adult": 0,
-    "title": "Will Trent",
-    "mediatype": "show",
-    "imdb_id": "tt17543592",
-    "release_year": 2023
+    "imdb_id": "tt0168366",
+    "release_year": 1997
   },
   {
     "id": 83867,
-    "rank": 10,
+    "rank": 8,
     "adult": 0,
     "title": "Andor",
     "mediatype": "show",
@@ -90,17 +72,62 @@
     "release_year": 2022
   },
   {
-    "id": 198178,
+    "id": 693,
+    "rank": 9,
+    "adult": 0,
+    "title": "Desperate Housewives",
+    "mediatype": "show",
+    "imdb_id": "tt0410975",
+    "release_year": 2004
+  },
+  {
+    "id": 82728,
+    "rank": 10,
+    "adult": 0,
+    "title": "Bluey",
+    "mediatype": "show",
+    "imdb_id": "tt7678620",
+    "release_year": 2018
+  },
+  {
+    "id": 1678,
     "rank": 11,
     "adult": 0,
-    "title": "Wonder Man",
+    "title": "The Golden Girls",
     "mediatype": "show",
-    "imdb_id": "tt21066182",
-    "release_year": 2026
+    "imdb_id": "tt0088526",
+    "release_year": 1985
+  },
+  {
+    "id": 155631,
+    "rank": 12,
+    "adult": 0,
+    "title": "The Santa Clauses",
+    "mediatype": "show",
+    "imdb_id": "tt17047510",
+    "release_year": 2022
+  },
+  {
+    "id": 208569,
+    "rank": 13,
+    "adult": 0,
+    "title": "Will Trent",
+    "mediatype": "show",
+    "imdb_id": "tt17543592",
+    "release_year": 2023
+  },
+  {
+    "id": 61617,
+    "rank": 14,
+    "adult": 0,
+    "title": "Over the Garden Wall",
+    "mediatype": "show",
+    "imdb_id": "tt3718778",
+    "release_year": 2014
   },
   {
     "id": 67178,
-    "rank": 12,
+    "rank": 15,
     "adult": 0,
     "title": "Marvel's The Punisher",
     "mediatype": "show",
@@ -109,39 +136,12 @@
   },
   {
     "id": 1417,
-    "rank": 13,
+    "rank": 16,
     "adult": 0,
     "title": "Glee",
     "mediatype": "show",
     "imdb_id": "tt1327801",
     "release_year": 2009
-  },
-  {
-    "id": 1508,
-    "rank": 14,
-    "adult": 0,
-    "title": "Dancing with the Stars",
-    "mediatype": "show",
-    "imdb_id": "tt0463398",
-    "release_year": 2005
-  },
-  {
-    "id": 61617,
-    "rank": 15,
-    "adult": 0,
-    "title": "Over the Garden Wall",
-    "mediatype": "show",
-    "imdb_id": "tt3718778",
-    "release_year": 2014
-  },
-  {
-    "id": 138502,
-    "rank": 16,
-    "adult": 0,
-    "title": "X-Men '97",
-    "mediatype": "show",
-    "imdb_id": "tt16026746",
-    "release_year": 2024
   },
   {
     "id": 202555,
@@ -153,30 +153,30 @@
     "release_year": 2025
   },
   {
-    "id": 82728,
+    "id": 198178,
     "rank": 18,
     "adult": 0,
-    "title": "Bluey",
+    "title": "Wonder Man",
     "mediatype": "show",
-    "imdb_id": "tt7678620",
-    "release_year": 2018
+    "imdb_id": "tt21066182",
+    "release_year": 2026
   },
   {
-    "id": 1678,
+    "id": 2004,
     "rank": 19,
     "adult": 0,
-    "title": "The Golden Girls",
+    "title": "Malcolm in the Middle",
     "mediatype": "show",
-    "imdb_id": "tt0088526",
-    "release_year": 1985
+    "imdb_id": "tt0212671",
+    "release_year": 2000
   },
   {
-    "id": 88329,
+    "id": 4556,
     "rank": 20,
     "adult": 0,
-    "title": "Hawkeye",
+    "title": "Scrubs",
     "mediatype": "show",
-    "imdb_id": "tt10160804",
-    "release_year": 2021
+    "imdb_id": "tt0285403",
+    "release_year": 2001
   }
 ]

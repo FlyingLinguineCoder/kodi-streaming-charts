@@ -18,17 +18,8 @@
     "release_year": 2026
   },
   {
-    "id": 259909,
-    "rank": 3,
-    "adult": 0,
-    "title": "Dexter: Resurrection",
-    "mediatype": "show",
-    "imdb_id": "tt33043892",
-    "release_year": 2025
-  },
-  {
     "id": 153312,
-    "rank": 4,
+    "rank": 3,
     "adult": 0,
     "title": "Tulsa King",
     "mediatype": "show",
@@ -36,22 +27,31 @@
     "release_year": 2022
   },
   {
-    "id": 303630,
-    "rank": 5,
+    "id": 259909,
+    "rank": 4,
     "adult": 0,
-    "title": "Cupertino",
+    "title": "Dexter: Resurrection",
     "mediatype": "show",
-    "imdb_id": "tt33270224",
-    "release_year": 2026
+    "imdb_id": "tt33043892",
+    "release_year": 2025
   },
   {
     "id": 247718,
-    "rank": 6,
+    "rank": 5,
     "adult": 0,
     "title": "MobLand",
     "mediatype": "show",
     "imdb_id": "tt31510819",
     "release_year": 2025
+  },
+  {
+    "id": 303630,
+    "rank": 6,
+    "adult": 0,
+    "title": "Cupertino",
+    "mediatype": "show",
+    "imdb_id": "tt33270224",
+    "release_year": 2026
   },
   {
     "id": 6357,
@@ -72,17 +72,8 @@
     "release_year": 2021
   },
   {
-    "id": 2190,
-    "rank": 9,
-    "adult": 0,
-    "title": "South Park",
-    "mediatype": "show",
-    "imdb_id": "tt0121955",
-    "release_year": 1997
-  },
-  {
     "id": 113962,
-    "rank": 10,
+    "rank": 9,
     "adult": 0,
     "title": "Lioness",
     "mediatype": "show",
@@ -91,7 +82,7 @@
   },
   {
     "id": 157741,
-    "rank": 11,
+    "rank": 10,
     "adult": 0,
     "title": "Landman",
     "mediatype": "show",
@@ -99,13 +90,22 @@
     "release_year": 2024
   },
   {
-    "id": 1920,
+    "id": 2190,
+    "rank": 11,
+    "adult": 0,
+    "title": "South Park",
+    "mediatype": "show",
+    "imdb_id": "tt0121955",
+    "release_year": 1997
+  },
+  {
+    "id": 1972,
     "rank": 12,
     "adult": 0,
-    "title": "Twin Peaks",
+    "title": "Battlestar Galactica",
     "mediatype": "show",
-    "imdb_id": "tt0098936",
-    "release_year": 1990
+    "imdb_id": "tt0407362",
+    "release_year": 2004
   },
   {
     "id": 1405,
@@ -126,13 +126,13 @@
     "release_year": 2000
   },
   {
-    "id": 219971,
+    "id": 655,
     "rank": 15,
     "adult": 0,
-    "title": "The Agency",
+    "title": "Star Trek: The Next Generation",
     "mediatype": "show",
-    "imdb_id": "tt26656917",
-    "release_year": 2024
+    "imdb_id": "tt0092455",
+    "release_year": 1987
   },
   {
     "id": 253391,
@@ -144,8 +144,26 @@
     "release_year": 2025
   },
   {
-    "id": 58957,
+    "id": 1920,
     "rank": 17,
+    "adult": 0,
+    "title": "Twin Peaks",
+    "mediatype": "show",
+    "imdb_id": "tt0098936",
+    "release_year": 1990
+  },
+  {
+    "id": 219971,
+    "rank": 18,
+    "adult": 0,
+    "title": "The Agency",
+    "mediatype": "show",
+    "imdb_id": "tt26656917",
+    "release_year": 2024
+  },
+  {
+    "id": 58957,
+    "rank": 19,
     "adult": 0,
     "title": "Nathan for You",
     "mediatype": "show",
@@ -153,30 +171,12 @@
     "release_year": 2013
   },
   {
-    "id": 655,
-    "rank": 18,
-    "adult": 0,
-    "title": "Star Trek: The Next Generation",
-    "mediatype": "show",
-    "imdb_id": "tt0092455",
-    "release_year": 1987
-  },
-  {
-    "id": 211288,
-    "rank": 19,
-    "adult": 0,
-    "title": "Tracker",
-    "mediatype": "show",
-    "imdb_id": "tt13875494",
-    "release_year": 2024
-  },
-  {
-    "id": 1972,
+    "id": 305997,
     "rank": 20,
     "adult": 0,
-    "title": "Battlestar Galactica",
+    "title": "Harlan Coben's Final Twist",
     "mediatype": "show",
-    "imdb_id": "tt0407362",
-    "release_year": 2004
+    "imdb_id": "tt36852013",
+    "release_year": 2026
   }
 ]

@@ -18,8 +18,17 @@
     "release_year": 2026
   },
   {
-    "id": 117488,
+    "id": 1400,
     "rank": 3,
+    "adult": 0,
+    "title": "Seinfeld",
+    "mediatype": "show",
+    "imdb_id": "tt0098904",
+    "release_year": 1989
+  },
+  {
+    "id": 117488,
+    "rank": 4,
     "adult": 0,
     "title": "Yellowjackets",
     "mediatype": "show",
@@ -28,21 +37,12 @@
   },
   {
     "id": 251941,
-    "rank": 4,
+    "rank": 5,
     "adult": 0,
     "title": "St. Denis Medical",
     "mediatype": "show",
     "imdb_id": "tt21433690",
     "release_year": 2024
-  },
-  {
-    "id": 93870,
-    "rank": 5,
-    "adult": 0,
-    "title": "SAS Rogue Heroes",
-    "mediatype": "show",
-    "imdb_id": "tt10405370",
-    "release_year": 2022
   },
   {
     "id": 291507,
@@ -63,17 +63,8 @@
     "release_year": 2023
   },
   {
-    "id": 255355,
-    "rank": 8,
-    "adult": 0,
-    "title": "Amandaland",
-    "mediatype": "show",
-    "imdb_id": "tt33305711",
-    "release_year": 2025
-  },
-  {
     "id": 225385,
-    "rank": 9,
+    "rank": 8,
     "adult": 0,
     "title": "Black Doves",
     "mediatype": "show",
@@ -81,13 +72,22 @@
     "release_year": 2024
   },
   {
-    "id": 261317,
+    "id": 93870,
+    "rank": 9,
+    "adult": 0,
+    "title": "SAS Rogue Heroes",
+    "mediatype": "show",
+    "imdb_id": "tt10405370",
+    "release_year": 2022
+  },
+  {
+    "id": 258165,
     "rank": 10,
     "adult": 0,
-    "title": "Mistletoe Murders",
+    "title": "East of Eden",
     "mediatype": "show",
-    "imdb_id": "tt32378211",
-    "release_year": 2024
+    "imdb_id": "tt21097264",
+    "release_year": 2026
   },
   {
     "id": 81991,
@@ -99,53 +99,8 @@
     "release_year": 2018
   },
   {
-    "id": 258165,
-    "rank": 12,
-    "adult": 0,
-    "title": "East of Eden",
-    "mediatype": "show",
-    "imdb_id": "tt21097264",
-    "release_year": 2026
-  },
-  {
-    "id": 291084,
-    "rank": 13,
-    "adult": 0,
-    "title": "Best Medicine",
-    "mediatype": "show",
-    "imdb_id": "tt36885662",
-    "release_year": 2026
-  },
-  {
-    "id": 203857,
-    "rank": 14,
-    "adult": 0,
-    "title": "The Diplomat",
-    "mediatype": "show",
-    "imdb_id": "tt17491088",
-    "release_year": 2023
-  },
-  {
-    "id": 67384,
-    "rank": 15,
-    "adult": 0,
-    "title": "Goliath",
-    "mediatype": "show",
-    "imdb_id": "tt4687880",
-    "release_year": 2016
-  },
-  {
-    "id": 1400,
-    "rank": 16,
-    "adult": 0,
-    "title": "Seinfeld",
-    "mediatype": "show",
-    "imdb_id": "tt0098904",
-    "release_year": 1989
-  },
-  {
     "id": 294607,
-    "rank": 17,
+    "rank": 12,
     "adult": 0,
     "title": "Trinity",
     "mediatype": "show",
@@ -153,8 +108,26 @@
     "release_year": 2026
   },
   {
+    "id": 67384,
+    "rank": 13,
+    "adult": 0,
+    "title": "Goliath",
+    "mediatype": "show",
+    "imdb_id": "tt4687880",
+    "release_year": 2016
+  },
+  {
+    "id": 261317,
+    "rank": 14,
+    "adult": 0,
+    "title": "Mistletoe Murders",
+    "mediatype": "show",
+    "imdb_id": "tt32378211",
+    "release_year": 2024
+  },
+  {
     "id": 244447,
-    "rank": 18,
+    "rank": 15,
     "adult": 0,
     "title": "The Hunting Wives",
     "mediatype": "show",
@@ -162,21 +135,48 @@
     "release_year": 2025
   },
   {
-    "id": 214162,
-    "rank": 19,
+    "id": 255355,
+    "rank": 16,
     "adult": 0,
-    "title": "Animal Control",
+    "title": "Amandaland",
     "mediatype": "show",
-    "imdb_id": "tt21376524",
-    "release_year": 2023
+    "imdb_id": "tt33305711",
+    "release_year": 2025
   },
   {
     "id": 288672,
-    "rank": 20,
+    "rank": 17,
     "adult": 0,
     "title": "Pride and Prejudice",
     "mediatype": "show",
     "imdb_id": "tt36475261",
+    "release_year": 2026
+  },
+  {
+    "id": 203857,
+    "rank": 18,
+    "adult": 0,
+    "title": "The Diplomat",
+    "mediatype": "show",
+    "imdb_id": "tt17491088",
+    "release_year": 2023
+  },
+  {
+    "id": 291084,
+    "rank": 19,
+    "adult": 0,
+    "title": "Best Medicine",
+    "mediatype": "show",
+    "imdb_id": "tt36885662",
+    "release_year": 2026
+  },
+  {
+    "id": 342511,
+    "rank": 20,
+    "adult": 0,
+    "title": "Raising the Cannons",
+    "mediatype": "show",
+    "imdb_id": "tt43098190",
     "release_year": 2026
   }
 ]
