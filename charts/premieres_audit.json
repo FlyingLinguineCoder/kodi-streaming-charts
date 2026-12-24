@@ -1,64 +1,14 @@
 {
-  "generated_at_utc": "2026-12-23T20:46:23.530620+00:00",
+  "generated_at_utc": "2026-12-24T10:39:48.904457+00:00",
   "purpose": "Diagnostic audit only; no verified Kodi widget",
   "source": "Powered by Galaxy Movies - https://www.galaxymovies.app",
   "metadata_source": "MDBList",
   "metadata_configured": true,
   "limitations": "MDBList watch_providers are not proof of past availability; announced dates may change; change-feed history begins when this workflow was installed. No complete historical subscription catalog is available, so no candidate is confirmed as a premiere.",
   "counts": {
-    "potential_premiere_unverified": 5
+    "potential_premiere_unverified": 6
   },
   "candidates": [
-    {
-      "tmdb_id": 1395907,
-      "media_type": "movie",
-      "title": "Adhure Hum Adhure Tum",
-      "streaming_dates": {
-        "netflix": "2026-12-24"
-      },
-      "earliest_streaming_date": "2026-12-24",
-      "observed_previous_services": [],
-      "earlier_announced_arrivals": {},
-      "metadata": {
-        "type": "movie",
-        "title": "Adhure Hum Adhure Tum",
-        "year": 2026,
-        "released": "2026-12-24",
-        "released_digital": "2026-12-24",
-        "runtime": 119
-      },
-      "mdblist_watch_providers": [],
-      "other_watch_providers": [],
-      "status": "potential_premiere_unverified",
-      "reasons": [
-        "No transfer evidence found in incomplete sources; not verified"
-      ]
-    },
-    {
-      "tmdb_id": 1313587,
-      "media_type": "movie",
-      "title": "Grotesqqque",
-      "streaming_dates": {
-        "netflix": "2026-12-24"
-      },
-      "earliest_streaming_date": "2026-12-24",
-      "observed_previous_services": [],
-      "earlier_announced_arrivals": {},
-      "metadata": {
-        "type": "movie",
-        "title": "GROTESQQQUE",
-        "year": 2026,
-        "released": "2026-11-06",
-        "released_digital": "2026-12-25",
-        "runtime": 104
-      },
-      "mdblist_watch_providers": [],
-      "other_watch_providers": [],
-      "status": "potential_premiere_unverified",
-      "reasons": [
-        "No transfer evidence found in incomplete sources; not verified"
-      ]
-    },
     {
       "tmdb_id": 1579433,
       "media_type": "movie",
@@ -126,6 +76,81 @@
         "released": "2027-01-06",
         "released_digital": "2027-01-06",
         "runtime": 101
+      },
+      "mdblist_watch_providers": [],
+      "other_watch_providers": [],
+      "status": "potential_premiere_unverified",
+      "reasons": [
+        "No transfer evidence found in incomplete sources; not verified"
+      ]
+    },
+    {
+      "tmdb_id": 1532610,
+      "media_type": "movie",
+      "title": "Ink",
+      "streaming_dates": {
+        "netflix": "2027-01-08"
+      },
+      "earliest_streaming_date": "2027-01-08",
+      "observed_previous_services": [],
+      "earlier_announced_arrivals": {},
+      "metadata": {
+        "type": "movie",
+        "title": "INK",
+        "year": 2026,
+        "released": "2026-12-10",
+        "released_digital": "2027-01-08",
+        "runtime": 116
+      },
+      "mdblist_watch_providers": [],
+      "other_watch_providers": [],
+      "status": "potential_premiere_unverified",
+      "reasons": [
+        "No transfer evidence found in incomplete sources; not verified"
+      ]
+    },
+    {
+      "tmdb_id": 1727381,
+      "media_type": "movie",
+      "title": "Jon Rudnitsky: Special Boy",
+      "streaming_dates": {
+        "netflix": "2027-01-12"
+      },
+      "earliest_streaming_date": "2027-01-12",
+      "observed_previous_services": [],
+      "earlier_announced_arrivals": {},
+      "metadata": {
+        "type": "movie",
+        "title": "Jon Rudnitsky: Special Boy",
+        "year": 2027,
+        "released": "2027-01-12",
+        "released_digital": "2027-01-12",
+        "runtime": 65
+      },
+      "mdblist_watch_providers": [],
+      "other_watch_providers": [],
+      "status": "potential_premiere_unverified",
+      "reasons": [
+        "No transfer evidence found in incomplete sources; not verified"
+      ]
+    },
+    {
+      "tmdb_id": 1885933,
+      "media_type": "movie",
+      "title": "Al Michaels Was There",
+      "streaming_dates": {
+        "amazon-prime-video": "2027-01-14"
+      },
+      "earliest_streaming_date": "2027-01-14",
+      "observed_previous_services": [],
+      "earlier_announced_arrivals": {},
+      "metadata": {
+        "type": "movie",
+        "title": "Al Michaels Was There",
+        "year": 2027,
+        "released": "2027-01-14",
+        "released_digital": "2027-01-14",
+        "runtime": null
       },
       "mdblist_watch_providers": [],
       "other_watch_providers": [],
