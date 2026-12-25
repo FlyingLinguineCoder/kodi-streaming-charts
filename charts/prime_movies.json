@@ -36,17 +36,8 @@
     "release_year": 1954
   },
   {
-    "id": 1283515,
-    "rank": 5,
-    "adult": 0,
-    "title": "Verity",
-    "mediatype": "movie",
-    "imdb_id": "tt32261958",
-    "release_year": 2026
-  },
-  {
     "id": 9647,
-    "rank": 6,
+    "rank": 5,
     "adult": 0,
     "title": "Scrooged",
     "mediatype": "movie",
@@ -55,12 +46,21 @@
   },
   {
     "id": 10147,
-    "rank": 7,
+    "rank": 6,
     "adult": 0,
     "title": "Bad Santa",
     "mediatype": "movie",
     "imdb_id": "tt0307987",
     "release_year": 2003
+  },
+  {
+    "id": 11881,
+    "rank": 7,
+    "adult": 0,
+    "title": "Miracle on 34th Street",
+    "mediatype": "movie",
+    "imdb_id": "tt0039628",
+    "release_year": 1947
   },
   {
     "id": 9043,
@@ -72,17 +72,8 @@
     "release_year": 2005
   },
   {
-    "id": 11881,
-    "rank": 9,
-    "adult": 0,
-    "title": "Miracle on 34th Street",
-    "mediatype": "movie",
-    "imdb_id": "tt0039628",
-    "release_year": 1947
-  },
-  {
     "id": 9279,
-    "rank": 10,
+    "rank": 9,
     "adult": 0,
     "title": "Jingle All the Way",
     "mediatype": "movie",
@@ -90,12 +81,21 @@
     "release_year": 1996
   },
   {
-    "id": 687163,
+    "id": 287903,
+    "rank": 10,
+    "adult": 0,
+    "title": "Krampus",
+    "mediatype": "movie",
+    "imdb_id": "tt3850590",
+    "release_year": 2015
+  },
+  {
+    "id": 1283515,
     "rank": 11,
     "adult": 0,
-    "title": "Project Hail Mary",
+    "title": "Verity",
     "mediatype": "movie",
-    "imdb_id": "tt12042730",
+    "imdb_id": "tt32261958",
     "release_year": 2026
   },
   {
@@ -108,53 +108,35 @@
     "release_year": 2026
   },
   {
-    "id": 287903,
+    "id": 20785,
     "rank": 13,
     "adult": 0,
-    "title": "Krampus",
+    "title": "Emmet Otter's Jug-Band Christmas",
     "mediatype": "movie",
-    "imdb_id": "tt3850590",
-    "release_year": 2015
+    "imdb_id": "tt0075988",
+    "release_year": 1977
   },
   {
-    "id": 845781,
+    "id": 23908,
     "rank": 14,
     "adult": 0,
-    "title": "Red One",
+    "title": "A Midnight Clear",
     "mediatype": "movie",
-    "imdb_id": "tt14948432",
-    "release_year": 2024
+    "imdb_id": "tt0102443",
+    "release_year": 1992
   },
   {
-    "id": 1471733,
+    "id": 687163,
     "rank": 15,
     "adult": 0,
-    "title": "Jebus",
+    "title": "Project Hail Mary",
     "mediatype": "movie",
-    "imdb_id": "tt36590996",
-    "release_year": 2025
-  },
-  {
-    "id": 1212523,
-    "rank": 16,
-    "adult": 0,
-    "title": "Betray",
-    "mediatype": "movie",
-    "imdb_id": "tt27553457",
-    "release_year": 2023
-  },
-  {
-    "id": 13669,
-    "rank": 17,
-    "adult": 0,
-    "title": "Christmas in Connecticut",
-    "mediatype": "movie",
-    "imdb_id": "tt0037595",
-    "release_year": 1945
+    "imdb_id": "tt12042730",
+    "release_year": 2026
   },
   {
     "id": 16716,
-    "rank": 18,
+    "rank": 16,
     "adult": 0,
     "title": "A Christmas Carol",
     "mediatype": "movie",
@@ -162,8 +144,17 @@
     "release_year": 1999
   },
   {
+    "id": 845781,
+    "rank": 17,
+    "adult": 0,
+    "title": "Red One",
+    "mediatype": "movie",
+    "imdb_id": "tt14948432",
+    "release_year": 2024
+  },
+  {
     "id": 10872,
-    "rank": 19,
+    "rank": 18,
     "adult": 0,
     "title": "The Ref",
     "mediatype": "movie",
@@ -171,12 +162,21 @@
     "release_year": 1994
   },
   {
-    "id": 20785,
+    "id": 13669,
+    "rank": 19,
+    "adult": 0,
+    "title": "Christmas in Connecticut",
+    "mediatype": "movie",
+    "imdb_id": "tt0037595",
+    "release_year": 1945
+  },
+  {
+    "id": 1471733,
     "rank": 20,
     "adult": 0,
-    "title": "Emmet Otter's Jug-Band Christmas",
+    "title": "Jebus",
     "mediatype": "movie",
-    "imdb_id": "tt0075988",
-    "release_year": 1977
+    "imdb_id": "tt36590996",
+    "release_year": 2025
   }
 ]
