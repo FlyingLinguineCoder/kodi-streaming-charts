@@ -1,31 +1,31 @@
 {
-  "generated_at_utc": "2026-12-24T20:43:28.399845+00:00",
+  "generated_at_utc": "2026-12-25T10:47:17.911091+00:00",
   "purpose": "Diagnostic audit only; no verified Kodi widget",
   "source": "Powered by Galaxy Movies - https://www.galaxymovies.app",
   "metadata_source": "MDBList",
   "metadata_configured": true,
   "limitations": "MDBList watch_providers are not proof of past availability; announced dates may change; change-feed history begins when this workflow was installed. No complete historical subscription catalog is available, so no candidate is confirmed as a premiere.",
   "counts": {
-    "potential_premiere_unverified": 6
+    "potential_premiere_unverified": 8
   },
   "candidates": [
     {
-      "tmdb_id": 1579433,
+      "tmdb_id": 1766439,
       "media_type": "movie",
-      "title": "Mission: Cross 2",
+      "title": "Dolphins: My Close Encounters",
       "streaming_dates": {
-        "netflix": "2026-12-25"
+        "netflix": "2026-12-28"
       },
-      "earliest_streaming_date": "2026-12-25",
+      "earliest_streaming_date": "2026-12-28",
       "observed_previous_services": [],
       "earlier_announced_arrivals": {},
       "metadata": {
         "type": "movie",
-        "title": "Mission: Cross 2",
+        "title": "Dolphins: My Close Encounters",
         "year": 2026,
-        "released": "2026-12-25",
-        "released_digital": "2026-12-25",
-        "runtime": 113
+        "released": "2026-09-28",
+        "released_digital": "2026-12-28",
+        "runtime": 80
       },
       "mdblist_watch_providers": [],
       "other_watch_providers": [],
@@ -87,7 +87,7 @@
     {
       "tmdb_id": 1532610,
       "media_type": "movie",
-      "title": "Ink",
+      "title": "INK",
       "streaming_dates": {
         "netflix": "2027-01-08"
       },
@@ -151,6 +151,56 @@
         "released": "2027-01-14",
         "released_digital": "2027-01-14",
         "runtime": null
+      },
+      "mdblist_watch_providers": [],
+      "other_watch_providers": [],
+      "status": "potential_premiere_unverified",
+      "reasons": [
+        "No transfer evidence found in incomplete sources; not verified"
+      ]
+    },
+    {
+      "tmdb_id": 1378760,
+      "media_type": "movie",
+      "title": "Painter",
+      "streaming_dates": {
+        "hulu": "2027-01-15"
+      },
+      "earliest_streaming_date": "2027-01-15",
+      "observed_previous_services": [],
+      "earlier_announced_arrivals": {},
+      "metadata": {
+        "type": "movie",
+        "title": "Painter",
+        "year": 2027,
+        "released": "2027-01-15",
+        "released_digital": "2027-01-15",
+        "runtime": 90
+      },
+      "mdblist_watch_providers": [],
+      "other_watch_providers": [],
+      "status": "potential_premiere_unverified",
+      "reasons": [
+        "No transfer evidence found in incomplete sources; not verified"
+      ]
+    },
+    {
+      "tmdb_id": 701244,
+      "media_type": "movie",
+      "title": "The Take",
+      "streaming_dates": {
+        "netflix": "2027-01-15"
+      },
+      "earliest_streaming_date": "2027-01-15",
+      "observed_previous_services": [],
+      "earlier_announced_arrivals": {},
+      "metadata": {
+        "type": "movie",
+        "title": "The Take",
+        "year": 2027,
+        "released": "2027-01-15",
+        "released_digital": "2027-01-15",
+        "runtime": 105
       },
       "mdblist_watch_providers": [],
       "other_watch_providers": [],
