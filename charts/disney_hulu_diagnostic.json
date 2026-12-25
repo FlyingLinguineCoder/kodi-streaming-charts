@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-25T10:46:52.332014+00:00",
+  "generated_at_utc": "2026-12-25T20:38:27.046028+00:00",
   "purpose": "Diagnostic only; no Kodi widget generated",
   "window": {
     "start": "2026-12-25",
@@ -3129,7 +3129,15 @@
   ],
   "movie_review": {
     "audit_status": "available",
-    "audit_generated_at_utc": "2026-12-24T20:43:28.399845+00:00",
-    "candidates": []
+    "audit_generated_at_utc": "2026-12-25T10:47:17.911091+00:00",
+    "candidates": [
+      {
+        "title": "Painter",
+        "tmdb_id": 1378760,
+        "service": "hulu",
+        "date": "2027-01-15",
+        "evidence": "movie_audit_only"
+      }
+    ]
   }
 }
