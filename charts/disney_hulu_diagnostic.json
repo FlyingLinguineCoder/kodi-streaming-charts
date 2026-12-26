@@ -1,9 +1,9 @@
 {
-  "generated_at_utc": "2026-12-25T20:38:27.046028+00:00",
+  "generated_at_utc": "2026-12-26T10:16:35.757696+00:00",
   "purpose": "Diagnostic only; no Kodi widget generated",
   "window": {
-    "start": "2026-12-25",
-    "end": "2027-03-25"
+    "start": "2026-12-26",
+    "end": "2027-03-26"
   },
   "limitations": "Calendar labels nominate candidates, not confirmed premieres. Release years do not prove first-ever subscription availability. An untyped premiere, season bundle, or season arrival without a premiere label requires review. Month-only listings are omitted. Movie review records identify films to check for a first U.S. subscription release. Audit-only dates lack a matching calendar entry.",
   "sources": [
@@ -11,8 +11,8 @@
       "url": "https://press.disneyplus.com/news/next-on-disney-plus-december-2026",
       "status": "parsed",
       "text_blocks": 289,
-      "upcoming_dated_entries": 30,
-      "movie_candidates": 3,
+      "upcoming_dated_entries": 26,
+      "movie_candidates": 2,
       "series_premiere_candidates": 2,
       "new_season_candidates": 0
     },
@@ -37,51 +37,6 @@
     }
   ],
   "results": [
-    {
-      "date": "2026-12-25",
-      "services": [
-        "disney-plus",
-        "hulu"
-      ],
-      "title": "Disney Parks Magical Christmas Day Parade (ABC) - Holiday Special",
-      "release_year": null,
-      "classification": "special_or_event_review",
-      "confidence": "low",
-      "source": "https://press.disneyplus.com/news/next-on-disney-plus-december-2026"
-    },
-    {
-      "date": "2026-12-25",
-      "services": [
-        "disney-plus"
-      ],
-      "title": "Dunk the Halls – Streaming Live @ 12pm ET",
-      "release_year": null,
-      "classification": "excluded_episode_or_live_event",
-      "confidence": "low",
-      "source": "https://press.disneyplus.com/news/next-on-disney-plus-december-2026"
-    },
-    {
-      "date": "2026-12-25",
-      "services": [
-        "hulu"
-      ],
-      "title": "Space Cadet (2024)",
-      "release_year": 2024,
-      "classification": "dated_movie_candidate",
-      "confidence": "medium",
-      "source": "https://press.disneyplus.com/news/next-on-disney-plus-december-2026"
-    },
-    {
-      "date": "2026-12-25",
-      "services": [
-        "hulu"
-      ],
-      "title": "Tokyo Revengers: War of the Three Titans Arc (Hulu Original) – Finale Episode",
-      "release_year": null,
-      "classification": "excluded_episode_or_live_event",
-      "confidence": "low",
-      "source": "https://press.disneyplus.com/news/next-on-disney-plus-december-2026"
-    },
     {
       "date": "2026-12-26",
       "services": [
@@ -3129,7 +3084,7 @@
   ],
   "movie_review": {
     "audit_status": "available",
-    "audit_generated_at_utc": "2026-12-25T10:47:17.911091+00:00",
+    "audit_generated_at_utc": "2026-12-25T20:38:52.739571+00:00",
     "candidates": [
       {
         "title": "Painter",
