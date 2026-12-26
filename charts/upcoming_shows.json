@@ -1,21 +1,5 @@
 [
   {
-    "id": 224377,
-    "title": "Harry Potter",
-    "mediatype": "show",
-    "premiere_date": "2026-12-25",
-    "premiere_type": "series",
-    "season": 1,
-    "services": [
-      "max"
-    ],
-    "description": "There is nothing special about Harry Potter - at least that's what his Aunt Petunia always says. On his 11th birthday, a letter of admittance to Hogwarts School of Witchcraft and Wizardry opens up a hidden world for Harry: one of fun, friendship and magic. But with this new adventure comes great risk as Harry…\n\nNew series listed for HBO Max on December 25, 2026. Schedule from TVmaze; U.S. streaming availability not independently verified.",
-    "source": "https://www.tvmaze.com/episodes/3581384/harry-potter-1x01-the-boy-who-lived",
-    "verification": "tvmaze_schedule_us_unverified",
-    "imdb_id": "tt13918446",
-    "rank": 1
-  },
-  {
     "id": 224021,
     "title": "Åremorden",
     "mediatype": "show",
@@ -29,7 +13,7 @@
     "source": "https://www.tvmaze.com/episodes/3824191/aremorden-2x01-episode-1",
     "verification": "tvmaze_schedule_us_unverified",
     "imdb_id": "tt23664162",
-    "rank": 2
+    "rank": 1
   },
   {
     "id": 293691,
@@ -45,7 +29,7 @@
     "source": "https://www.tvmaze.com/episodes/3824314/one-night-in-idaho-the-college-murders-2x01-episode-1",
     "verification": "tvmaze_schedule_us_unverified",
     "imdb_id": "tt32810392",
-    "rank": 3
+    "rank": 2
   },
   {
     "id": 277010,
@@ -61,7 +45,7 @@
     "source": "https://www.tvmaze.com/episodes/3812053/the-later-daters-2x01-tba",
     "verification": "tvmaze_schedule_us_unverified",
     "imdb_id": "tt34599590",
-    "rank": 4
+    "rank": 3
   },
   {
     "id": 243200,
@@ -77,7 +61,7 @@
     "source": "https://www.tvmaze.com/episodes/3797246/animal-2x01-tba",
     "verification": "tvmaze_schedule_us_unverified",
     "imdb_id": "tt30817086",
-    "rank": 5
+    "rank": 4
   },
   {
     "id": 217745,
@@ -93,7 +77,7 @@
     "source": "https://www.tvmaze.com/episodes/3843096/lol-qui-rira-le-dernier-5x01-tba",
     "verification": "tvmaze_schedule_us_unverified",
     "imdb_id": "tt23058150",
-    "rank": 6
+    "rank": 5
   },
   {
     "id": 344580,
@@ -109,7 +93,7 @@
     "source": "https://www.tvmaze.com/episodes/3844364/mark-robers-schooled-1x01-episode-1",
     "verification": "tvmaze_schedule_us_unverified",
     "imdb_id": "tt37961042",
-    "rank": 7
+    "rank": 6
   },
   {
     "id": 249037,
@@ -125,7 +109,7 @@
     "source": "https://www.tvmaze.com/episodes/3778067/the-twin-1x01-episode-1",
     "verification": "tvmaze_schedule_us_unverified",
     "imdb_id": "tt30495117",
-    "rank": 8
+    "rank": 7
   },
   {
     "id": 286867,
@@ -141,7 +125,7 @@
     "source": "https://www.tvmaze.com/episodes/3841074/too-hot-to-handle-italia-2x01-tba",
     "verification": "tvmaze_schedule_us_unverified",
     "imdb_id": "tt36255016",
-    "rank": 9
+    "rank": 8
   },
   {
     "id": 4656,
@@ -157,7 +141,7 @@
     "source": "https://www.tvmaze.com/episodes/3803425/wwe-monday-night-raw-34x01-1754-frost-bank-center-in-san-antonio-tx",
     "verification": "tvmaze_schedule_us_unverified",
     "imdb_id": "tt0185103",
-    "rank": 10
+    "rank": 9
   },
   {
     "id": 245684,
@@ -173,6 +157,22 @@
     "source": "https://www.tvmaze.com/episodes/3855229/culinary-class-wars-3x01-episode-1",
     "verification": "tvmaze_schedule_us_unverified",
     "imdb_id": "tt33040785",
+    "rank": 10
+  },
+  {
+    "id": 298802,
+    "title": "Bride of the Barrier Master",
+    "mediatype": "show",
+    "premiere_date": "2027-01-06",
+    "premiere_type": "series",
+    "season": 1,
+    "services": [
+      "netflix"
+    ],
+    "description": "For thousands of years, Japan has been protected by five clans wielding barrier-weaving magic. Born to a branch family of one such clan, eighteen-year-old Hana has always been stuck in the shadow of her more capable, beautiful, and popular twin sister. When a strong power awakens within Hana, she chooses to hide it so she…\n\nNew series listed for Netflix on January 6, 2027. Schedule from TVmaze; U.S. streaming availability not independently verified.",
+    "source": "https://www.tvmaze.com/episodes/3856904/bride-of-the-barrier-master-1x01-episode-1",
+    "verification": "tvmaze_schedule_us_unverified",
+    "imdb_id": "tt43577911",
     "rank": 11
   },
   {
@@ -976,6 +976,22 @@
     "rank": 61
   },
   {
+    "id": 212989,
+    "title": "Ninjago: Dragons Rising",
+    "mediatype": "show",
+    "premiere_date": "2027-04-01",
+    "premiere_type": "season",
+    "season": 5,
+    "services": [
+      "netflix"
+    ],
+    "description": "Many legendary realms have suddenly combined into one, but their union is unstable. A Spinjitzu Ninja Master must train a new generation of heroes to help find Elemental Dragons who can save the planet before the forces of evil use the same dragon energy to destroy this new world.\n\nSeason 5 listed for Netflix on April 1, 2027. Schedule from TVmaze; U.S. streaming availability not independently verified.",
+    "source": "https://www.tvmaze.com/episodes/3872577/ninjago-dragons-rising-5x01-the-evil-within",
+    "verification": "tvmaze_schedule_us_unverified",
+    "imdb_id": "tt27502465",
+    "rank": 62
+  },
+  {
     "id": 135934,
     "title": "The Legend of Vox Machina",
     "mediatype": "show",
@@ -989,7 +1005,7 @@
     "source": "https://www.tvmaze.com/episodes/3871738/the-legend-of-vox-machina-5x01-episode-1",
     "verification": "tvmaze_schedule_us_unverified",
     "imdb_id": "tt11247158",
-    "rank": 62
+    "rank": 63
   },
   {
     "id": 291368,
@@ -1005,7 +1021,7 @@
     "source": "https://www.tvmaze.com/episodes/3842139/wild-things-1x01-tba",
     "verification": "tvmaze_schedule_us_unverified",
     "imdb_id": "tt23099476",
-    "rank": 63
+    "rank": 64
   },
   {
     "id": 256322,
@@ -1021,6 +1037,6 @@
     "source": "https://www.tvmaze.com/episodes/3855223/motel-transylvania-1x01-episode-1",
     "verification": "tvmaze_schedule_us_unverified",
     "imdb_id": "tt32560827",
-    "rank": 64
+    "rank": 65
   }
 ]
