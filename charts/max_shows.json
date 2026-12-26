@@ -36,8 +36,17 @@
     "release_year": 2025
   },
   {
-    "id": 72748,
+    "id": 1668,
     "rank": 5,
+    "adult": 0,
+    "title": "Friends",
+    "mediatype": "show",
+    "imdb_id": "tt0108778",
+    "release_year": 1994
+  },
+  {
+    "id": 72748,
+    "rank": 6,
     "adult": 0,
     "title": "Strike",
     "mediatype": "show",
@@ -46,7 +55,7 @@
   },
   {
     "id": 61662,
-    "rank": 6,
+    "rank": 7,
     "adult": 0,
     "title": "Schitt's Creek",
     "mediatype": "show",
@@ -54,26 +63,8 @@
     "release_year": 2015
   },
   {
-    "id": 1668,
-    "rank": 7,
-    "adult": 0,
-    "title": "Friends",
-    "mediatype": "show",
-    "imdb_id": "tt0108778",
-    "release_year": 1994
-  },
-  {
-    "id": 1104,
-    "rank": 8,
-    "adult": 0,
-    "title": "Mad Men",
-    "mediatype": "show",
-    "imdb_id": "tt0804503",
-    "release_year": 2007
-  },
-  {
     "id": 2190,
-    "rank": 9,
+    "rank": 8,
     "adult": 0,
     "title": "South Park",
     "mediatype": "show",
@@ -82,7 +73,7 @@
   },
   {
     "id": 95350,
-    "rank": 10,
+    "rank": 9,
     "adult": 0,
     "title": "Lanterns",
     "mediatype": "show",
@@ -90,26 +81,8 @@
     "release_year": 2026
   },
   {
-    "id": 688,
-    "rank": 11,
-    "adult": 0,
-    "title": "The West Wing",
-    "mediatype": "show",
-    "imdb_id": "tt0200276",
-    "release_year": 1999
-  },
-  {
-    "id": 1418,
-    "rank": 12,
-    "adult": 0,
-    "title": "The Big Bang Theory",
-    "mediatype": "show",
-    "imdb_id": "tt0898266",
-    "release_year": 2007
-  },
-  {
     "id": 58957,
-    "rank": 13,
+    "rank": 10,
     "adult": 0,
     "title": "Nathan for You",
     "mediatype": "show",
@@ -118,12 +91,39 @@
   },
   {
     "id": 301507,
-    "rank": 14,
+    "rank": 11,
     "adult": 0,
     "title": "Heated Rivalry",
     "mediatype": "show",
     "imdb_id": "tt35495073",
     "release_year": 2025
+  },
+  {
+    "id": 1104,
+    "rank": 12,
+    "adult": 0,
+    "title": "Mad Men",
+    "mediatype": "show",
+    "imdb_id": "tt0804503",
+    "release_year": 2007
+  },
+  {
+    "id": 1418,
+    "rank": 13,
+    "adult": 0,
+    "title": "The Big Bang Theory",
+    "mediatype": "show",
+    "imdb_id": "tt0898266",
+    "release_year": 2007
+  },
+  {
+    "id": 688,
+    "rank": 14,
+    "adult": 0,
+    "title": "The West Wing",
+    "mediatype": "show",
+    "imdb_id": "tt0200276",
+    "release_year": 1999
   },
   {
     "id": 1398,
@@ -135,22 +135,22 @@
     "release_year": 1999
   },
   {
-    "id": 46648,
+    "id": 4613,
     "rank": 16,
+    "adult": 0,
+    "title": "Band of Brothers",
+    "mediatype": "show",
+    "imdb_id": "tt0185906",
+    "release_year": 2001
+  },
+  {
+    "id": 46648,
+    "rank": 17,
     "adult": 0,
     "title": "True Detective",
     "mediatype": "show",
     "imdb_id": "tt2356777",
     "release_year": 2014
-  },
-  {
-    "id": 1399,
-    "rank": 17,
-    "adult": 0,
-    "title": "Game of Thrones",
-    "mediatype": "show",
-    "imdb_id": "tt0944947",
-    "release_year": 2011
   },
   {
     "id": 204284,
@@ -162,21 +162,21 @@
     "release_year": 2022
   },
   {
-    "id": 90812,
+    "id": 273801,
     "rank": 19,
     "adult": 0,
-    "title": "Industry",
+    "title": "It's Florida, Man.",
     "mediatype": "show",
-    "imdb_id": "tt7671070",
-    "release_year": 2020
+    "imdb_id": "tt33745056",
+    "release_year": 2024
   },
   {
-    "id": 125935,
+    "id": 1399,
     "rank": 20,
     "adult": 0,
-    "title": "Abbott Elementary",
+    "title": "Game of Thrones",
     "mediatype": "show",
-    "imdb_id": "tt14218830",
-    "release_year": 2021
+    "imdb_id": "tt0944947",
+    "release_year": 2011
   }
 ]
