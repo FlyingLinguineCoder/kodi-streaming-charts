@@ -72,22 +72,22 @@
     "release_year": 2016
   },
   {
-    "id": 84773,
-    "rank": 9,
-    "adult": 0,
-    "title": "The Lord of the Rings: The Rings of Power",
-    "mediatype": "show",
-    "imdb_id": "tt7631058",
-    "release_year": 2022
-  },
-  {
     "id": 261317,
-    "rank": 10,
+    "rank": 9,
     "adult": 0,
     "title": "Mistletoe Murders",
     "mediatype": "show",
     "imdb_id": "tt32378211",
     "release_year": 2024
+  },
+  {
+    "id": 84773,
+    "rank": 10,
+    "adult": 0,
+    "title": "The Lord of the Rings: The Rings of Power",
+    "mediatype": "show",
+    "imdb_id": "tt7631058",
+    "release_year": 2022
   },
   {
     "id": 815,
@@ -99,13 +99,13 @@
     "release_year": 2003
   },
   {
-    "id": 4862,
+    "id": 207863,
     "rank": 12,
     "adult": 0,
-    "title": "I've Got a Secret",
+    "title": "Mayfair Witches",
     "mediatype": "show",
-    "imdb_id": "tt0044270",
-    "release_year": 1952
+    "imdb_id": "tt15428778",
+    "release_year": 2023
   },
   {
     "id": 1622,
@@ -117,21 +117,21 @@
     "release_year": 2005
   },
   {
-    "id": 207863,
+    "id": 255355,
     "rank": 14,
     "adult": 0,
-    "title": "Mayfair Witches",
+    "title": "Amandaland",
     "mediatype": "show",
-    "imdb_id": "tt15428778",
-    "release_year": 2023
+    "imdb_id": "tt33305711",
+    "release_year": 2025
   },
   {
-    "id": 156507,
+    "id": 108978,
     "rank": 15,
     "adult": 0,
-    "title": "Chloe",
+    "title": "Reacher",
     "mediatype": "show",
-    "imdb_id": "tt14412362",
+    "imdb_id": "tt9288030",
     "release_year": 2022
   },
   {
@@ -144,39 +144,39 @@
     "release_year": 2026
   },
   {
-    "id": 255355,
+    "id": 4862,
     "rank": 17,
     "adult": 0,
-    "title": "Amandaland",
+    "title": "I've Got a Secret",
     "mediatype": "show",
-    "imdb_id": "tt33305711",
-    "release_year": 2025
+    "imdb_id": "tt0044270",
+    "release_year": 1952
+  },
+  {
+    "id": 156507,
+    "rank": 18,
+    "adult": 0,
+    "title": "Chloe",
+    "mediatype": "show",
+    "imdb_id": "tt14412362",
+    "release_year": 2022
+  },
+  {
+    "id": 85077,
+    "rank": 19,
+    "adult": 0,
+    "title": "The Chosen",
+    "mediatype": "show",
+    "imdb_id": "tt5622316",
+    "release_year": 2019
   },
   {
     "id": 47141,
-    "rank": 18,
+    "rank": 20,
     "adult": 0,
     "title": "The Bridge",
     "mediatype": "show",
     "imdb_id": "tt2406376",
     "release_year": 2013
-  },
-  {
-    "id": 59134,
-    "rank": 19,
-    "adult": 0,
-    "title": "The Doctor Blake Mysteries",
-    "mediatype": "show",
-    "imdb_id": "tt2375720",
-    "release_year": 2013
-  },
-  {
-    "id": 108978,
-    "rank": 20,
-    "adult": 0,
-    "title": "Reacher",
-    "mediatype": "show",
-    "imdb_id": "tt9288030",
-    "release_year": 2022
   }
 ]
