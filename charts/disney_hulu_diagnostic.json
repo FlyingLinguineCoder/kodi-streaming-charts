@@ -1,9 +1,9 @@
 {
-  "generated_at_utc": "2026-12-26T19:27:47.096500+00:00",
+  "generated_at_utc": "2026-12-27T10:29:33.825866+00:00",
   "purpose": "Diagnostic only; no Kodi widget generated",
   "window": {
-    "start": "2026-12-26",
-    "end": "2027-03-26"
+    "start": "2026-12-27",
+    "end": "2027-03-27"
   },
   "limitations": "Calendar labels nominate candidates, not confirmed premieres. Release years do not prove first-ever subscription availability. An untyped premiere, season bundle, or season arrival without a premiere label requires review. Month-only listings are omitted. Movie review records identify films to check for a first U.S. subscription release. Audit-only dates lack a matching calendar entry.",
   "sources": [
@@ -11,9 +11,9 @@
       "url": "https://press.disneyplus.com/news/next-on-disney-plus-december-2026",
       "status": "parsed",
       "text_blocks": 289,
-      "upcoming_dated_entries": 26,
-      "movie_candidates": 2,
-      "series_premiere_candidates": 2,
+      "upcoming_dated_entries": 23,
+      "movie_candidates": 1,
+      "series_premiere_candidates": 1,
       "new_season_candidates": 0
     },
     {
@@ -37,40 +37,6 @@
     }
   ],
   "results": [
-    {
-      "date": "2026-12-26",
-      "services": [
-        "disney-plus",
-        "hulu"
-      ],
-      "title": "Animal Oddballs (Season 1) – Premiere @ 9pm ET",
-      "release_year": null,
-      "classification": "series_premiere_candidate",
-      "confidence": "medium",
-      "source": "https://press.disneyplus.com/news/next-on-disney-plus-december-2026"
-    },
-    {
-      "date": "2026-12-26",
-      "services": [
-        "disney-plus"
-      ],
-      "title": "Chibi Tiny Tales : Shorts (Season 8) – New Episode",
-      "release_year": null,
-      "classification": "excluded_episode_or_live_event",
-      "confidence": "low",
-      "source": "https://press.disneyplus.com/news/next-on-disney-plus-december-2026"
-    },
-    {
-      "date": "2026-12-26",
-      "services": [
-        "hulu"
-      ],
-      "title": "Forbidden Fruits (2026)",
-      "release_year": 2026,
-      "classification": "dated_movie_candidate",
-      "confidence": "medium",
-      "source": "https://press.disneyplus.com/news/next-on-disney-plus-december-2026"
-    },
     {
       "date": "2026-12-27",
       "services": [
@@ -3084,7 +3050,7 @@
   ],
   "movie_review": {
     "audit_status": "available",
-    "audit_generated_at_utc": "2026-12-26T10:16:54.608120+00:00",
+    "audit_generated_at_utc": "2026-12-26T19:28:04.256305+00:00",
     "candidates": [
       {
         "title": "Painter",
