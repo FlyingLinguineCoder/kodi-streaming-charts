@@ -1,9 +1,9 @@
 {
-  "generated_at_utc": "2026-12-27T19:51:58.760696+00:00",
+  "generated_at_utc": "2026-12-28T11:50:33.977921+00:00",
   "purpose": "Diagnostic only; no Kodi widget generated",
   "window": {
-    "start": "2026-12-27",
-    "end": "2027-03-27"
+    "start": "2026-12-28",
+    "end": "2027-03-28"
   },
   "limitations": "Calendar labels nominate candidates, not confirmed premieres. Release years do not prove first-ever subscription availability. An untyped premiere, season bundle, or season arrival without a premiere label requires review. Month-only listings are omitted. Movie review records identify films to check for a first U.S. subscription release. Audit-only dates lack a matching calendar entry.",
   "sources": [
@@ -11,8 +11,8 @@
       "url": "https://press.disneyplus.com/news/next-on-disney-plus-december-2026",
       "status": "parsed",
       "text_blocks": 289,
-      "upcoming_dated_entries": 23,
-      "movie_candidates": 1,
+      "upcoming_dated_entries": 20,
+      "movie_candidates": 0,
       "series_premiere_candidates": 1,
       "new_season_candidates": 0
     },
@@ -37,40 +37,6 @@
     }
   ],
   "results": [
-    {
-      "date": "2026-12-27",
-      "services": [
-        "hulu"
-      ],
-      "title": "The Mess Around with Hannah and Lamorne – New Podcast Episode",
-      "release_year": null,
-      "classification": "excluded_podcast",
-      "confidence": "low",
-      "source": "https://press.disneyplus.com/news/next-on-disney-plus-december-2026"
-    },
-    {
-      "date": "2026-12-27",
-      "services": [
-        "hulu"
-      ],
-      "title": "The Rivals of Amziah King (2025)",
-      "release_year": 2025,
-      "classification": "dated_movie_candidate",
-      "confidence": "medium",
-      "source": "https://press.disneyplus.com/news/next-on-disney-plus-december-2026"
-    },
-    {
-      "date": "2026-12-27",
-      "services": [
-        "disney-plus",
-        "hulu"
-      ],
-      "title": "We’re Here to Help – New Podcast Episode",
-      "release_year": null,
-      "classification": "excluded_podcast",
-      "confidence": "low",
-      "source": "https://press.disneyplus.com/news/next-on-disney-plus-december-2026"
-    },
     {
       "date": "2026-12-28",
       "services": [
@@ -3050,7 +3016,7 @@
   ],
   "movie_review": {
     "audit_status": "available",
-    "audit_generated_at_utc": "2026-12-27T10:29:48.307591+00:00",
+    "audit_generated_at_utc": "2026-12-27T19:52:14.323800+00:00",
     "candidates": [
       {
         "title": "Painter",

@@ -27,26 +27,8 @@
     "release_year": 2021
   },
   {
-    "id": 75219,
-    "rank": 4,
-    "adult": 0,
-    "title": "9-1-1",
-    "mediatype": "show",
-    "imdb_id": "tt7235466",
-    "release_year": 2018
-  },
-  {
-    "id": 60572,
-    "rank": 5,
-    "adult": 0,
-    "title": "Pokémon",
-    "mediatype": "show",
-    "imdb_id": "tt0168366",
-    "release_year": 1997
-  },
-  {
     "id": 456,
-    "rank": 6,
+    "rank": 4,
     "adult": 0,
     "title": "The Simpsons",
     "mediatype": "show",
@@ -54,26 +36,16 @@
     "release_year": 1989
   },
   {
-    "id": 83867,
-    "rank": 7,
+    "id": 343916,
+    "rank": 5,
     "adult": 0,
-    "title": "Andor",
+    "title": "Pocket Monster: Research! Pika Pika!",
     "mediatype": "show",
-    "imdb_id": "tt9253284",
-    "release_year": 2022
-  },
-  {
-    "id": 62127,
-    "rank": 8,
-    "adult": 0,
-    "title": "Marvel's Iron Fist",
-    "mediatype": "show",
-    "imdb_id": "tt3322310",
-    "release_year": 2017
+    "release_year": 2027
   },
   {
     "id": 208569,
-    "rank": 9,
+    "rank": 6,
     "adult": 0,
     "title": "Will Trent",
     "mediatype": "show",
@@ -81,17 +53,8 @@
     "release_year": 2023
   },
   {
-    "id": 202555,
-    "rank": 10,
-    "adult": 0,
-    "title": "Daredevil: Born Again",
-    "mediatype": "show",
-    "imdb_id": "tt18923754",
-    "release_year": 2025
-  },
-  {
     "id": 343816,
-    "rank": 11,
+    "rank": 7,
     "adult": 0,
     "title": "Animal Oddballs",
     "mediatype": "show",
@@ -99,22 +62,58 @@
     "release_year": 2026
   },
   {
-    "id": 67178,
-    "rank": 12,
+    "id": 202555,
+    "rank": 8,
     "adult": 0,
-    "title": "Marvel's The Punisher",
+    "title": "Daredevil: Born Again",
     "mediatype": "show",
-    "imdb_id": "tt5675620",
-    "release_year": 2017
+    "imdb_id": "tt18923754",
+    "release_year": 2025
+  },
+  {
+    "id": 75219,
+    "rank": 9,
+    "adult": 0,
+    "title": "9-1-1",
+    "mediatype": "show",
+    "imdb_id": "tt7235466",
+    "release_year": 2018
+  },
+  {
+    "id": 138502,
+    "rank": 10,
+    "adult": 0,
+    "title": "X-Men '97",
+    "mediatype": "show",
+    "imdb_id": "tt16026746",
+    "release_year": 2024
   },
   {
     "id": 82728,
-    "rank": 13,
+    "rank": 11,
     "adult": 0,
     "title": "Bluey",
     "mediatype": "show",
     "imdb_id": "tt7678620",
     "release_year": 2018
+  },
+  {
+    "id": 61889,
+    "rank": 12,
+    "adult": 0,
+    "title": "Marvel's Daredevil",
+    "mediatype": "show",
+    "imdb_id": "tt3322312",
+    "release_year": 2015
+  },
+  {
+    "id": 2046,
+    "rank": 13,
+    "adult": 0,
+    "title": "Alias",
+    "mediatype": "show",
+    "imdb_id": "tt0285333",
+    "release_year": 2001
   },
   {
     "id": 61617,
@@ -126,31 +125,31 @@
     "release_year": 2014
   },
   {
-    "id": 4556,
-    "rank": 15,
-    "adult": 0,
-    "title": "Scrubs",
-    "mediatype": "show",
-    "imdb_id": "tt0285403",
-    "release_year": 2001
-  },
-  {
-    "id": 65334,
-    "rank": 16,
-    "adult": 0,
-    "title": "Miraculous: Tales of Ladybug & Cat Noir",
-    "mediatype": "show",
-    "imdb_id": "tt2580046",
-    "release_year": 2015
-  },
-  {
     "id": 198178,
-    "rank": 17,
+    "rank": 15,
     "adult": 0,
     "title": "Wonder Man",
     "mediatype": "show",
     "imdb_id": "tt21066182",
     "release_year": 2026
+  },
+  {
+    "id": 83867,
+    "rank": 16,
+    "adult": 0,
+    "title": "Andor",
+    "mediatype": "show",
+    "imdb_id": "tt9253284",
+    "release_year": 2022
+  },
+  {
+    "id": 4556,
+    "rank": 17,
+    "adult": 0,
+    "title": "Scrubs",
+    "mediatype": "show",
+    "imdb_id": "tt0285403",
+    "release_year": 2001
   },
   {
     "id": 1685,
@@ -162,21 +161,21 @@
     "release_year": 2004
   },
   {
-    "id": 155631,
+    "id": 62127,
     "rank": 19,
     "adult": 0,
-    "title": "The Santa Clauses",
+    "title": "Marvel's Iron Fist",
     "mediatype": "show",
-    "imdb_id": "tt17047510",
-    "release_year": 2022
+    "imdb_id": "tt3322310",
+    "release_year": 2017
   },
   {
-    "id": 1403,
+    "id": 65334,
     "rank": 20,
     "adult": 0,
-    "title": "Marvel's Agents of S.H.I.E.L.D.",
+    "title": "Miraculous: Tales of Ladybug & Cat Noir",
     "mediatype": "show",
-    "imdb_id": "tt2364582",
-    "release_year": 2013
+    "imdb_id": "tt2580046",
+    "release_year": 2015
   }
 ]
