@@ -1,39 +1,15 @@
 {
-  "generated_at_utc": "2026-12-27T19:52:14.323800+00:00",
+  "generated_at_utc": "2026-12-28T11:50:50.719077+00:00",
   "purpose": "Diagnostic audit only; no verified Kodi widget",
   "source": "Powered by Galaxy Movies - https://www.galaxymovies.app",
   "metadata_source": "MDBList",
   "metadata_configured": true,
   "limitations": "MDBList watch_providers are not proof of past availability; announced dates may change; change-feed history begins when this workflow was installed. No complete historical subscription catalog is available, so no candidate is confirmed as a premiere.",
   "counts": {
-    "potential_premiere_unverified": 9
+    "potential_premiere_unverified": 8,
+    "possible_transfer": 1
   },
   "candidates": [
-    {
-      "tmdb_id": 1766439,
-      "media_type": "movie",
-      "title": "Dolphins: My Close Encounters",
-      "streaming_dates": {
-        "netflix": "2026-12-28"
-      },
-      "earliest_streaming_date": "2026-12-28",
-      "observed_previous_services": [],
-      "earlier_announced_arrivals": {},
-      "metadata": {
-        "type": "movie",
-        "title": "Dolphins: My Close Encounters",
-        "year": 2026,
-        "released": "2026-09-28",
-        "released_digital": "2026-12-28",
-        "runtime": 80
-      },
-      "mdblist_watch_providers": [],
-      "other_watch_providers": [],
-      "status": "potential_premiere_unverified",
-      "reasons": [
-        "No transfer evidence found in incomplete sources; not verified"
-      ]
-    },
     {
       "tmdb_id": 1656480,
       "media_type": "movie",
@@ -232,6 +208,35 @@
       "status": "potential_premiere_unverified",
       "reasons": [
         "No transfer evidence found in incomplete sources; not verified"
+      ]
+    },
+    {
+      "tmdb_id": 1548708,
+      "media_type": "movie",
+      "title": "SAKAMOTO DAYS",
+      "streaming_dates": {
+        "netflix": "2027-01-18"
+      },
+      "earliest_streaming_date": "2027-01-18",
+      "observed_previous_services": [],
+      "earlier_announced_arrivals": {},
+      "metadata": {
+        "type": "movie",
+        "title": "SAKAMOTO DAYS",
+        "year": 2026,
+        "released": "2026-04-29",
+        "released_digital": "2026-10-30",
+        "runtime": 129
+      },
+      "mdblist_watch_providers": [
+        "amazon-prime-video"
+      ],
+      "other_watch_providers": [
+        "amazon-prime-video"
+      ],
+      "status": "possible_transfer",
+      "reasons": [
+        "MDBList also lists other watch providers: amazon-prime-video (not proof of past subscription streaming)"
       ]
     }
   ]
