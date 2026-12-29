@@ -1,12 +1,12 @@
 {
-  "generated_at_utc": "2026-12-29T00:14:11.305614+00:00",
+  "generated_at_utc": "2026-12-29T11:17:54.928033+00:00",
   "purpose": "Diagnostic audit only; no verified Kodi widget",
   "source": "Powered by Galaxy Movies - https://www.galaxymovies.app",
   "metadata_source": "MDBList",
   "metadata_configured": true,
   "limitations": "MDBList watch_providers are not proof of past availability; announced dates may change; change-feed history begins when this workflow was installed. No complete historical subscription catalog is available, so no candidate is confirmed as a premiere.",
   "counts": {
-    "potential_premiere_unverified": 8,
+    "potential_premiere_unverified": 9,
     "possible_transfer": 1
   },
   "candidates": [
@@ -237,6 +237,31 @@
       "status": "possible_transfer",
       "reasons": [
         "MDBList also lists other watch providers: amazon-prime-video (not proof of past subscription streaming)"
+      ]
+    },
+    {
+      "tmdb_id": 1674012,
+      "media_type": "movie",
+      "title": "The Lion Queen",
+      "streaming_dates": {
+        "max": "2027-01-19"
+      },
+      "earliest_streaming_date": "2027-01-19",
+      "observed_previous_services": [],
+      "earlier_announced_arrivals": {},
+      "metadata": {
+        "type": "movie",
+        "title": "The Lion Queen",
+        "year": 2026,
+        "released": "2026-06-11",
+        "released_digital": "2027-01-19",
+        "runtime": 87
+      },
+      "mdblist_watch_providers": [],
+      "other_watch_providers": [],
+      "status": "potential_premiere_unverified",
+      "reasons": [
+        "No transfer evidence found in incomplete sources; not verified"
       ]
     }
   ]
