@@ -1,16 +1,7 @@
 [
   {
-    "id": 296244,
-    "rank": 1,
-    "adult": 0,
-    "title": "Frisco King",
-    "mediatype": "show",
-    "imdb_id": "tt37196475",
-    "release_year": 2026
-  },
-  {
     "id": 117488,
-    "rank": 2,
+    "rank": 1,
     "adult": 0,
     "title": "Yellowjackets",
     "mediatype": "show",
@@ -19,12 +10,21 @@
   },
   {
     "id": 259909,
-    "rank": 3,
+    "rank": 2,
     "adult": 0,
     "title": "Dexter: Resurrection",
     "mediatype": "show",
     "imdb_id": "tt33043892",
     "release_year": 2025
+  },
+  {
+    "id": 296244,
+    "rank": 3,
+    "adult": 0,
+    "title": "Frisco King",
+    "mediatype": "show",
+    "imdb_id": "tt37196475",
+    "release_year": 2026
   },
   {
     "id": 303630,
@@ -54,13 +54,13 @@
     "release_year": 2022
   },
   {
-    "id": 126027,
+    "id": 113962,
     "rank": 7,
     "adult": 0,
-    "title": "Ghosts",
+    "title": "Lioness",
     "mediatype": "show",
-    "imdb_id": "tt11379026",
-    "release_year": 2021
+    "imdb_id": "tt13111078",
+    "release_year": 2023
   },
   {
     "id": 1920,
@@ -81,17 +81,26 @@
     "release_year": 1959
   },
   {
-    "id": 113962,
+    "id": 157741,
     "rank": 10,
     "adult": 0,
-    "title": "Lioness",
+    "title": "Landman",
     "mediatype": "show",
-    "imdb_id": "tt13111078",
-    "release_year": 2023
+    "imdb_id": "tt14186672",
+    "release_year": 2024
+  },
+  {
+    "id": 126027,
+    "rank": 11,
+    "adult": 0,
+    "title": "Ghosts",
+    "mediatype": "show",
+    "imdb_id": "tt11379026",
+    "release_year": 2021
   },
   {
     "id": 1405,
-    "rank": 11,
+    "rank": 12,
     "adult": 0,
     "title": "Dexter",
     "mediatype": "show",
@@ -100,7 +109,7 @@
   },
   {
     "id": 2190,
-    "rank": 12,
+    "rank": 13,
     "adult": 0,
     "title": "South Park",
     "mediatype": "show",
@@ -108,35 +117,8 @@
     "release_year": 1997
   },
   {
-    "id": 157741,
-    "rank": 13,
-    "adult": 0,
-    "title": "Landman",
-    "mediatype": "show",
-    "imdb_id": "tt14186672",
-    "release_year": 2024
-  },
-  {
-    "id": 4057,
-    "rank": 14,
-    "adult": 0,
-    "title": "Criminal Minds",
-    "mediatype": "show",
-    "imdb_id": "tt0452046",
-    "release_year": 2005
-  },
-  {
-    "id": 58957,
-    "rank": 15,
-    "adult": 0,
-    "title": "Nathan for You",
-    "mediatype": "show",
-    "imdb_id": "tt2297757",
-    "release_year": 2013
-  },
-  {
     "id": 203614,
-    "rank": 16,
+    "rank": 14,
     "adult": 0,
     "title": "Colin from Accounts",
     "mediatype": "show",
@@ -145,7 +127,7 @@
   },
   {
     "id": 14658,
-    "rank": 17,
+    "rank": 15,
     "adult": 0,
     "title": "Survivor",
     "mediatype": "show",
@@ -153,8 +135,17 @@
     "release_year": 2000
   },
   {
+    "id": 4057,
+    "rank": 16,
+    "adult": 0,
+    "title": "Criminal Minds",
+    "mediatype": "show",
+    "imdb_id": "tt0452046",
+    "release_year": 2005
+  },
+  {
     "id": 211288,
-    "rank": 18,
+    "rank": 17,
     "adult": 0,
     "title": "Tracker",
     "mediatype": "show",
@@ -162,21 +153,30 @@
     "release_year": 2024
   },
   {
-    "id": 253391,
-    "rank": 19,
+    "id": 58957,
+    "rank": 18,
     "adult": 0,
-    "title": "Sheriff Country",
+    "title": "Nathan for You",
     "mediatype": "show",
-    "imdb_id": "tt32268630",
-    "release_year": 2025
+    "imdb_id": "tt2297757",
+    "release_year": 2013
   },
   {
-    "id": 114655,
+    "id": 243875,
+    "rank": 19,
+    "adult": 0,
+    "title": "Georgie & Mandy's First Marriage",
+    "mediatype": "show",
+    "imdb_id": "tt31589662",
+    "release_year": 2024
+  },
+  {
+    "id": 1972,
     "rank": 20,
     "adult": 0,
-    "title": "The Curse",
+    "title": "Battlestar Galactica",
     "mediatype": "show",
-    "imdb_id": "tt13623608",
-    "release_year": 2023
+    "imdb_id": "tt0407362",
+    "release_year": 2004
   }
 ]
