@@ -18,17 +18,8 @@
     "release_year": 2022
   },
   {
-    "id": 303630,
-    "rank": 3,
-    "adult": 0,
-    "title": "Cupertino",
-    "mediatype": "show",
-    "imdb_id": "tt33270224",
-    "release_year": 2026
-  },
-  {
     "id": 250307,
-    "rank": 4,
+    "rank": 3,
     "adult": 0,
     "title": "The Pitt",
     "mediatype": "show",
@@ -36,22 +27,29 @@
     "release_year": 2025
   },
   {
-    "id": 72748,
+    "id": 303630,
+    "rank": 4,
+    "adult": 0,
+    "title": "Cupertino",
+    "mediatype": "show",
+    "imdb_id": "tt33270224",
+    "release_year": 2026
+  },
+  {
+    "id": 86777,
     "rank": 5,
+    "adult": 0,
+    "title": "Making Magic",
+    "mediatype": "show"
+  },
+  {
+    "id": 72748,
+    "rank": 6,
     "adult": 0,
     "title": "Strike",
     "mediatype": "show",
     "imdb_id": "tt4276618",
     "release_year": 2017
-  },
-  {
-    "id": 61662,
-    "rank": 6,
-    "adult": 0,
-    "title": "Schitt's Creek",
-    "mediatype": "show",
-    "imdb_id": "tt3526078",
-    "release_year": 2015
   },
   {
     "id": 1668,
@@ -63,26 +61,8 @@
     "release_year": 1994
   },
   {
-    "id": 1399,
-    "rank": 8,
-    "adult": 0,
-    "title": "Game of Thrones",
-    "mediatype": "show",
-    "imdb_id": "tt0944947",
-    "release_year": 2011
-  },
-  {
-    "id": 224372,
-    "rank": 9,
-    "adult": 0,
-    "title": "A Knight of the Seven Kingdoms",
-    "mediatype": "show",
-    "imdb_id": "tt27497448",
-    "release_year": 2026
-  },
-  {
     "id": 2190,
-    "rank": 10,
+    "rank": 8,
     "adult": 0,
     "title": "South Park",
     "mediatype": "show",
@@ -90,12 +70,30 @@
     "release_year": 1997
   },
   {
-    "id": 95350,
+    "id": 1399,
+    "rank": 9,
+    "adult": 0,
+    "title": "Game of Thrones",
+    "mediatype": "show",
+    "imdb_id": "tt0944947",
+    "release_year": 2011
+  },
+  {
+    "id": 61662,
+    "rank": 10,
+    "adult": 0,
+    "title": "Schitt's Creek",
+    "mediatype": "show",
+    "imdb_id": "tt3526078",
+    "release_year": 2015
+  },
+  {
+    "id": 224372,
     "rank": 11,
     "adult": 0,
-    "title": "Lanterns",
+    "title": "A Knight of the Seven Kingdoms",
     "mediatype": "show",
-    "imdb_id": "tt26545992",
+    "imdb_id": "tt27497448",
     "release_year": 2026
   },
   {
@@ -108,13 +106,13 @@
     "release_year": 2007
   },
   {
-    "id": 206828,
+    "id": 125935,
     "rank": 13,
     "adult": 0,
-    "title": "DTF St. Louis",
+    "title": "Abbott Elementary",
     "mediatype": "show",
-    "imdb_id": "tt34385331",
-    "release_year": 2026
+    "imdb_id": "tt14218830",
+    "release_year": 2021
   },
   {
     "id": 1438,
@@ -126,13 +124,13 @@
     "release_year": 2002
   },
   {
-    "id": 1398,
+    "id": 206828,
     "rank": 15,
     "adult": 0,
-    "title": "The Sopranos",
+    "title": "DTF St. Louis",
     "mediatype": "show",
-    "imdb_id": "tt0141842",
-    "release_year": 1999
+    "imdb_id": "tt34385331",
+    "release_year": 2026
   },
   {
     "id": 1418,
@@ -144,39 +142,39 @@
     "release_year": 2007
   },
   {
-    "id": 90812,
+    "id": 95350,
     "rank": 17,
     "adult": 0,
-    "title": "Industry",
+    "title": "Lanterns",
     "mediatype": "show",
-    "imdb_id": "tt7671070",
-    "release_year": 2020
+    "imdb_id": "tt26545992",
+    "release_year": 2026
   },
   {
-    "id": 125935,
+    "id": 273801,
     "rank": 18,
     "adult": 0,
-    "title": "Abbott Elementary",
+    "title": "It's Florida, Man.",
     "mediatype": "show",
-    "imdb_id": "tt14218830",
-    "release_year": 2021
+    "imdb_id": "tt33745056",
+    "release_year": 2024
   },
   {
-    "id": 94997,
+    "id": 1398,
     "rank": 19,
     "adult": 0,
-    "title": "House of the Dragon",
+    "title": "The Sopranos",
     "mediatype": "show",
-    "imdb_id": "tt11198330",
-    "release_year": 2022
+    "imdb_id": "tt0141842",
+    "release_year": 1999
   },
   {
-    "id": 90046,
+    "id": 58957,
     "rank": 20,
     "adult": 0,
-    "title": "90 Day Fiancé: The Other Way",
+    "title": "Nathan for You",
     "mediatype": "show",
-    "imdb_id": "tt9170070",
-    "release_year": 2019
+    "imdb_id": "tt2297757",
+    "release_year": 2013
   }
 ]

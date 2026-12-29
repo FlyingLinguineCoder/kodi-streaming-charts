@@ -18,22 +18,22 @@
     "release_year": 2024
   },
   {
-    "id": 248830,
-    "rank": 3,
-    "adult": 0,
-    "title": "Stick",
-    "mediatype": "show",
-    "imdb_id": "tt31710249",
-    "release_year": 2025
-  },
-  {
     "id": 254630,
-    "rank": 4,
+    "rank": 3,
     "adult": 0,
     "title": "12 12 12",
     "mediatype": "show",
     "imdb_id": "tt32375763",
     "release_year": 2026
+  },
+  {
+    "id": 248830,
+    "rank": 4,
+    "adult": 0,
+    "title": "Stick",
+    "mediatype": "show",
+    "imdb_id": "tt31710249",
+    "release_year": 2025
   },
   {
     "id": 270476,
@@ -99,13 +99,13 @@
     "release_year": 2025
   },
   {
-    "id": 136311,
+    "id": 87917,
     "rank": 12,
     "adult": 0,
-    "title": "Shrinking",
+    "title": "For All Mankind",
     "mediatype": "show",
-    "imdb_id": "tt15677150",
-    "release_year": 2023
+    "imdb_id": "tt7772588",
+    "release_year": 2019
   },
   {
     "id": 196322,
@@ -117,13 +117,13 @@
     "release_year": 2024
   },
   {
-    "id": 87917,
+    "id": 278624,
     "rank": 14,
     "adult": 0,
-    "title": "For All Mankind",
+    "title": "Lucky",
     "mediatype": "show",
-    "imdb_id": "tt7772588",
-    "release_year": 2019
+    "imdb_id": "tt34866681",
+    "release_year": 2026
   },
   {
     "id": 95396,
@@ -135,13 +135,13 @@
     "release_year": 2022
   },
   {
-    "id": 156933,
+    "id": 136311,
     "rank": 16,
     "adult": 0,
-    "title": "Presumed Innocent",
+    "title": "Shrinking",
     "mediatype": "show",
-    "imdb_id": "tt17677860",
-    "release_year": 2024
+    "imdb_id": "tt15677150",
+    "release_year": 2023
   },
   {
     "id": 245318,
@@ -153,30 +153,30 @@
     "release_year": 2026
   },
   {
-    "id": 278624,
+    "id": 247767,
     "rank": 18,
     "adult": 0,
-    "title": "Lucky",
+    "title": "The Studio",
     "mediatype": "show",
-    "imdb_id": "tt34866681",
-    "release_year": 2026
+    "imdb_id": "tt23649128",
+    "release_year": 2025
   },
   {
-    "id": 285404,
+    "id": 108171,
     "rank": 19,
     "adult": 0,
-    "title": "Maximum Pleasure Guaranteed",
+    "title": "The Essex Serpent",
     "mediatype": "show",
-    "imdb_id": "tt35946742",
-    "release_year": 2026
+    "imdb_id": "tt12976224",
+    "release_year": 2022
   },
   {
-    "id": 117303,
+    "id": 156933,
     "rank": 20,
     "adult": 0,
-    "title": "Lessons in Chemistry",
+    "title": "Presumed Innocent",
     "mediatype": "show",
-    "imdb_id": "tt13911628",
-    "release_year": 2023
+    "imdb_id": "tt17677860",
+    "release_year": 2024
   }
 ]

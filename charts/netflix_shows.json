@@ -27,22 +27,22 @@
     "release_year": 2020
   },
   {
-    "id": 224021,
-    "rank": 4,
-    "adult": 0,
-    "title": "The Åre Murders",
-    "mediatype": "show",
-    "imdb_id": "tt23664162",
-    "release_year": 2025
-  },
-  {
     "id": 67384,
-    "rank": 5,
+    "rank": 4,
     "adult": 0,
     "title": "Goliath",
     "mediatype": "show",
     "imdb_id": "tt4687880",
     "release_year": 2016
+  },
+  {
+    "id": 258165,
+    "rank": 5,
+    "adult": 0,
+    "title": "East of Eden",
+    "mediatype": "show",
+    "imdb_id": "tt21097264",
+    "release_year": 2026
   },
   {
     "id": 93870,
@@ -54,13 +54,13 @@
     "release_year": 2022
   },
   {
-    "id": 258165,
+    "id": 224021,
     "rank": 7,
     "adult": 0,
-    "title": "East of Eden",
+    "title": "The Åre Murders",
     "mediatype": "show",
-    "imdb_id": "tt21097264",
-    "release_year": 2026
+    "imdb_id": "tt23664162",
+    "release_year": 2025
   },
   {
     "id": 291507,
@@ -90,26 +90,17 @@
     "release_year": 2024
   },
   {
-    "id": 261317,
+    "id": 244447,
     "rank": 11,
     "adult": 0,
-    "title": "Mistletoe Murders",
+    "title": "The Hunting Wives",
     "mediatype": "show",
-    "imdb_id": "tt32378211",
-    "release_year": 2024
-  },
-  {
-    "id": 289729,
-    "rank": 12,
-    "adult": 0,
-    "title": "Unaccustomed Earth",
-    "mediatype": "show",
-    "imdb_id": "tt36634761",
-    "release_year": 2026
+    "imdb_id": "tt31038430",
+    "release_year": 2025
   },
   {
     "id": 203857,
-    "rank": 13,
+    "rank": 12,
     "adult": 0,
     "title": "The Diplomat",
     "mediatype": "show",
@@ -118,7 +109,7 @@
   },
   {
     "id": 214162,
-    "rank": 14,
+    "rank": 13,
     "adult": 0,
     "title": "Animal Control",
     "mediatype": "show",
@@ -126,21 +117,30 @@
     "release_year": 2023
   },
   {
-    "id": 244447,
-    "rank": 15,
+    "id": 261317,
+    "rank": 14,
     "adult": 0,
-    "title": "The Hunting Wives",
+    "title": "Mistletoe Murders",
     "mediatype": "show",
-    "imdb_id": "tt31038430",
-    "release_year": 2025
+    "imdb_id": "tt32378211",
+    "release_year": 2024
   },
   {
     "id": 288672,
-    "rank": 16,
+    "rank": 15,
     "adult": 0,
     "title": "Pride and Prejudice",
     "mediatype": "show",
     "imdb_id": "tt36475261",
+    "release_year": 2026
+  },
+  {
+    "id": 294607,
+    "rank": 16,
+    "adult": 0,
+    "title": "Trinity",
+    "mediatype": "show",
+    "imdb_id": "tt37433759",
     "release_year": 2026
   },
   {
@@ -153,22 +153,22 @@
     "release_year": 2024
   },
   {
-    "id": 294607,
-    "rank": 18,
-    "adult": 0,
-    "title": "Trinity",
-    "mediatype": "show",
-    "imdb_id": "tt37433759",
-    "release_year": 2026
-  },
-  {
     "id": 236235,
-    "rank": 19,
+    "rank": 18,
     "adult": 0,
     "title": "The Gentlemen",
     "mediatype": "show",
     "imdb_id": "tt13210838",
     "release_year": 2024
+  },
+  {
+    "id": 289729,
+    "rank": 19,
+    "adult": 0,
+    "title": "Unaccustomed Earth",
+    "mediatype": "show",
+    "imdb_id": "tt36634761",
+    "release_year": 2026
   },
   {
     "id": 291084,
