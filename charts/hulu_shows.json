@@ -54,22 +54,22 @@
     "release_year": 2013
   },
   {
-    "id": 1457,
-    "rank": 7,
-    "adult": 0,
-    "title": "Pride and Prejudice",
-    "mediatype": "show",
-    "imdb_id": "tt0112130",
-    "release_year": 1995
-  },
-  {
     "id": 79744,
-    "rank": 8,
+    "rank": 7,
     "adult": 0,
     "title": "The Rookie",
     "mediatype": "show",
     "imdb_id": "tt7587890",
     "release_year": 2018
+  },
+  {
+    "id": 1457,
+    "rank": 8,
+    "adult": 0,
+    "title": "Pride and Prejudice",
+    "mediatype": "show",
+    "imdb_id": "tt0112130",
+    "release_year": 1995
   },
   {
     "id": 291084,
@@ -99,8 +99,17 @@
     "release_year": 2024
   },
   {
-    "id": 275139,
+    "id": 122066,
     "rank": 12,
+    "adult": 0,
+    "title": "The Dropout",
+    "mediatype": "show",
+    "imdb_id": "tt10166622",
+    "release_year": 2022
+  },
+  {
+    "id": 275139,
+    "rank": 13,
     "adult": 0,
     "title": "Phony",
     "mediatype": "show",
@@ -109,7 +118,7 @@
   },
   {
     "id": 5920,
-    "rank": 13,
+    "rank": 14,
     "adult": 0,
     "title": "The Mentalist",
     "mediatype": "show",
@@ -117,26 +126,8 @@
     "release_year": 2008
   },
   {
-    "id": 122066,
-    "rank": 14,
-    "adult": 0,
-    "title": "The Dropout",
-    "mediatype": "show",
-    "imdb_id": "tt10166622",
-    "release_year": 2022
-  },
-  {
-    "id": 4087,
-    "rank": 15,
-    "adult": 0,
-    "title": "The X-Files",
-    "mediatype": "show",
-    "imdb_id": "tt0106179",
-    "release_year": 1993
-  },
-  {
     "id": 61662,
-    "rank": 16,
+    "rank": 15,
     "adult": 0,
     "title": "Schitt's Creek",
     "mediatype": "show",
@@ -145,7 +136,7 @@
   },
   {
     "id": 60622,
-    "rank": 17,
+    "rank": 16,
     "adult": 0,
     "title": "Fargo",
     "mediatype": "show",
@@ -154,7 +145,7 @@
   },
   {
     "id": 260458,
-    "rank": 18,
+    "rank": 17,
     "adult": 0,
     "title": "Adults",
     "mediatype": "show",
@@ -162,13 +153,22 @@
     "release_year": 2025
   },
   {
-    "id": 456,
+    "id": 4087,
+    "rank": 18,
+    "adult": 0,
+    "title": "The X-Files",
+    "mediatype": "show",
+    "imdb_id": "tt0106179",
+    "release_year": 1993
+  },
+  {
+    "id": 125935,
     "rank": 19,
     "adult": 0,
-    "title": "The Simpsons",
+    "title": "Abbott Elementary",
     "mediatype": "show",
-    "imdb_id": "tt0096697",
-    "release_year": 1989
+    "imdb_id": "tt14218830",
+    "release_year": 2021
   },
   {
     "id": 308762,
