@@ -1,21 +1,5 @@
 [
   {
-    "id": 277010,
-    "title": "The Later Daters",
-    "mediatype": "show",
-    "premiere_date": "2026-12-30",
-    "premiere_type": "season",
-    "season": 2,
-    "services": [
-      "netflix"
-    ],
-    "description": "Six silver singles learn the new rules of modern dating while overcoming trust and self-esteem issues on their journey to find meaningful connections.\n\nSeason 2 listed for Netflix on December 30, 2026. Schedule from TVmaze; U.S. streaming availability not independently verified.",
-    "source": "https://www.tvmaze.com/episodes/3812053/the-later-daters-2x01-tba",
-    "verification": "tvmaze_schedule_us_unverified",
-    "imdb_id": "tt34599590",
-    "rank": 1
-  },
-  {
     "id": 243200,
     "title": "Animal",
     "mediatype": "show",
@@ -29,6 +13,22 @@
     "source": "https://www.tvmaze.com/episodes/3797246/animal-2x01-tba",
     "verification": "tvmaze_schedule_us_unverified",
     "imdb_id": "tt30817086",
+    "rank": 1
+  },
+  {
+    "id": 345598,
+    "title": "Cómo perderlo todo",
+    "mediatype": "show",
+    "premiere_date": "2027-01-01",
+    "premiere_type": "series",
+    "season": 1,
+    "services": [
+      "netflix"
+    ],
+    "description": "A Facebook post supporting his pregnant daughter triggers Professor Pizarro's downfall, as he is canceled and drawn into others' desire-driven lives.\n\nNew series listed for Netflix on January 1, 2027. Schedule from TVmaze; U.S. streaming availability not independently verified.",
+    "source": "https://www.tvmaze.com/episodes/3875322/como-perderlo-todo-1x01-tba",
+    "verification": "tvmaze_schedule_us_unverified",
+    "imdb_id": "tt43595443",
     "rank": 2
   },
   {
@@ -410,7 +410,7 @@
       "disney-plus"
     ],
     "description": "Set after the fall of the Empire, Ahsoka follows the former Jedi knight Ahsoka Tano as she investigates an emerging threat to a vulnerable galaxy.\n\nSeason 2 listed for Disney+ on January 20, 2027. Schedule from TVmaze; U.S. streaming availability not independently verified.",
-    "source": "https://www.tvmaze.com/episodes/3700733/ahsoka-2x01-tba",
+    "source": "https://www.tvmaze.com/episodes/3700733/ahsoka-2x01-part-nine-apprentice-without-master",
     "verification": "tvmaze_schedule_us_unverified",
     "imdb_id": "tt13622776",
     "rank": 26
@@ -490,7 +490,7 @@
       "apple-tv"
     ],
     "description": "Neuromancer follows a damaged, top-rung super-hacker named Case who is thrust into a web of digital espionage and high stakes crime with his partner Molly, a razor-girl assassin with mirrored eyes, aiming to pull a heist on a corporate dynasty with untold secrets.\n\nNew series listed for Apple TV+ on January 22, 2027. Schedule from TVmaze; U.S. streaming availability not independently verified.",
-    "source": "https://www.tvmaze.com/episodes/3684047/neuromancer-1x01-tba",
+    "source": "https://www.tvmaze.com/episodes/3684047/neuromancer-1x01-chiba-city-blues",
     "verification": "tvmaze_schedule_us_unverified",
     "imdb_id": "tt31512174",
     "rank": 31
@@ -528,6 +528,22 @@
     "rank": 33
   },
   {
+    "id": 216985,
+    "title": "Pax Massilia",
+    "mediatype": "show",
+    "premiere_date": "2027-01-27",
+    "premiere_type": "season",
+    "season": 3,
+    "services": [
+      "netflix"
+    ],
+    "description": "A group of police officers with particular methods track down a dangerous criminal in order to prevent Marseille from plunging into a bloodbath.\n\nSeason 3 listed for Netflix on January 27, 2027. Schedule from TVmaze; U.S. streaming availability not independently verified.",
+    "source": "https://www.tvmaze.com/episodes/3875242/pax-massilia-3x01-episode-1",
+    "verification": "tvmaze_schedule_us_unverified",
+    "imdb_id": "tt28129282",
+    "rank": 34
+  },
+  {
     "id": 320582,
     "title": "She's Fine",
     "mediatype": "show",
@@ -541,7 +557,7 @@
     "source": "https://www.tvmaze.com/episodes/3815269/shes-fine-1x01-episode-1",
     "verification": "tvmaze_schedule_us_unverified",
     "imdb_id": "tt42027157",
-    "rank": 34
+    "rank": 35
   },
   {
     "id": 307534,
@@ -557,7 +573,7 @@
     "source": "https://www.tvmaze.com/episodes/3868021/free-bert-2x01-episode-1",
     "verification": "tvmaze_schedule_us_unverified",
     "imdb_id": "tt37449205",
-    "rank": 35
+    "rank": 36
   },
   {
     "id": 111474,
@@ -573,7 +589,7 @@
     "source": "https://www.tvmaze.com/episodes/3855033/gabbys-dollhouse-15x01-episode-1",
     "verification": "tvmaze_schedule_us_unverified",
     "imdb_id": "tt9165438",
-    "rank": 36
+    "rank": 37
   },
   {
     "id": 241709,
@@ -589,7 +605,7 @@
     "source": "https://www.tvmaze.com/episodes/3842999/the-one-piece-1x01-episode-1",
     "verification": "tvmaze_schedule_us_unverified",
     "imdb_id": "tt30476502",
-    "rank": 37
+    "rank": 38
   },
   {
     "id": 209130,
@@ -605,7 +621,7 @@
     "source": "https://www.tvmaze.com/episodes/3822820/slumberkins-2x01-episode-1",
     "verification": "tvmaze_schedule_us_unverified",
     "imdb_id": "tt21942724",
-    "rank": 38
+    "rank": 39
   },
   {
     "id": 271053,
@@ -621,7 +637,7 @@
     "source": "https://www.tvmaze.com/episodes/3842971/i-love-la-2x01-tba",
     "verification": "tvmaze_schedule_us_unverified",
     "imdb_id": "tt33362589",
-    "rank": 39
+    "rank": 40
   },
   {
     "id": 291377,
@@ -637,7 +653,7 @@
     "source": "https://www.tvmaze.com/episodes/3776950/barbershop-1x01-episode-1",
     "verification": "tvmaze_schedule_us_unverified",
     "imdb_id": "tt36939928",
-    "rank": 40
+    "rank": 41
   },
   {
     "id": 289549,
@@ -653,7 +669,7 @@
     "source": "https://www.tvmaze.com/episodes/3784422/prodigies-1x01-episode-1",
     "verification": "tvmaze_schedule_us_unverified",
     "imdb_id": "tt36501178",
-    "rank": 41
+    "rank": 42
   },
   {
     "id": 116799,
@@ -669,7 +685,7 @@
     "source": "https://www.tvmaze.com/episodes/3867373/the-lincoln-lawyer-5x01-episode-1",
     "verification": "tvmaze_schedule_us_unverified",
     "imdb_id": "tt13833978",
-    "rank": 42
+    "rank": 43
   },
   {
     "id": 303506,
@@ -685,7 +701,7 @@
     "source": "https://www.tvmaze.com/episodes/3857121/en-el-circulo-del-asesino-1x01-episodio-1",
     "verification": "tvmaze_schedule_us_unverified",
     "imdb_id": "tt38754060",
-    "rank": 43
+    "rank": 44
   },
   {
     "id": 274395,
@@ -701,7 +717,7 @@
     "source": "https://www.tvmaze.com/episodes/3784062/the-land-1x01-episode-1",
     "verification": "tvmaze_schedule_us_unverified",
     "imdb_id": "tt33998048",
-    "rank": 44
+    "rank": 45
   },
   {
     "id": 95557,
@@ -717,7 +733,7 @@
     "source": "https://www.tvmaze.com/episodes/3824818/invincible-5x01-episode-1",
     "verification": "tvmaze_schedule_us_unverified",
     "imdb_id": "tt6741278",
-    "rank": 45
+    "rank": 46
   },
   {
     "id": 310113,
@@ -733,7 +749,7 @@
     "source": "https://www.tvmaze.com/episodes/3824842/oswald-1x01-episode-1",
     "verification": "tvmaze_schedule_us_unverified",
     "imdb_id": "tt37350717",
-    "rank": 46
+    "rank": 47
   },
   {
     "id": 247619,
@@ -749,7 +765,7 @@
     "source": "https://www.tvmaze.com/episodes/3809931/overcompensating-2x01-epsiode-1",
     "verification": "tvmaze_schedule_us_unverified",
     "imdb_id": "tt23488694",
-    "rank": 47
+    "rank": 48
   },
   {
     "id": 289730,
@@ -765,7 +781,7 @@
     "source": "https://www.tvmaze.com/episodes/3810379/the-age-of-innocence-1x01-episode-1",
     "verification": "tvmaze_schedule_us_unverified",
     "imdb_id": "tt36634723",
-    "rank": 48
+    "rank": 49
   },
   {
     "id": 156933,
@@ -781,7 +797,7 @@
     "source": "https://www.tvmaze.com/episodes/3825190/presumed-innocent-2x01-tba",
     "verification": "tvmaze_schedule_us_unverified",
     "imdb_id": "tt17677860",
-    "rank": 49
+    "rank": 50
   },
   {
     "id": 224372,
@@ -797,7 +813,7 @@
     "source": "https://www.tvmaze.com/episodes/3857936/a-knight-of-the-seven-kingdoms-2x01-episode-1",
     "verification": "tvmaze_schedule_us_unverified",
     "imdb_id": "tt27497448",
-    "rank": 50
+    "rank": 51
   },
   {
     "id": 239826,
@@ -813,7 +829,7 @@
     "source": "https://www.tvmaze.com/episodes/3842975/ballard-2x01-episode-1",
     "verification": "tvmaze_schedule_us_unverified",
     "imdb_id": "tt26676904",
-    "rank": 51
+    "rank": 52
   },
   {
     "id": 239362,
@@ -829,7 +845,7 @@
     "source": "https://www.tvmaze.com/episodes/3855365/krank-berlin-2x01-episode-1",
     "verification": "tvmaze_schedule_us_unverified",
     "imdb_id": "tt28529513",
-    "rank": 52
+    "rank": 53
   },
   {
     "id": 259878,
@@ -845,7 +861,7 @@
     "source": "https://www.tvmaze.com/episodes/3849108/vought-rising-1x01-tba",
     "verification": "tvmaze_schedule_us_unverified",
     "imdb_id": "tt33041431",
-    "rank": 53
+    "rank": 54
   },
   {
     "id": 215092,
@@ -861,7 +877,7 @@
     "source": "https://www.tvmaze.com/episodes/3868011/machos-alfa-6x01-episode-1",
     "verification": "tvmaze_schedule_us_unverified",
     "imdb_id": "tt18482892",
-    "rank": 54
+    "rank": 55
   },
   {
     "id": 247767,
@@ -877,7 +893,7 @@
     "source": "https://www.tvmaze.com/episodes/3842265/the-studio-2x01-tba",
     "verification": "tvmaze_schedule_us_unverified",
     "imdb_id": "tt23649128",
-    "rank": 55
+    "rank": 56
   },
   {
     "id": 298348,
@@ -893,7 +909,7 @@
     "source": "https://www.tvmaze.com/episodes/3870657/count-my-lies-1x01-tba",
     "verification": "tvmaze_schedule_us_unverified",
     "imdb_id": "tt36589759",
-    "rank": 56
+    "rank": 57
   },
   {
     "id": 219080,
@@ -909,7 +925,7 @@
     "source": "https://www.tvmaze.com/episodes/3821300/the-mighty-nein-2x01-tba",
     "verification": "tvmaze_schedule_us_unverified",
     "imdb_id": "tt26453092",
-    "rank": 57
+    "rank": 58
   },
   {
     "id": 311947,
@@ -925,7 +941,7 @@
     "source": "https://www.tvmaze.com/episodes/3844133/kennedy-1x01-episode-1",
     "verification": "tvmaze_schedule_us_unverified",
     "imdb_id": "tt30292738",
-    "rank": 58
+    "rank": 59
   },
   {
     "id": 90282,
@@ -941,7 +957,7 @@
     "source": "https://www.tvmaze.com/episodes/3844099/the-morning-show-5x01-episode-1",
     "verification": "tvmaze_schedule_us_unverified",
     "imdb_id": "tt7203552",
-    "rank": 59
+    "rank": 60
   },
   {
     "id": 336605,
@@ -957,7 +973,7 @@
     "source": "https://www.tvmaze.com/episodes/3855312/gabbys-dollhouse-makers-and-bakers-holiday-2x01-episode-1",
     "verification": "tvmaze_schedule_us_unverified",
     "imdb_id": "tt43610460",
-    "rank": 60
+    "rank": 61
   },
   {
     "id": 212989,
@@ -973,7 +989,7 @@
     "source": "https://www.tvmaze.com/episodes/3872577/ninjago-dragons-rising-5x01-the-evil-within",
     "verification": "tvmaze_schedule_us_unverified",
     "imdb_id": "tt27502465",
-    "rank": 61
+    "rank": 62
   },
   {
     "id": 135934,
@@ -989,7 +1005,7 @@
     "source": "https://www.tvmaze.com/episodes/3871738/the-legend-of-vox-machina-5x01-episode-1",
     "verification": "tvmaze_schedule_us_unverified",
     "imdb_id": "tt11247158",
-    "rank": 62
+    "rank": 63
   },
   {
     "id": 291368,
@@ -1005,7 +1021,7 @@
     "source": "https://www.tvmaze.com/episodes/3842139/wild-things-1x01-tba",
     "verification": "tvmaze_schedule_us_unverified",
     "imdb_id": "tt23099476",
-    "rank": 63
+    "rank": 64
   },
   {
     "id": 256322,
@@ -1021,7 +1037,7 @@
     "source": "https://www.tvmaze.com/episodes/3855223/motel-transylvania-1x01-episode-1",
     "verification": "tvmaze_schedule_us_unverified",
     "imdb_id": "tt32560827",
-    "rank": 64
+    "rank": 65
   },
   {
     "id": 245927,
@@ -1037,7 +1053,7 @@
     "source": "https://www.tvmaze.com/episodes/3868094/paradise-3x01-tba",
     "verification": "tvmaze_schedule_us_unverified",
     "imdb_id": "tt27444205",
-    "rank": 65
+    "rank": 66
   },
   {
     "id": 273240,
@@ -1053,6 +1069,6 @@
     "source": "https://www.tvmaze.com/episodes/3804992/off-campus-2x01-tba",
     "verification": "tvmaze_schedule_us_unverified",
     "imdb_id": "tt33546863",
-    "rank": 66
+    "rank": 67
   }
 ]
