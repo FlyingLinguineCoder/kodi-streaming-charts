@@ -45,17 +45,26 @@
     "release_year": 2023
   },
   {
-    "id": 79744,
+    "id": 291084,
     "rank": 6,
     "adult": 0,
-    "title": "The Rookie",
+    "title": "Best Medicine",
     "mediatype": "show",
-    "imdb_id": "tt7587890",
-    "release_year": 2018
+    "imdb_id": "tt36885662",
+    "release_year": 2026
+  },
+  {
+    "id": 308762,
+    "rank": 7,
+    "adult": 0,
+    "title": "Crime in Progress",
+    "mediatype": "show",
+    "imdb_id": "tt39219780",
+    "release_year": 2026
   },
   {
     "id": 46533,
-    "rank": 7,
+    "rank": 8,
     "adult": 0,
     "title": "The Americans",
     "mediatype": "show",
@@ -63,22 +72,13 @@
     "release_year": 2013
   },
   {
-    "id": 208921,
-    "rank": 8,
-    "adult": 0,
-    "title": "Rivals",
-    "mediatype": "show",
-    "imdb_id": "tt21906238",
-    "release_year": 2024
-  },
-  {
-    "id": 308762,
+    "id": 79744,
     "rank": 9,
     "adult": 0,
-    "title": "Crime in Progress",
+    "title": "The Rookie",
     "mediatype": "show",
-    "imdb_id": "tt39219780",
-    "release_year": 2026
+    "imdb_id": "tt7587890",
+    "release_year": 2018
   },
   {
     "id": 125935,
@@ -90,17 +90,8 @@
     "release_year": 2021
   },
   {
-    "id": 291084,
-    "rank": 11,
-    "adult": 0,
-    "title": "Best Medicine",
-    "mediatype": "show",
-    "imdb_id": "tt36885662",
-    "release_year": 2026
-  },
-  {
     "id": 260458,
-    "rank": 12,
+    "rank": 11,
     "adult": 0,
     "title": "Adults",
     "mediatype": "show",
@@ -108,13 +99,22 @@
     "release_year": 2025
   },
   {
-    "id": 275139,
+    "id": 60622,
+    "rank": 12,
+    "adult": 0,
+    "title": "Fargo",
+    "mediatype": "show",
+    "imdb_id": "tt2802850",
+    "release_year": 2014
+  },
+  {
+    "id": 208921,
     "rank": 13,
     "adult": 0,
-    "title": "Phony",
+    "title": "Rivals",
     "mediatype": "show",
-    "imdb_id": "tt21952924",
-    "release_year": 2026
+    "imdb_id": "tt21906238",
+    "release_year": 2024
   },
   {
     "id": 1457,
@@ -135,17 +135,8 @@
     "release_year": 1989
   },
   {
-    "id": 60622,
-    "rank": 16,
-    "adult": 0,
-    "title": "Fargo",
-    "mediatype": "show",
-    "imdb_id": "tt2802850",
-    "release_year": 2014
-  },
-  {
     "id": 5920,
-    "rank": 17,
+    "rank": 16,
     "adult": 0,
     "title": "The Mentalist",
     "mediatype": "show",
@@ -154,7 +145,7 @@
   },
   {
     "id": 136315,
-    "rank": 18,
+    "rank": 17,
     "adult": 0,
     "title": "The Bear",
     "mediatype": "show",
@@ -162,21 +153,30 @@
     "release_year": 2022
   },
   {
-    "id": 4087,
-    "rank": 19,
+    "id": 2710,
+    "rank": 18,
     "adult": 0,
-    "title": "The X-Files",
+    "title": "It's Always Sunny in Philadelphia",
     "mediatype": "show",
-    "imdb_id": "tt0106179",
-    "release_year": 1993
+    "imdb_id": "tt0472954",
+    "release_year": 2005
   },
   {
     "id": 4607,
-    "rank": 20,
+    "rank": 19,
     "adult": 0,
     "title": "Lost",
     "mediatype": "show",
     "imdb_id": "tt0411008",
     "release_year": 2004
+  },
+  {
+    "id": 61662,
+    "rank": 20,
+    "adult": 0,
+    "title": "Schitt's Creek",
+    "mediatype": "show",
+    "imdb_id": "tt3526078",
+    "release_year": 2015
   }
 ]
