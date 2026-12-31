@@ -45,17 +45,8 @@
     "release_year": 2023
   },
   {
-    "id": 46533,
-    "rank": 6,
-    "adult": 0,
-    "title": "The Americans",
-    "mediatype": "show",
-    "imdb_id": "tt2149175",
-    "release_year": 2013
-  },
-  {
     "id": 79744,
-    "rank": 7,
+    "rank": 6,
     "adult": 0,
     "title": "The Rookie",
     "mediatype": "show",
@@ -63,17 +54,44 @@
     "release_year": 2018
   },
   {
-    "id": 1457,
+    "id": 46533,
+    "rank": 7,
+    "adult": 0,
+    "title": "The Americans",
+    "mediatype": "show",
+    "imdb_id": "tt2149175",
+    "release_year": 2013
+  },
+  {
+    "id": 208921,
     "rank": 8,
     "adult": 0,
-    "title": "Pride and Prejudice",
+    "title": "Rivals",
     "mediatype": "show",
-    "imdb_id": "tt0112130",
-    "release_year": 1995
+    "imdb_id": "tt21906238",
+    "release_year": 2024
+  },
+  {
+    "id": 308762,
+    "rank": 9,
+    "adult": 0,
+    "title": "Crime in Progress",
+    "mediatype": "show",
+    "imdb_id": "tt39219780",
+    "release_year": 2026
+  },
+  {
+    "id": 125935,
+    "rank": 10,
+    "adult": 0,
+    "title": "Abbott Elementary",
+    "mediatype": "show",
+    "imdb_id": "tt14218830",
+    "release_year": 2021
   },
   {
     "id": 291084,
-    "rank": 9,
+    "rank": 11,
     "adult": 0,
     "title": "Best Medicine",
     "mediatype": "show",
@@ -81,31 +99,13 @@
     "release_year": 2026
   },
   {
-    "id": 136315,
-    "rank": 10,
-    "adult": 0,
-    "title": "The Bear",
-    "mediatype": "show",
-    "imdb_id": "tt14452776",
-    "release_year": 2022
-  },
-  {
-    "id": 211288,
-    "rank": 11,
-    "adult": 0,
-    "title": "Tracker",
-    "mediatype": "show",
-    "imdb_id": "tt13875494",
-    "release_year": 2024
-  },
-  {
-    "id": 122066,
+    "id": 260458,
     "rank": 12,
     "adult": 0,
-    "title": "The Dropout",
+    "title": "Adults",
     "mediatype": "show",
-    "imdb_id": "tt10166622",
-    "release_year": 2022
+    "imdb_id": "tt33049767",
+    "release_year": 2025
   },
   {
     "id": 275139,
@@ -117,22 +117,22 @@
     "release_year": 2026
   },
   {
-    "id": 5920,
+    "id": 1457,
     "rank": 14,
     "adult": 0,
-    "title": "The Mentalist",
+    "title": "Pride and Prejudice",
     "mediatype": "show",
-    "imdb_id": "tt1196946",
-    "release_year": 2008
+    "imdb_id": "tt0112130",
+    "release_year": 1995
   },
   {
-    "id": 61662,
+    "id": 456,
     "rank": 15,
     "adult": 0,
-    "title": "Schitt's Creek",
+    "title": "The Simpsons",
     "mediatype": "show",
-    "imdb_id": "tt3526078",
-    "release_year": 2015
+    "imdb_id": "tt0096697",
+    "release_year": 1989
   },
   {
     "id": 60622,
@@ -144,17 +144,26 @@
     "release_year": 2014
   },
   {
-    "id": 260458,
+    "id": 5920,
     "rank": 17,
     "adult": 0,
-    "title": "Adults",
+    "title": "The Mentalist",
     "mediatype": "show",
-    "imdb_id": "tt33049767",
-    "release_year": 2025
+    "imdb_id": "tt1196946",
+    "release_year": 2008
+  },
+  {
+    "id": 136315,
+    "rank": 18,
+    "adult": 0,
+    "title": "The Bear",
+    "mediatype": "show",
+    "imdb_id": "tt14452776",
+    "release_year": 2022
   },
   {
     "id": 4087,
-    "rank": 18,
+    "rank": 19,
     "adult": 0,
     "title": "The X-Files",
     "mediatype": "show",
@@ -162,21 +171,12 @@
     "release_year": 1993
   },
   {
-    "id": 125935,
-    "rank": 19,
-    "adult": 0,
-    "title": "Abbott Elementary",
-    "mediatype": "show",
-    "imdb_id": "tt14218830",
-    "release_year": 2021
-  },
-  {
-    "id": 308762,
+    "id": 4607,
     "rank": 20,
     "adult": 0,
-    "title": "Crime in Progress",
+    "title": "Lost",
     "mediatype": "show",
-    "imdb_id": "tt39219780",
-    "release_year": 2026
+    "imdb_id": "tt0411008",
+    "release_year": 2004
   }
 ]

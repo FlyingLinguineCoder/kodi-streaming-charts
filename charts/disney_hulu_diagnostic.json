@@ -1,9 +1,9 @@
 {
-  "generated_at_utc": "2026-12-30T21:28:52.481340+00:00",
+  "generated_at_utc": "2026-12-31T11:15:21.358664+00:00",
   "purpose": "Diagnostic only; no Kodi widget generated",
   "window": {
-    "start": "2026-12-30",
-    "end": "2027-03-30"
+    "start": "2026-12-31",
+    "end": "2027-03-31"
   },
   "limitations": "Calendar labels nominate candidates, not confirmed premieres. Release years do not prove first-ever subscription availability. An untyped premiere, season bundle, or season arrival without a premiere label requires review. Month-only listings are omitted. Movie review records identify films to check for a first U.S. subscription release. Audit-only dates lack a matching calendar entry.",
   "sources": [
@@ -11,9 +11,9 @@
       "url": "https://press.disneyplus.com/news/next-on-disney-plus-december-2026",
       "status": "parsed",
       "text_blocks": 289,
-      "upcoming_dated_entries": 8,
+      "upcoming_dated_entries": 5,
       "movie_candidates": 0,
-      "series_premiere_candidates": 1,
+      "series_premiere_candidates": 0,
       "new_season_candidates": 0
     },
     {
@@ -37,41 +37,6 @@
     }
   ],
   "results": [
-    {
-      "date": "2026-12-30",
-      "services": [
-        "disney-plus",
-        "hulu"
-      ],
-      "title": "Disney Twisted-Wonderland: The Animation - Episode of Savanaclaw (Season 1) (Disney+ Original) – New Episode",
-      "release_year": null,
-      "classification": "excluded_episode_or_live_event",
-      "confidence": "low",
-      "source": "https://press.disneyplus.com/news/next-on-disney-plus-december-2026"
-    },
-    {
-      "date": "2026-12-30",
-      "services": [
-        "disney-plus",
-        "hulu"
-      ],
-      "title": "Lilas Dreams & Memories (Season 1) (Disney+ Original) – Premiere",
-      "release_year": null,
-      "classification": "series_premiere_candidate",
-      "confidence": "medium",
-      "source": "https://press.disneyplus.com/news/next-on-disney-plus-december-2026"
-    },
-    {
-      "date": "2026-12-30",
-      "services": [
-        "disney-plus"
-      ],
-      "title": "Project Runway (Season 13-16)",
-      "release_year": null,
-      "classification": "tv_arrival_manual_review",
-      "confidence": "low",
-      "source": "https://press.disneyplus.com/news/next-on-disney-plus-december-2026"
-    },
     {
       "date": "2026-12-31",
       "services": [
@@ -2877,7 +2842,7 @@
   ],
   "movie_review": {
     "audit_status": "available",
-    "audit_generated_at_utc": "2026-12-30T10:56:10.255290+00:00",
+    "audit_generated_at_utc": "2026-12-30T21:29:20.705490+00:00",
     "candidates": [
       {
         "title": "Painter",

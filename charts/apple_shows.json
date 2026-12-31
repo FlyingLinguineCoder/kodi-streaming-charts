@@ -1,12 +1,12 @@
 [
   {
-    "id": 292741,
+    "id": 248830,
     "rank": 1,
     "adult": 0,
-    "title": "Nocturne",
+    "title": "Stick",
     "mediatype": "show",
-    "imdb_id": "tt26598805",
-    "release_year": 2026
+    "imdb_id": "tt31710249",
+    "release_year": 2025
   },
   {
     "id": 130853,
@@ -18,13 +18,13 @@
     "release_year": 2024
   },
   {
-    "id": 248830,
+    "id": 292741,
     "rank": 3,
     "adult": 0,
-    "title": "Stick",
+    "title": "Nocturne",
     "mediatype": "show",
-    "imdb_id": "tt31710249",
-    "release_year": 2025
+    "imdb_id": "tt26598805",
+    "release_year": 2026
   },
   {
     "id": 254630,
@@ -63,12 +63,12 @@
     "release_year": 2023
   },
   {
-    "id": 312693,
+    "id": 343253,
     "rank": 8,
     "adult": 0,
-    "title": "Small Prophets",
+    "title": "TIMBERLAKE",
     "mediatype": "show",
-    "imdb_id": "tt38504111",
+    "imdb_id": "tt52101992",
     "release_year": 2026
   },
   {
@@ -81,12 +81,12 @@
     "release_year": 2020
   },
   {
-    "id": 343253,
+    "id": 312693,
     "rank": 10,
     "adult": 0,
-    "title": "TIMBERLAKE",
+    "title": "Small Prophets",
     "mediatype": "show",
-    "imdb_id": "tt52101992",
+    "imdb_id": "tt38504111",
     "release_year": 2026
   },
   {
@@ -99,8 +99,17 @@
     "release_year": 2025
   },
   {
-    "id": 196322,
+    "id": 95396,
     "rank": 12,
+    "adult": 0,
+    "title": "Severance",
+    "mediatype": "show",
+    "imdb_id": "tt11280740",
+    "release_year": 2022
+  },
+  {
+    "id": 196322,
+    "rank": 13,
     "adult": 0,
     "title": "Dark Matter",
     "mediatype": "show",
@@ -109,7 +118,7 @@
   },
   {
     "id": 245318,
-    "rank": 13,
+    "rank": 14,
     "adult": 0,
     "title": "Margo's Got Money Troubles",
     "mediatype": "show",
@@ -117,22 +126,13 @@
     "release_year": 2026
   },
   {
-    "id": 136311,
-    "rank": 14,
-    "adult": 0,
-    "title": "Shrinking",
-    "mediatype": "show",
-    "imdb_id": "tt15677150",
-    "release_year": 2023
-  },
-  {
-    "id": 95396,
+    "id": 87917,
     "rank": 15,
     "adult": 0,
-    "title": "Severance",
+    "title": "For All Mankind",
     "mediatype": "show",
-    "imdb_id": "tt11280740",
-    "release_year": 2022
+    "imdb_id": "tt7772588",
+    "release_year": 2019
   },
   {
     "id": 241609,
@@ -144,26 +144,17 @@
     "release_year": 2025
   },
   {
-    "id": 155537,
+    "id": 93740,
     "rank": 17,
     "adult": 0,
-    "title": "Black Bird",
+    "title": "Foundation",
     "mediatype": "show",
-    "imdb_id": "tt4301160",
-    "release_year": 2022
-  },
-  {
-    "id": 278624,
-    "rank": 18,
-    "adult": 0,
-    "title": "Lucky",
-    "mediatype": "show",
-    "imdb_id": "tt34866681",
-    "release_year": 2026
+    "imdb_id": "tt0804484",
+    "release_year": 2021
   },
   {
     "id": 285404,
-    "rank": 19,
+    "rank": 18,
     "adult": 0,
     "title": "Maximum Pleasure Guaranteed",
     "mediatype": "show",
@@ -171,12 +162,21 @@
     "release_year": 2026
   },
   {
-    "id": 247767,
+    "id": 203744,
+    "rank": 19,
+    "adult": 0,
+    "title": "Sugar",
+    "mediatype": "show",
+    "imdb_id": "tt16418808",
+    "release_year": 2024
+  },
+  {
+    "id": 278624,
     "rank": 20,
     "adult": 0,
-    "title": "The Studio",
+    "title": "Lucky",
     "mediatype": "show",
-    "imdb_id": "tt23649128",
-    "release_year": 2025
+    "imdb_id": "tt34866681",
+    "release_year": 2026
   }
 ]

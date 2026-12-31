@@ -9,8 +9,17 @@
     "release_year": 2026
   },
   {
-    "id": 136315,
+    "id": 456,
     "rank": 2,
+    "adult": 0,
+    "title": "The Simpsons",
+    "mediatype": "show",
+    "imdb_id": "tt0096697",
+    "release_year": 1989
+  },
+  {
+    "id": 136315,
+    "rank": 3,
     "adult": 0,
     "title": "The Bear",
     "mediatype": "show",
@@ -19,21 +28,12 @@
   },
   {
     "id": 84958,
-    "rank": 3,
+    "rank": 4,
     "adult": 0,
     "title": "Loki",
     "mediatype": "show",
     "imdb_id": "tt9140554",
     "release_year": 2021
-  },
-  {
-    "id": 456,
-    "rank": 4,
-    "adult": 0,
-    "title": "The Simpsons",
-    "mediatype": "show",
-    "imdb_id": "tt0096697",
-    "release_year": 1989
   },
   {
     "id": 343916,
@@ -53,8 +53,17 @@
     "release_year": 2017
   },
   {
-    "id": 1685,
+    "id": 82728,
     "rank": 7,
+    "adult": 0,
+    "title": "Bluey",
+    "mediatype": "show",
+    "imdb_id": "tt7678620",
+    "release_year": 2018
+  },
+  {
+    "id": 1685,
+    "rank": 8,
     "adult": 0,
     "title": "Project Runway",
     "mediatype": "show",
@@ -63,7 +72,7 @@
   },
   {
     "id": 75219,
-    "rank": 8,
+    "rank": 9,
     "adult": 0,
     "title": "9-1-1",
     "mediatype": "show",
@@ -71,35 +80,8 @@
     "release_year": 2018
   },
   {
-    "id": 83867,
-    "rank": 9,
-    "adult": 0,
-    "title": "Andor",
-    "mediatype": "show",
-    "imdb_id": "tt9253284",
-    "release_year": 2022
-  },
-  {
-    "id": 202555,
-    "rank": 10,
-    "adult": 0,
-    "title": "Daredevil: Born Again",
-    "mediatype": "show",
-    "imdb_id": "tt18923754",
-    "release_year": 2025
-  },
-  {
-    "id": 82728,
-    "rank": 11,
-    "adult": 0,
-    "title": "Bluey",
-    "mediatype": "show",
-    "imdb_id": "tt7678620",
-    "release_year": 2018
-  },
-  {
     "id": 208569,
-    "rank": 12,
+    "rank": 10,
     "adult": 0,
     "title": "Will Trent",
     "mediatype": "show",
@@ -107,31 +89,49 @@
     "release_year": 2023
   },
   {
-    "id": 4556,
+    "id": 202555,
+    "rank": 11,
+    "adult": 0,
+    "title": "Daredevil: Born Again",
+    "mediatype": "show",
+    "imdb_id": "tt18923754",
+    "release_year": 2025
+  },
+  {
+    "id": 82856,
+    "rank": 12,
+    "adult": 0,
+    "title": "The Mandalorian",
+    "mediatype": "show",
+    "imdb_id": "tt8111088",
+    "release_year": 2019
+  },
+  {
+    "id": 83867,
     "rank": 13,
     "adult": 0,
-    "title": "Scrubs",
+    "title": "Andor",
     "mediatype": "show",
-    "imdb_id": "tt0285403",
-    "release_year": 2001
+    "imdb_id": "tt9253284",
+    "release_year": 2022
   },
   {
-    "id": 1508,
+    "id": 2004,
     "rank": 14,
     "adult": 0,
-    "title": "Dancing with the Stars",
+    "title": "Malcolm in the Middle",
     "mediatype": "show",
-    "imdb_id": "tt0463398",
-    "release_year": 2005
+    "imdb_id": "tt0212671",
+    "release_year": 2000
   },
   {
-    "id": 61617,
+    "id": 61889,
     "rank": 15,
     "adult": 0,
-    "title": "Over the Garden Wall",
+    "title": "Marvel's Daredevil",
     "mediatype": "show",
-    "imdb_id": "tt3718778",
-    "release_year": 2014
+    "imdb_id": "tt3322312",
+    "release_year": 2015
   },
   {
     "id": 138502,
@@ -143,8 +143,26 @@
     "release_year": 2024
   },
   {
-    "id": 343816,
+    "id": 1508,
     "rank": 17,
+    "adult": 0,
+    "title": "Dancing with the Stars",
+    "mediatype": "show",
+    "imdb_id": "tt0463398",
+    "release_year": 2005
+  },
+  {
+    "id": 4556,
+    "rank": 18,
+    "adult": 0,
+    "title": "Scrubs",
+    "mediatype": "show",
+    "imdb_id": "tt0285403",
+    "release_year": 2001
+  },
+  {
+    "id": 343816,
+    "rank": 19,
     "adult": 0,
     "title": "Animal Oddballs",
     "mediatype": "show",
@@ -152,30 +170,12 @@
     "release_year": 2026
   },
   {
-    "id": 198178,
-    "rank": 18,
-    "adult": 0,
-    "title": "Wonder Man",
-    "mediatype": "show",
-    "imdb_id": "tt21066182",
-    "release_year": 2026
-  },
-  {
-    "id": 61889,
-    "rank": 19,
-    "adult": 0,
-    "title": "Marvel's Daredevil",
-    "mediatype": "show",
-    "imdb_id": "tt3322312",
-    "release_year": 2015
-  },
-  {
-    "id": 138501,
+    "id": 61617,
     "rank": 20,
     "adult": 0,
-    "title": "Agatha All Along",
+    "title": "Over the Garden Wall",
     "mediatype": "show",
-    "imdb_id": "tt15571732",
-    "release_year": 2024
+    "imdb_id": "tt3718778",
+    "release_year": 2014
   }
 ]
