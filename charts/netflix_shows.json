@@ -27,17 +27,8 @@
     "release_year": 2020
   },
   {
-    "id": 291507,
-    "rank": 4,
-    "adult": 0,
-    "title": "The Body",
-    "mediatype": "show",
-    "imdb_id": "tt8014982",
-    "release_year": 2026
-  },
-  {
     "id": 67384,
-    "rank": 5,
+    "rank": 4,
     "adult": 0,
     "title": "Goliath",
     "mediatype": "show",
@@ -45,13 +36,22 @@
     "release_year": 2016
   },
   {
-    "id": 103540,
+    "id": 291507,
+    "rank": 5,
+    "adult": 0,
+    "title": "The Body",
+    "mediatype": "show",
+    "imdb_id": "tt8014982",
+    "release_year": 2026
+  },
+  {
+    "id": 93870,
     "rank": 6,
     "adult": 0,
-    "title": "Percy Jackson and the Olympians",
+    "title": "SAS Rogue Heroes",
     "mediatype": "show",
-    "imdb_id": "tt12324366",
-    "release_year": 2023
+    "imdb_id": "tt10405370",
+    "release_year": 2022
   },
   {
     "id": 258165,
@@ -72,13 +72,13 @@
     "release_year": 2023
   },
   {
-    "id": 93870,
+    "id": 103540,
     "rank": 9,
     "adult": 0,
-    "title": "SAS Rogue Heroes",
+    "title": "Percy Jackson and the Olympians",
     "mediatype": "show",
-    "imdb_id": "tt10405370",
-    "release_year": 2022
+    "imdb_id": "tt12324366",
+    "release_year": 2023
   },
   {
     "id": 225385,
@@ -90,17 +90,8 @@
     "release_year": 2024
   },
   {
-    "id": 291084,
-    "rank": 11,
-    "adult": 0,
-    "title": "Best Medicine",
-    "mediatype": "show",
-    "imdb_id": "tt36885662",
-    "release_year": 2026
-  },
-  {
     "id": 224021,
-    "rank": 12,
+    "rank": 11,
     "adult": 0,
     "title": "The Åre Murders",
     "mediatype": "show",
@@ -108,22 +99,31 @@
     "release_year": 2025
   },
   {
-    "id": 203857,
-    "rank": 13,
+    "id": 291084,
+    "rank": 12,
     "adult": 0,
-    "title": "The Diplomat",
+    "title": "Best Medicine",
     "mediatype": "show",
-    "imdb_id": "tt17491088",
-    "release_year": 2023
+    "imdb_id": "tt36885662",
+    "release_year": 2026
   },
   {
     "id": 108545,
-    "rank": 14,
+    "rank": 13,
     "adult": 0,
     "title": "3 Body Problem",
     "mediatype": "show",
     "imdb_id": "tt13016388",
     "release_year": 2024
+  },
+  {
+    "id": 203857,
+    "rank": 14,
+    "adult": 0,
+    "title": "The Diplomat",
+    "mediatype": "show",
+    "imdb_id": "tt17491088",
+    "release_year": 2023
   },
   {
     "id": 288672,
@@ -135,22 +135,22 @@
     "release_year": 2026
   },
   {
-    "id": 294607,
-    "rank": 16,
-    "adult": 0,
-    "title": "Trinity",
-    "mediatype": "show",
-    "imdb_id": "tt37433759",
-    "release_year": 2026
-  },
-  {
     "id": 244447,
-    "rank": 17,
+    "rank": 16,
     "adult": 0,
     "title": "The Hunting Wives",
     "mediatype": "show",
     "imdb_id": "tt31038430",
     "release_year": 2025
+  },
+  {
+    "id": 294607,
+    "rank": 17,
+    "adult": 0,
+    "title": "Trinity",
+    "mediatype": "show",
+    "imdb_id": "tt37433759",
+    "release_year": 2026
   },
   {
     "id": 303214,

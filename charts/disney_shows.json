@@ -27,17 +27,8 @@
     "release_year": 1989
   },
   {
-    "id": 84958,
-    "rank": 4,
-    "adult": 0,
-    "title": "Loki",
-    "mediatype": "show",
-    "imdb_id": "tt9140554",
-    "release_year": 2021
-  },
-  {
     "id": 75219,
-    "rank": 5,
+    "rank": 4,
     "adult": 0,
     "title": "9-1-1",
     "mediatype": "show",
@@ -46,11 +37,20 @@
   },
   {
     "id": 343916,
-    "rank": 6,
+    "rank": 5,
     "adult": 0,
     "title": "Pocket Monster: Research! Pika Pika!",
     "mediatype": "show",
     "release_year": 2027
+  },
+  {
+    "id": 84958,
+    "rank": 6,
+    "adult": 0,
+    "title": "Loki",
+    "mediatype": "show",
+    "imdb_id": "tt9140554",
+    "release_year": 2021
   },
   {
     "id": 67178,
@@ -62,26 +62,8 @@
     "release_year": 2017
   },
   {
-    "id": 208569,
-    "rank": 8,
-    "adult": 0,
-    "title": "Will Trent",
-    "mediatype": "show",
-    "imdb_id": "tt17543592",
-    "release_year": 2023
-  },
-  {
-    "id": 2004,
-    "rank": 9,
-    "adult": 0,
-    "title": "Malcolm in the Middle",
-    "mediatype": "show",
-    "imdb_id": "tt0212671",
-    "release_year": 2000
-  },
-  {
     "id": 62127,
-    "rank": 10,
+    "rank": 8,
     "adult": 0,
     "title": "Marvel's Iron Fist",
     "mediatype": "show",
@@ -89,8 +71,17 @@
     "release_year": 2017
   },
   {
+    "id": 208569,
+    "rank": 9,
+    "adult": 0,
+    "title": "Will Trent",
+    "mediatype": "show",
+    "imdb_id": "tt17543592",
+    "release_year": 2023
+  },
+  {
     "id": 1685,
-    "rank": 11,
+    "rank": 10,
     "adult": 0,
     "title": "Project Runway",
     "mediatype": "show",
@@ -98,26 +89,17 @@
     "release_year": 2004
   },
   {
-    "id": 198178,
-    "rank": 12,
+    "id": 2004,
+    "rank": 11,
     "adult": 0,
-    "title": "Wonder Man",
+    "title": "Malcolm in the Middle",
     "mediatype": "show",
-    "imdb_id": "tt21066182",
-    "release_year": 2026
-  },
-  {
-    "id": 1877,
-    "rank": 13,
-    "adult": 0,
-    "title": "Phineas and Ferb",
-    "mediatype": "show",
-    "imdb_id": "tt0852863",
-    "release_year": 2007
+    "imdb_id": "tt0212671",
+    "release_year": 2000
   },
   {
     "id": 138502,
-    "rank": 14,
+    "rank": 12,
     "adult": 0,
     "title": "X-Men '97",
     "mediatype": "show",
@@ -126,12 +108,30 @@
   },
   {
     "id": 83867,
-    "rank": 15,
+    "rank": 13,
     "adult": 0,
     "title": "Andor",
     "mediatype": "show",
     "imdb_id": "tt9253284",
     "release_year": 2022
+  },
+  {
+    "id": 1877,
+    "rank": 14,
+    "adult": 0,
+    "title": "Phineas and Ferb",
+    "mediatype": "show",
+    "imdb_id": "tt0852863",
+    "release_year": 2007
+  },
+  {
+    "id": 198178,
+    "rank": 15,
+    "adult": 0,
+    "title": "Wonder Man",
+    "mediatype": "show",
+    "imdb_id": "tt21066182",
+    "release_year": 2026
   },
   {
     "id": 61617,
@@ -143,22 +143,22 @@
     "release_year": 2014
   },
   {
-    "id": 202555,
-    "rank": 17,
-    "adult": 0,
-    "title": "Daredevil: Born Again",
-    "mediatype": "show",
-    "imdb_id": "tt18923754",
-    "release_year": 2025
-  },
-  {
     "id": 82728,
-    "rank": 18,
+    "rank": 17,
     "adult": 0,
     "title": "Bluey",
     "mediatype": "show",
     "imdb_id": "tt7678620",
     "release_year": 2018
+  },
+  {
+    "id": 202555,
+    "rank": 18,
+    "adult": 0,
+    "title": "Daredevil: Born Again",
+    "mediatype": "show",
+    "imdb_id": "tt18923754",
+    "release_year": 2025
   },
   {
     "id": 4556,

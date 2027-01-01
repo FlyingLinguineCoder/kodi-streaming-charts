@@ -36,17 +36,8 @@
     "release_year": 2026
   },
   {
-    "id": 72748,
-    "rank": 5,
-    "adult": 0,
-    "title": "Strike",
-    "mediatype": "show",
-    "imdb_id": "tt4276618",
-    "release_year": 2017
-  },
-  {
     "id": 1668,
-    "rank": 6,
+    "rank": 5,
     "adult": 0,
     "title": "Friends",
     "mediatype": "show",
@@ -54,13 +45,22 @@
     "release_year": 1994
   },
   {
-    "id": 110492,
+    "id": 61662,
+    "rank": 6,
+    "adult": 0,
+    "title": "Schitt's Creek",
+    "mediatype": "show",
+    "imdb_id": "tt3526078",
+    "release_year": 2015
+  },
+  {
+    "id": 72748,
     "rank": 7,
     "adult": 0,
-    "title": "Peacemaker",
+    "title": "Strike",
     "mediatype": "show",
-    "imdb_id": "tt13146488",
-    "release_year": 2022
+    "imdb_id": "tt4276618",
+    "release_year": 2017
   },
   {
     "id": 1104,
@@ -72,22 +72,22 @@
     "release_year": 2007
   },
   {
-    "id": 61833,
+    "id": 110492,
     "rank": 9,
     "adult": 0,
-    "title": "Expedition Unknown",
+    "title": "Peacemaker",
     "mediatype": "show",
-    "imdb_id": "tt4305162",
-    "release_year": 2015
+    "imdb_id": "tt13146488",
+    "release_year": 2022
   },
   {
-    "id": 61662,
+    "id": 125935,
     "rank": 10,
     "adult": 0,
-    "title": "Schitt's Creek",
+    "title": "Abbott Elementary",
     "mediatype": "show",
-    "imdb_id": "tt3526078",
-    "release_year": 2015
+    "imdb_id": "tt14218830",
+    "release_year": 2021
   },
   {
     "id": 301507,
@@ -99,26 +99,8 @@
     "release_year": 2025
   },
   {
-    "id": 125935,
-    "rank": 12,
-    "adult": 0,
-    "title": "Abbott Elementary",
-    "mediatype": "show",
-    "imdb_id": "tt14218830",
-    "release_year": 2021
-  },
-  {
-    "id": 90972,
-    "rank": 13,
-    "adult": 0,
-    "title": "Station Eleven",
-    "mediatype": "show",
-    "imdb_id": "tt10574236",
-    "release_year": 2021
-  },
-  {
     "id": 2190,
-    "rank": 14,
+    "rank": 12,
     "adult": 0,
     "title": "South Park",
     "mediatype": "show",
@@ -126,35 +108,17 @@
     "release_year": 1997
   },
   {
-    "id": 85552,
-    "rank": 15,
+    "id": 61833,
+    "rank": 13,
     "adult": 0,
-    "title": "Euphoria",
+    "title": "Expedition Unknown",
     "mediatype": "show",
-    "imdb_id": "tt8772296",
-    "release_year": 2019
-  },
-  {
-    "id": 46648,
-    "rank": 16,
-    "adult": 0,
-    "title": "True Detective",
-    "mediatype": "show",
-    "imdb_id": "tt2356777",
-    "release_year": 2014
-  },
-  {
-    "id": 224372,
-    "rank": 17,
-    "adult": 0,
-    "title": "A Knight of the Seven Kingdoms",
-    "mediatype": "show",
-    "imdb_id": "tt27497448",
-    "release_year": 2026
+    "imdb_id": "tt4305162",
+    "release_year": 2015
   },
   {
     "id": 95350,
-    "rank": 18,
+    "rank": 14,
     "adult": 0,
     "title": "Lanterns",
     "mediatype": "show",
@@ -162,8 +126,26 @@
     "release_year": 2026
   },
   {
+    "id": 206828,
+    "rank": 15,
+    "adult": 0,
+    "title": "DTF St. Louis",
+    "mediatype": "show",
+    "imdb_id": "tt34385331",
+    "release_year": 2026
+  },
+  {
+    "id": 1418,
+    "rank": 16,
+    "adult": 0,
+    "title": "The Big Bang Theory",
+    "mediatype": "show",
+    "imdb_id": "tt0898266",
+    "release_year": 2007
+  },
+  {
     "id": 1438,
-    "rank": 19,
+    "rank": 17,
     "adult": 0,
     "title": "The Wire",
     "mediatype": "show",
@@ -171,12 +153,30 @@
     "release_year": 2002
   },
   {
-    "id": 90812,
+    "id": 46648,
+    "rank": 18,
+    "adult": 0,
+    "title": "True Detective",
+    "mediatype": "show",
+    "imdb_id": "tt2356777",
+    "release_year": 2014
+  },
+  {
+    "id": 688,
+    "rank": 19,
+    "adult": 0,
+    "title": "The West Wing",
+    "mediatype": "show",
+    "imdb_id": "tt0200276",
+    "release_year": 1999
+  },
+  {
+    "id": 224372,
     "rank": 20,
     "adult": 0,
-    "title": "Industry",
+    "title": "A Knight of the Seven Kingdoms",
     "mediatype": "show",
-    "imdb_id": "tt7671070",
-    "release_year": 2020
+    "imdb_id": "tt27497448",
+    "release_year": 2026
   }
 ]

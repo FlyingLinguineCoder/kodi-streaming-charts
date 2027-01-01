@@ -54,22 +54,22 @@
     "release_year": 2006
   },
   {
-    "id": 1227877,
-    "rank": 7,
-    "adult": 0,
-    "title": "I Love Boosters",
-    "mediatype": "movie",
-    "imdb_id": "tt30827810",
-    "release_year": 2026
-  },
-  {
     "id": 512200,
-    "rank": 8,
+    "rank": 7,
     "adult": 0,
     "title": "Jumanji: The Next Level",
     "mediatype": "movie",
     "imdb_id": "tt7975244",
     "release_year": 2019
+  },
+  {
+    "id": 1227877,
+    "rank": 8,
+    "adult": 0,
+    "title": "I Love Boosters",
+    "mediatype": "movie",
+    "imdb_id": "tt30827810",
+    "release_year": 2026
   },
   {
     "id": 310131,
@@ -108,22 +108,22 @@
     "release_year": 2026
   },
   {
-    "id": 426063,
-    "rank": 13,
-    "adult": 0,
-    "title": "Nosferatu",
-    "mediatype": "movie",
-    "imdb_id": "tt5040012",
-    "release_year": 2024
-  },
-  {
     "id": 1377237,
-    "rank": 14,
+    "rank": 13,
     "adult": 0,
     "title": "Runner",
     "mediatype": "movie",
     "imdb_id": "tt31349844",
     "release_year": 2026
+  },
+  {
+    "id": 426063,
+    "rank": 14,
+    "adult": 0,
+    "title": "Nosferatu",
+    "mediatype": "movie",
+    "imdb_id": "tt5040012",
+    "release_year": 2024
   },
   {
     "id": 1430077,
@@ -153,8 +153,17 @@
     "release_year": 2006
   },
   {
-    "id": 5825,
+    "id": 772,
     "rank": 18,
+    "adult": 0,
+    "title": "Home Alone 2: Lost in New York",
+    "mediatype": "movie",
+    "imdb_id": "tt0104431",
+    "release_year": 1992
+  },
+  {
+    "id": 5825,
+    "rank": 19,
     "adult": 0,
     "title": "National Lampoon's Christmas Vacation",
     "mediatype": "movie",
@@ -163,20 +172,11 @@
   },
   {
     "id": 1564614,
-    "rank": 19,
+    "rank": 20,
     "adult": 0,
     "title": "Leviticus",
     "mediatype": "movie",
     "imdb_id": "tt39143902",
     "release_year": 2026
-  },
-  {
-    "id": 772,
-    "rank": 20,
-    "adult": 0,
-    "title": "Home Alone 2: Lost in New York",
-    "mediatype": "movie",
-    "imdb_id": "tt0104431",
-    "release_year": 1992
   }
 ]

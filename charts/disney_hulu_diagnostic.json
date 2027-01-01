@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2027-01-01T11:24:31.230234+00:00",
+  "generated_at_utc": "2027-01-01T21:43:45.729857+00:00",
   "purpose": "Diagnostic only; no Kodi widget generated",
   "window": {
     "start": "2027-01-01",
@@ -2782,7 +2782,7 @@
   ],
   "movie_review": {
     "audit_status": "available",
-    "audit_generated_at_utc": "2026-12-31T21:26:55.564880+00:00",
+    "audit_generated_at_utc": "2027-01-01T11:24:46.012849+00:00",
     "candidates": [
       {
         "title": "Painter",

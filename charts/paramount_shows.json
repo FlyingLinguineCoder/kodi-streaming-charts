@@ -9,17 +9,8 @@
     "release_year": 2026
   },
   {
-    "id": 117488,
-    "rank": 2,
-    "adult": 0,
-    "title": "Yellowjackets",
-    "mediatype": "show",
-    "imdb_id": "tt11041332",
-    "release_year": 2021
-  },
-  {
     "id": 6357,
-    "rank": 3,
+    "rank": 2,
     "adult": 0,
     "title": "The Twilight Zone",
     "mediatype": "show",
@@ -27,17 +18,17 @@
     "release_year": 1959
   },
   {
-    "id": 303630,
-    "rank": 4,
+    "id": 117488,
+    "rank": 3,
     "adult": 0,
-    "title": "Cupertino",
+    "title": "Yellowjackets",
     "mediatype": "show",
-    "imdb_id": "tt33270224",
-    "release_year": 2026
+    "imdb_id": "tt11041332",
+    "release_year": 2021
   },
   {
     "id": 259909,
-    "rank": 5,
+    "rank": 4,
     "adult": 0,
     "title": "Dexter: Resurrection",
     "mediatype": "show",
@@ -46,11 +37,20 @@
   },
   {
     "id": 296244,
-    "rank": 6,
+    "rank": 5,
     "adult": 0,
     "title": "Frisco King",
     "mediatype": "show",
     "imdb_id": "tt37196475",
+    "release_year": 2026
+  },
+  {
+    "id": 303630,
+    "rank": 6,
+    "adult": 0,
+    "title": "Cupertino",
+    "mediatype": "show",
+    "imdb_id": "tt33270224",
     "release_year": 2026
   },
   {
@@ -81,22 +81,22 @@
     "release_year": 2022
   },
   {
-    "id": 157741,
-    "rank": 10,
-    "adult": 0,
-    "title": "Landman",
-    "mediatype": "show",
-    "imdb_id": "tt14186672",
-    "release_year": 2024
-  },
-  {
     "id": 113962,
-    "rank": 11,
+    "rank": 10,
     "adult": 0,
     "title": "Lioness",
     "mediatype": "show",
     "imdb_id": "tt13111078",
     "release_year": 2023
+  },
+  {
+    "id": 157741,
+    "rank": 11,
+    "adult": 0,
+    "title": "Landman",
+    "mediatype": "show",
+    "imdb_id": "tt14186672",
+    "release_year": 2024
   },
   {
     "id": 1920,
@@ -117,17 +117,8 @@
     "release_year": 2006
   },
   {
-    "id": 2190,
-    "rank": 14,
-    "adult": 0,
-    "title": "South Park",
-    "mediatype": "show",
-    "imdb_id": "tt0121955",
-    "release_year": 1997
-  },
-  {
     "id": 1972,
-    "rank": 15,
+    "rank": 14,
     "adult": 0,
     "title": "Battlestar Galactica",
     "mediatype": "show",
@@ -135,17 +126,8 @@
     "release_year": 2004
   },
   {
-    "id": 141,
-    "rank": 16,
-    "adult": 0,
-    "title": "Cheers",
-    "mediatype": "show",
-    "imdb_id": "tt0083399",
-    "release_year": 1982
-  },
-  {
     "id": 203614,
-    "rank": 17,
+    "rank": 15,
     "adult": 0,
     "title": "Colin from Accounts",
     "mediatype": "show",
@@ -153,30 +135,48 @@
     "release_year": 2022
   },
   {
-    "id": 211288,
-    "rank": 18,
+    "id": 2190,
+    "rank": 16,
     "adult": 0,
-    "title": "Tracker",
+    "title": "South Park",
     "mediatype": "show",
-    "imdb_id": "tt13875494",
-    "release_year": 2024
+    "imdb_id": "tt0121955",
+    "release_year": 1997
   },
   {
-    "id": 17174,
-    "rank": 19,
+    "id": 141,
+    "rank": 17,
     "adult": 0,
-    "title": "Ghosts",
+    "title": "Cheers",
     "mediatype": "show",
-    "imdb_id": "tt8594324",
-    "release_year": 2019
+    "imdb_id": "tt0083399",
+    "release_year": 1982
+  },
+  {
+    "id": 58957,
+    "rank": 18,
+    "adult": 0,
+    "title": "Nathan for You",
+    "mediatype": "show",
+    "imdb_id": "tt2297757",
+    "release_year": 2013
   },
   {
     "id": 387,
-    "rank": 20,
+    "rank": 19,
     "adult": 0,
     "title": "SpongeBob SquarePants",
     "mediatype": "show",
     "imdb_id": "tt0206512",
     "release_year": 1999
+  },
+  {
+    "id": 17174,
+    "rank": 20,
+    "adult": 0,
+    "title": "Ghosts",
+    "mediatype": "show",
+    "imdb_id": "tt8594324",
+    "release_year": 2019
   }
 ]
