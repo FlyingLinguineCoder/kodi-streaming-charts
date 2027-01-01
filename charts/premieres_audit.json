@@ -1,13 +1,14 @@
 {
-  "generated_at_utc": "2026-12-31T21:26:55.564880+00:00",
+  "generated_at_utc": "2027-01-01T11:24:46.012849+00:00",
   "purpose": "Diagnostic audit only; no verified Kodi widget",
   "source": "Powered by Galaxy Movies - https://www.galaxymovies.app",
   "metadata_source": "MDBList",
   "metadata_configured": true,
   "limitations": "MDBList watch_providers are not proof of past availability; announced dates may change; change-feed history begins when this workflow was installed. No complete historical subscription catalog is available, so no candidate is confirmed as a premiere.",
   "counts": {
-    "potential_premiere_unverified": 11,
-    "possible_transfer": 1
+    "potential_premiere_unverified": 12,
+    "possible_transfer": 1,
+    "needs_metadata": 1
   },
   "candidates": [
     {
@@ -306,6 +307,48 @@
         "released": "2027-01-20",
         "released_digital": "2027-01-20",
         "runtime": null
+      },
+      "mdblist_watch_providers": [],
+      "other_watch_providers": [],
+      "status": "potential_premiere_unverified",
+      "reasons": [
+        "No transfer evidence found in incomplete sources; not verified"
+      ]
+    },
+    {
+      "tmdb_id": 1659823,
+      "media_type": "movie",
+      "title": "Scammers",
+      "streaming_dates": {
+        "netflix": "2027-01-21"
+      },
+      "earliest_streaming_date": "2027-01-21",
+      "observed_previous_services": [],
+      "earlier_announced_arrivals": {},
+      "mdblist_watch_providers": [],
+      "other_watch_providers": [],
+      "status": "needs_metadata",
+      "reasons": [
+        "MDBList metadata unavailable"
+      ]
+    },
+    {
+      "tmdb_id": 1477319,
+      "media_type": "movie",
+      "title": "Our Fault: London",
+      "streaming_dates": {
+        "amazon-prime-video": "2027-01-22"
+      },
+      "earliest_streaming_date": "2027-01-22",
+      "observed_previous_services": [],
+      "earlier_announced_arrivals": {},
+      "metadata": {
+        "type": "movie",
+        "title": "Our Fault: London",
+        "year": 2027,
+        "released": "2027-01-22",
+        "released_digital": "2027-01-22",
+        "runtime": 90
       },
       "mdblist_watch_providers": [],
       "other_watch_providers": [],
