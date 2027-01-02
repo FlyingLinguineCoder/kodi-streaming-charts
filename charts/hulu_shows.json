@@ -27,17 +27,8 @@
     "release_year": 2025
   },
   {
-    "id": 103540,
-    "rank": 4,
-    "adult": 0,
-    "title": "Percy Jackson and the Olympians",
-    "mediatype": "show",
-    "imdb_id": "tt12324366",
-    "release_year": 2023
-  },
-  {
     "id": 61662,
-    "rank": 5,
+    "rank": 4,
     "adult": 0,
     "title": "Schitt's Creek",
     "mediatype": "show",
@@ -45,26 +36,8 @@
     "release_year": 2015
   },
   {
-    "id": 291084,
-    "rank": 6,
-    "adult": 0,
-    "title": "Best Medicine",
-    "mediatype": "show",
-    "imdb_id": "tt36885662",
-    "release_year": 2026
-  },
-  {
-    "id": 136315,
-    "rank": 7,
-    "adult": 0,
-    "title": "The Bear",
-    "mediatype": "show",
-    "imdb_id": "tt14452776",
-    "release_year": 2022
-  },
-  {
     "id": 4087,
-    "rank": 8,
+    "rank": 5,
     "adult": 0,
     "title": "The X-Files",
     "mediatype": "show",
@@ -72,8 +45,89 @@
     "release_year": 1993
   },
   {
-    "id": 1457,
+    "id": 103540,
+    "rank": 6,
+    "adult": 0,
+    "title": "Percy Jackson and the Olympians",
+    "mediatype": "show",
+    "imdb_id": "tt12324366",
+    "release_year": 2023
+  },
+  {
+    "id": 46533,
+    "rank": 7,
+    "adult": 0,
+    "title": "The Americans",
+    "mediatype": "show",
+    "imdb_id": "tt2149175",
+    "release_year": 2013
+  },
+  {
+    "id": 291084,
+    "rank": 8,
+    "adult": 0,
+    "title": "Best Medicine",
+    "mediatype": "show",
+    "imdb_id": "tt36885662",
+    "release_year": 2026
+  },
+  {
+    "id": 122066,
     "rank": 9,
+    "adult": 0,
+    "title": "The Dropout",
+    "mediatype": "show",
+    "imdb_id": "tt10166622",
+    "release_year": 2022
+  },
+  {
+    "id": 60622,
+    "rank": 10,
+    "adult": 0,
+    "title": "Fargo",
+    "mediatype": "show",
+    "imdb_id": "tt2802850",
+    "release_year": 2014
+  },
+  {
+    "id": 66573,
+    "rank": 11,
+    "adult": 0,
+    "title": "The Good Place",
+    "mediatype": "show",
+    "imdb_id": "tt4955642",
+    "release_year": 2016
+  },
+  {
+    "id": 136315,
+    "rank": 12,
+    "adult": 0,
+    "title": "The Bear",
+    "mediatype": "show",
+    "imdb_id": "tt14452776",
+    "release_year": 2022
+  },
+  {
+    "id": 260458,
+    "rank": 13,
+    "adult": 0,
+    "title": "Adults",
+    "mediatype": "show",
+    "imdb_id": "tt33049767",
+    "release_year": 2025
+  },
+  {
+    "id": 79744,
+    "rank": 14,
+    "adult": 0,
+    "title": "The Rookie",
+    "mediatype": "show",
+    "imdb_id": "tt7587890",
+    "release_year": 2018
+  },
+  {
+    "id": 1457,
+    "rank": 15,
     "adult": 0,
     "title": "Pride and Prejudice",
     "mediatype": "show",
@@ -82,7 +136,7 @@
   },
   {
     "id": 125935,
-    "rank": 10,
+    "rank": 16,
     "adult": 0,
     "title": "Abbott Elementary",
     "mediatype": "show",
@@ -90,53 +144,8 @@
     "release_year": 2021
   },
   {
-    "id": 46533,
-    "rank": 11,
-    "adult": 0,
-    "title": "The Americans",
-    "mediatype": "show",
-    "imdb_id": "tt2149175",
-    "release_year": 2013
-  },
-  {
-    "id": 260458,
-    "rank": 12,
-    "adult": 0,
-    "title": "Adults",
-    "mediatype": "show",
-    "imdb_id": "tt33049767",
-    "release_year": 2025
-  },
-  {
-    "id": 60622,
-    "rank": 13,
-    "adult": 0,
-    "title": "Fargo",
-    "mediatype": "show",
-    "imdb_id": "tt2802850",
-    "release_year": 2014
-  },
-  {
-    "id": 5920,
-    "rank": 14,
-    "adult": 0,
-    "title": "The Mentalist",
-    "mediatype": "show",
-    "imdb_id": "tt1196946",
-    "release_year": 2008
-  },
-  {
-    "id": 63404,
-    "rank": 15,
-    "adult": 0,
-    "title": "Taskmaster",
-    "mediatype": "show",
-    "imdb_id": "tt4934214",
-    "release_year": 2015
-  },
-  {
     "id": 141,
-    "rank": 16,
+    "rank": 17,
     "adult": 0,
     "title": "Cheers",
     "mediatype": "show",
@@ -144,39 +153,30 @@
     "release_year": 1982
   },
   {
-    "id": 61833,
-    "rank": 17,
-    "adult": 0,
-    "title": "Expedition Unknown",
-    "mediatype": "show",
-    "imdb_id": "tt4305162",
-    "release_year": 2015
-  },
-  {
-    "id": 4607,
+    "id": 226637,
     "rank": 18,
     "adult": 0,
-    "title": "Lost",
+    "title": "High Potential",
     "mediatype": "show",
-    "imdb_id": "tt0411008",
-    "release_year": 2004
+    "imdb_id": "tt22091076",
+    "release_year": 2024
   },
   {
-    "id": 122066,
+    "id": 1100,
     "rank": 19,
     "adult": 0,
-    "title": "The Dropout",
+    "title": "How I Met Your Mother",
     "mediatype": "show",
-    "imdb_id": "tt10166622",
-    "release_year": 2022
+    "imdb_id": "tt0460649",
+    "release_year": 2005
   },
   {
-    "id": 815,
+    "id": 19885,
     "rank": 20,
     "adult": 0,
-    "title": "Peep Show",
+    "title": "Sherlock",
     "mediatype": "show",
-    "imdb_id": "tt0387764",
-    "release_year": 2003
+    "imdb_id": "tt1475582",
+    "release_year": 2010
   }
 ]

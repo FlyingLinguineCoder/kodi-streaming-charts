@@ -1,21 +1,21 @@
 [
   {
-    "id": 130853,
-    "rank": 1,
-    "adult": 0,
-    "title": "Bad Monkey",
-    "mediatype": "show",
-    "imdb_id": "tt15203646",
-    "release_year": 2024
-  },
-  {
     "id": 292741,
-    "rank": 2,
+    "rank": 1,
     "adult": 0,
     "title": "Nocturne",
     "mediatype": "show",
     "imdb_id": "tt26598805",
     "release_year": 2026
+  },
+  {
+    "id": 130853,
+    "rank": 2,
+    "adult": 0,
+    "title": "Bad Monkey",
+    "mediatype": "show",
+    "imdb_id": "tt15203646",
+    "release_year": 2024
   },
   {
     "id": 248830,
@@ -36,13 +36,13 @@
     "release_year": 2026
   },
   {
-    "id": 147050,
+    "id": 254630,
     "rank": 5,
     "adult": 0,
-    "title": "Disclaimer",
+    "title": "12 12 12",
     "mediatype": "show",
-    "imdb_id": "tt16294384",
-    "release_year": 2024
+    "imdb_id": "tt32375763",
+    "release_year": 2026
   },
   {
     "id": 95480,
@@ -54,17 +54,8 @@
     "release_year": 2022
   },
   {
-    "id": 254630,
-    "rank": 7,
-    "adult": 0,
-    "title": "12 12 12",
-    "mediatype": "show",
-    "imdb_id": "tt32375763",
-    "release_year": 2026
-  },
-  {
     "id": 97546,
-    "rank": 8,
+    "rank": 7,
     "adult": 0,
     "title": "Ted Lasso",
     "mediatype": "show",
@@ -72,13 +63,22 @@
     "release_year": 2020
   },
   {
-    "id": 196322,
+    "id": 147050,
+    "rank": 8,
+    "adult": 0,
+    "title": "Disclaimer",
+    "mediatype": "show",
+    "imdb_id": "tt16294384",
+    "release_year": 2024
+  },
+  {
+    "id": 343253,
     "rank": 9,
     "adult": 0,
-    "title": "Dark Matter",
+    "title": "TIMBERLAKE",
     "mediatype": "show",
-    "imdb_id": "tt19231492",
-    "release_year": 2024
+    "imdb_id": "tt52101992",
+    "release_year": 2026
   },
   {
     "id": 312693,
@@ -90,17 +90,8 @@
     "release_year": 2026
   },
   {
-    "id": 343253,
-    "rank": 11,
-    "adult": 0,
-    "title": "TIMBERLAKE",
-    "mediatype": "show",
-    "imdb_id": "tt52101992",
-    "release_year": 2026
-  },
-  {
     "id": 125988,
-    "rank": 12,
+    "rank": 11,
     "adult": 0,
     "title": "Silo",
     "mediatype": "show",
@@ -109,7 +100,7 @@
   },
   {
     "id": 95396,
-    "rank": 13,
+    "rank": 12,
     "adult": 0,
     "title": "Severance",
     "mediatype": "show",
@@ -117,22 +108,31 @@
     "release_year": 2022
   },
   {
-    "id": 285404,
-    "rank": 14,
+    "id": 196322,
+    "rank": 13,
     "adult": 0,
-    "title": "Maximum Pleasure Guaranteed",
+    "title": "Dark Matter",
     "mediatype": "show",
-    "imdb_id": "tt35946742",
-    "release_year": 2026
+    "imdb_id": "tt19231492",
+    "release_year": 2024
   },
   {
     "id": 225171,
-    "rank": 15,
+    "rank": 14,
     "adult": 0,
     "title": "Pluribus",
     "mediatype": "show",
     "imdb_id": "tt22202452",
     "release_year": 2025
+  },
+  {
+    "id": 87917,
+    "rank": 15,
+    "adult": 0,
+    "title": "For All Mankind",
+    "mediatype": "show",
+    "imdb_id": "tt7772588",
+    "release_year": 2019
   },
   {
     "id": 156933,
@@ -144,26 +144,17 @@
     "release_year": 2024
   },
   {
-    "id": 87917,
+    "id": 278624,
     "rank": 17,
     "adult": 0,
-    "title": "For All Mankind",
+    "title": "Lucky",
     "mediatype": "show",
-    "imdb_id": "tt7772588",
-    "release_year": 2019
-  },
-  {
-    "id": 93740,
-    "rank": 18,
-    "adult": 0,
-    "title": "Foundation",
-    "mediatype": "show",
-    "imdb_id": "tt0804484",
-    "release_year": 2021
+    "imdb_id": "tt34866681",
+    "release_year": 2026
   },
   {
     "id": 136311,
-    "rank": 19,
+    "rank": 18,
     "adult": 0,
     "title": "Shrinking",
     "mediatype": "show",
@@ -171,12 +162,21 @@
     "release_year": 2023
   },
   {
-    "id": 241609,
+    "id": 93740,
+    "rank": 19,
+    "adult": 0,
+    "title": "Foundation",
+    "mediatype": "show",
+    "imdb_id": "tt0804484",
+    "release_year": 2021
+  },
+  {
+    "id": 245318,
     "rank": 20,
     "adult": 0,
-    "title": "Your Friends & Neighbors",
+    "title": "Margo's Got Money Troubles",
     "mediatype": "show",
-    "imdb_id": "tt30459041",
-    "release_year": 2025
+    "imdb_id": "tt31137273",
+    "release_year": 2026
   }
 ]
